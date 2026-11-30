@@ -214,8 +214,8 @@
   "preserved_files": [
     {
       "file": "docs/FINAL_SIL_TEST_REPORT.md",
-      "bytes": 80164,
-      "sha256": "fe957040afa2777c7bf6a90379afea4907d0e3f2ca6b06e2283b8dbf541d3839"
+      "bytes": 100264,
+      "sha256": "feb799064e3daf005c871be13b2a15e8245e9e6366dcaac325ca2c40bc7a31cc"
     },
     {
       "file": "docs/test-results/final-sil/.gitattributes",

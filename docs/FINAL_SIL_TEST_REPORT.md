@@ -1,39 +1,48 @@
 # 전체 차량 관제 시스템 최종 구현 및 SIL 통합 시험 보고서
 
 - 시험 기준일: 2026-11-30
-- 적용 범위: 저전압 시연 시스템의 확보된 제품 소프트웨어 및 PC 기반 SIL/Host 시험
-- 작성 목적: 공통 설계 대비 최종 구현 범위, 실제 검증 결과, 미완료 기능과 검증 한계를 확정한다.
-- 이번 문서 개편에서는 제품 코드, 공통 설계 원본, 시험 코드 및 근거 자료를 변경하지 않았으며 시험·빌드를 실행하지 않았다.
-
-## 핵심 결과
-
-| 구분 | 최종 결과 |
-|---|---|
-| 구현한 범위 | CIS 관측값 처리, Domain 상태 관리·후방 위험 판단, Network 인코딩·디코딩, VSS 음향 선택, ESP32 게이트웨이, MOBILE 상태 해석·표시용 상태 생성 |
-| 단계별 연계 검증 | CIS → Domain → VSS 통과. CIS → Domain → ESP32 → MOBILE은 초기 유효 Context의 독립 시나리오에 한해 통과 |
-| 미완료 연계 | 연속 Monitoring, 동일 세션 전체 재연결, CIS/VSS Status·Fault 모바일 전달, BCM 실제 실행 및 차량 제어 |
-| 물리 검증 | 실제 센서·Vision·통신·MCU/RTOS·음향·액추에이터·Android 실기 UI를 연결한 전체 하드웨어 통합 미수행 |
-| 종료 판정 | 확보된 소프트웨어의 명시된 시험 범위에 대한 결과 정리를 완료하고 개발을 종료한다. 모든 요구사항 충족이나 전체 차량 통합 성공을 의미하지 않는다. |
+- 적용 범위: 저전압 시연 시스템의 확보된 제품 소프트웨어 및 기존 PC 기반 SIL/Host 시험
+- 작성 목적: 개발 기능, 실제 시험 경로, 설계에 부합한 범위와 미충족·보완 사항을 함께 확정한다.
+- 이번 개편은 기존 시험 결과의 문서화이며 제품 코드 변경·신규 시험·반복 시험·빌드를 수행하지 않았다.
 
 ## 목차
 
-1. [프로젝트 개요](#section-1)
-2. [시스템 구성 및 역할](#section-2)
-3. [SR/SysRS 대비 최종 구현 현황](#section-3)
-4. [구현 완료 기능](#section-4)
-5. [미구현 및 보류 기능](#section-5)
-6. [구현 후 수정 및 보완 필요 사항](#section-6)
-7. [소프트웨어 통합 시험 방법](#section-7)
-8. [통합 시험 결과](#section-8)
-9. [검증하지 못한 범위](#section-9)
+1. [프로젝트 개요 및 핵심 결과](#section-1)
+2. [ECU 간 통합 시험 경로 및 결과](#section-2)
+3. [전체 시험 항목 및 결과](#section-3)
+4. [정상 및 예외 상황 시험](#section-4)
+5. [SR/SysRS 대비 최종 구현 현황](#section-5)
+6. [설계 미충족 및 수정·보완 필요 사항](#section-6)
+7. [미구현·부분 구현·연계 미완료·보류 기능](#section-7)
+8. [실제 하드웨어 및 기타 미검증 범위](#section-8)
+9. [소프트웨어 통합 시험 방법](#section-9)
 10. [최종 개발 및 검증 판정](#section-10)
 
-- [부록 A. 상세 시험 결과 및 통신 데이터](#appendix-a)
-- [부록 B. 시험 재현 방법](#appendix-b)
-- [부록 C. 참고 문서](#appendix-c)
+- [부록 A. 상세 시험 시나리오 및 통신 데이터](#appendix-a)
+- [부록 B. 시험 재현 방법 및 의존성](#appendix-b)
+- [부록 C. 공통 설계 문서 및 시험 근거](#appendix-c)
 
 <a id="section-1"></a>
-## 1. 프로젝트 개요
+## 1. 프로젝트 개요 및 핵심 결과
+
+### 1.1 한눈에 보는 개발·시험·설계 판정
+
+Domain → ESP32 → 앱의 결과는 데이터 종류와 운용 조건에 따라 다르다. 환경·거리·탑승자 정보는 초기 연결 정보가 유효한 독립 시나리오에서 전달에 성공했다. CIS/VSS 자체 상태·오류 정보의 모바일 전달과 장시간 연속 운용은 미완료다.
+
+| 기능군 | 구현 수준 | 실제 시험 결과 | 설계 대비 핵심 판정 |
+|---|---|---|---|
+| 센싱·후방 위험·음향 선택 | 관측·판단·통신·중재 제품 로직 구현 | CIS → Domain → VSS 단계별 통과 | 시험 범위 부합. 실제 센서·CAN·스피커·실시간성 미검증 |
+| 센싱 정보의 앱 전달 | Gateway·Android 표시용 상태 처리 구현 | 초기 유효 연결의 11개 독립 시나리오에서 실제 BLE 데이터 72개 소비 | 해당 전달 시험 범위 부합. 전체 앱 상태 제공·연속 운용은 부분 부합 |
+| CIS/VSS 상태·오류 모바일 전달 | 생성·Domain 처리 기반 존재, 전체 전달 연계 미완료 | 원본 정보 유효 시간 미설정으로 모바일 전달 차단 | 해당 모바일 상태·오류 전달 요구 미충족, 수정·보완 필요 |
+| 장시간 전달·동일 세션 재연결 | 동작 상태 공급 연결 미구현, 연속 Context 유지 미완료 | 연속 전달 차단. 동일 세션 전체 재연결 미검증 | 연속 전달 요구 미충족. 재연결은 실행 근거 없어 미검증 |
+| 차량 제어·자동 기능 | 요청·결과·등록·차단 기반은 부분 구현. BCM 제품 구현 확인 불가 | 실제 구동·완료 연계 미실행/차단 | 차량 실행 요구 미충족 또는 미검증. 보류·제외 기능과 구분 |
+| 실제 하드웨어 전체 통합 | 실물 연계 환경 미완성 | 실제 통신·센서·MCU/RTOS·출력·Android 화면 미검증 | 실물 통합 성공을 선언하지 않음 |
+
+구현 상태는 제품 로직의 완성 범위, 시험 결과는 실제 실행 경계의 관찰, 설계 대비 판정은 해당 요구 동작과의 비교다. 안전 차단이 정상 작동했다는 사실은 차단된 모바일 상태 전달이나 차량 제어 기능 자체의 성공을 뜻하지 않는다.
+
+이 보고서에서 연결 정보(Context)는 등록·연결·세션·앱 활성 등 판단에 필요한 정보와 유효성을 뜻한다. 실제 하드웨어를 대신하는 시험용 구성(Mock)을 사용한 범위와 실기 시험을 구분한다. 전체 ECU 단일 연속 E2E나 모든 요구사항 충족률은 산출하지 않는다.
+
+### 1.2 초기 목표와 최종 검증 범위
 
 본 시스템은 사용자 요청과 차량 상태를 바탕으로 도어 잠금, 실내 공조, 조명, 창문 및 차량 경고를 관리하고, 센서·상태·처리 결과를 모바일 화면과 음향으로 제공하는 저전압 시연 시스템이다. 초기 SR/SysRS는 중앙 판단, 실행 ECU의 자체 보호, 관측값의 품질·최신성, 요청과 실제 완료 결과의 구분을 공통 원칙으로 정의한다.
 
@@ -43,8 +52,7 @@
 
 최종 범위는 센싱 데이터 처리와 전달, 후방 위험 판단 및 음향 선택, 상태 표시용 데이터 생성, 원본 품질·AGE 관리와 안전 차단이다. BCM 실제 구동, 자동 공조·자동 잠금 해제 등 차량 실행 경로와 일부 상태 전달 계약은 완성하지 못했다. 이번 보고서는 기존 개별 시험, 후속 단계별 연계 시험, 최종 문서 검토의 순서를 유지하며 새로운 성공 결과를 추가하지 않는다.
 
-<a id="section-2"></a>
-## 2. 시스템 구성 및 역할
+### 1.3 시스템 구성과 역할
 
 | 영역 | 초기 설계의 역할 | 실제 확인한 구현 및 경계 |
 |---|---|---|
@@ -82,10 +90,120 @@ flowchart LR
 
 후방 위험의 소유자는 Domain이다. CIS는 거리와 품질을 제공하고, VSS는 확정된 위험 의미를 소비한다. MOBILE은 요청 생성과 표시를 담당하며 차량 동작 완료를 자체 추정하지 않는다. Network의 로컬 인계 성공인 `DOMAIN_IF_OK`도 ECU 수락·물리 전송·차량 완료를 뜻하지 않는다.
 
-<a id="section-3"></a>
-## 3. SR/SysRS 대비 최종 구현 현황
+<a id="section-2"></a>
+## 2. ECU 간 통합 시험 경로 및 결과
 
-### 3.1 구현 상태와 검증 상태의 구분
+### 2.1 경로별 설계 동작과 실제 관찰
+
+각 행의 시험 판정과 설계 판정은 명시된 구간에만 적용한다. 단계별 통과는 앞 단계가 실제 생성한 통신 데이터를 다음 제품이 소비했다는 뜻이며, 물리 링크나 모든 ECU의 단일 연속 실행을 입증하지 않는다.
+
+| 시험 경로 | 설계에서 요구한 동작 | 실제 시험 입력 및 방법 | 실제 관찰 결과 | 시험 판정 | 설계 대비 판정 | 남은 수정·검증 |
+|---|---|---|---|---|---|---|
+| CIS → Domain → VSS, 후방 경고(E2E-01) | CIS가 거리·품질 제공, Domain이 위험 판단, VSS가 음향 선택·중단 | 실제 제품 로직에 100 → 60 → 30 → 60 → 100cm, 정상 미감지, 오류·무응답·가상 CAN 단절·새 관측 복구 입력 | CLEAR → CAUTION → EMERGENCY → CAUTION → CLEAR, 오류·단절 후 제한 종료 및 복구. Warning CAN 178개, 관찰 mask 1023/1023 | 단계별 통합 시험 통과(`STAGED_E2E_PASS`) | 시험 범위 부합 | 실제 센서·CAN FD·스피커·실시간 성능 미검증 |
+| CIS → Domain → ESP32 → MOBILE, 환경·거리·탑승자(E2E-02) | 관측 수신·유효 상태 관리, Gateway 전달, 앱의 해석·표시 | 23.5°C·55%·300 lux, 거리 100/60/30cm, 탑승자 2/0명. 초기 유효 Context의 11개 독립 시나리오 | ESP32 생성 BLE Payload 72개(환경 12·탑승자 12·후방 48)를 Android Decoder·StateStore·DisplayProjector에서 표시용 상태로 처리 | 초기 Context 조건의 단계별 통과(`STAGED_E2E_PASS`) | 해당 센싱 전달 시험 범위 부합. 전체 연속 상태 제공은 부분 부합 | 실제 BLE·화면 미검증, 연속 운용 및 동일 세션 전체 재연결 미완료 |
+| CIS Status/Fault → Domain → ESP32 → MOBILE | CIS 자체 상태·고장을 중앙과 앱에 제공 | E2E-02 입력에서 Status CAN `0x320` 19개 생성·전달, Domain 상태 처리 경로 확인 | `cisStatusTtlMs=0`에서 모바일 상태·오류 전달 차단. 센싱 Payload 72개와 구분 | 생성·전달 관찰 유지, 모바일 연계 차단(`BLOCKED`) | 해당 모바일 상태·오류 전달 요구 미충족 | 승인된 원본 정보 유효 시간(SOURCE_AGE TTL), 게시·만료·복구 정책과 앱까지의 전체 연계 확인 |
+| VSS → Domain → ESP32 → MOBILE, Status/Fault(E2E-03) | 음향 서비스 상태·가용성·오류를 수신·저장 후 앱에 전달 | VSS 실제 생성 CAN `0x340` 50개: READY/FULL 31, PLAYING/FULL 13, FAULT/UNAVAILABLE 6 | Domain 수신·저장 성공. `vssStatusTtlMs=0`으로 조회 50회 차단, 해당 경로 UART/BLE 출력 0개 | VSS → Domain 부분 통합 통과(`HOST_INTEGRATION_PASS`). 이후 모바일 `BLOCKED` | 중앙 저장은 시험 범위 부합. 모바일 상태·오류 전달 요구 미충족 | 승인된 수명·상태 게시 정책, ESP32 중계, Android 처리 및 만료·복구 검증 |
+| MOBILE 활성 정보 → ESP32 → Domain, 연결 정보(SIL-04) | 실제 앱 활성·등록·연결·Session 정보를 생성·수용하고 무효화 | 기존 Host Fixture의 APP_STATE 입력 경계, Context 생성·M_CONTEXT 처리, 불일치·변경·만료 및 근거 부족 주입 | 시험한 생성·전달·Domain 수용과 안전 차단 경계 통과 | Host 부분 통합 시험 통과(`HOST_INTEGRATION_PASS`) | 연결 정보 처리·안전 차단 로직 부분 부합 | 실제 Android 단말부터 BLE 전체 경로, 실제 등록·연결 확인, 연속 Context 유지 미검증 |
+| Domain → ESP32 → MOBILE, 장시간 연속 Monitoring | 유효한 동작 상태와 Context를 유지하며 연속 전달·재연결 | 전체 CIS trace를 단일 Domain/ESP32 인스턴스에 연속 입력 | UART 17개·BLE 7개 이후 전달 정지. 초기 Domain Alive 750ms 만료. `alive_state` 공급 미연결과 Adapter의 주기 Alive 실행 범위 제한 | 연속 전달 `BLOCKED`. 동일 세션 전체 재연결은 차단 조건 하에서 미실행(`NOT_RUN`) | 연속 전달 요구 미충족. 동일 세션 전체 재연결은 미검증 | 주기적 동작 상태 공급 로직(Alive Provider) 연결, 유효 Context 유지·연속 운용·동일 세션 복구 검증 |
+
+상태·오류 정보의 전달 제한은 기존 fail-closed 정책에 따른 정상 차단이다. 그러나 설계가 요구한 모바일 상태·오류 제공은 미완료이므로 미충족으로 판정한다. TTL 값을 임의로 넣으면 해결된다고 단정하지 않으며 수명·게시·중계·앱 처리 전체 계약과 검증이 필요하다. CIS의 19개는 생성·전달된 CAN 수이며, VSS의 50개와 같은 별도 저장 검증 수치로 확대하지 않는다.
+
+### 2.2 모바일 센싱 정보의 독립 시나리오 11개
+
+각 시나리오는 초기 연결 정보가 유효한 별도 Domain/ESP32 인스턴스를 사용했다. 하나의 CIS 실행에서 생성된 해당 구간의 실제 Payload를 Android 제품 코드로 소비했으며, 동일 Android 세션의 연속 운용·재연결 시험은 아니다. DisplayProjector는 앱 화면에 표시할 상태를 생성하는 모듈이며 실제 화면 렌더링과 구분한다.
+
+| 번호 | 독립 시나리오 | 기존 입력·관찰 | BLE Payload 수 |
+|---|---|---|---:|
+| 1 | 정상 상태(`normal`) | 23.5°C, 55%, 300 lux, 후방 100cm, 탑승자 2명 | 6 |
+| 2 | 주의 위험(`caution`) | 후방 60cm, 원본 AGE 보존·STALE 처리 | 7 |
+| 3 | 긴급 위험(`emergency`) | 후방 30cm | 7 |
+| 4 | 긴급에서 주의로 전환(`downgrade`) | 새 관측으로 후방 60cm | 7 |
+| 5 | 위험 해제(`clear`) | 후방 100cm | 7 |
+| 6 | 정상 미감지(`no_object`) | 후방 NO_OBJECT·거리 없음, 탑승자 존재=false·인원수=0 | 7 |
+| 7 | 범위 밖 오류(`invalid`) | 잘못된 후방 값이 INVALID·값 없음으로 전달 | 7 |
+| 8 | 센서 무응답(`no_echo`) | unusable/FAULT를 정상 값으로 바꾸지 않음 | 3 |
+| 9 | 센서 복구(`recover`) | RECOVERING 후 새 유효 후방 60cm | 10 |
+| 10 | CAN 복구 이후 새로운 관측(`restored`) | 가상 단절 이후 생성된 새 유효 관측 소비 | 11 |
+| 11 | 최초 미수신(`initial_no_data`) | 초기 값 없음 유지. 0개 수신을 정상 값 전달 성공으로 취급하지 않음 | 0 |
+| 합계 | 환경·탑승자·후방 표시용 상태 | 환경 12 + 탑승자 12 + 후방 48 | 72 |
+
+<a id="section-3"></a>
+## 3. 전체 시험 항목 및 결과
+
+다음은 기존 실행 기록 전체의 시험군 단위 목록이다. 개별 시험을 합산해 전체 E2E 성공이나 요구사항 충족률을 계산하지 않는다.
+
+| 시험 항목 | 실제 확인한 기능 | 시험 수치 | 시험 결과 | 설계 대비 검증 범위 |
+|---|---|---|---|---|
+| Domain 기본 기능 | 애플리케이션·인터페이스·보드 경계 회귀 | 10/10 | 단위 시험 통과(`UNIT_TEST_PASS`) | 시험한 로컬 상태·정책 경계. 공통 소프트웨어 전체의 새 실행 아님 |
+| 상태 전달 | 상태 게시·유효성·만료·연결/Session 변경·도어/상태 조회 경계 | 16/16 | 부분 통합 통과(`HOST_INTEGRATION_PASS`) | 기본 7 + 추가 9개 시나리오의 전달·차단 범위 |
+| 실제 Domain Context | 복사·불일치·변경·만료·중복·수용 제한 | 8/8 | `HOST_INTEGRATION_PASS` | 실제 제품 bridge 연결 구간 |
+| 후방 위험 판단 | 100/400·401/700·701/1000mm 경계와 품질 처리 | 5/5 | `HOST_INTEGRATION_PASS` | 시험한 위험 정책 범위 부합, 실제 거리 측정 미검증 |
+| VSS 단발성 이벤트 | 도어 결과 대체 입력, 발생 식별·재시도·만료·중복 | 5/5 | `HOST_INTEGRATION_PASS` | Event 생성/전달 기반. 실제 차량 이벤트 전체 연계와 구분 |
+| Network C2 상태 슬롯 | 상태 저장 슬롯과 전달 경로 | 1/1 | `HOST_INTEGRATION_PASS` | 시험한 C2 경계. 공통 구성의 슬롯 5개와 구형 initializer 차이는 4.2절에 구분 |
+| CIS RTD Mock | 시험용 센서/드라이버 환경의 Network·상태·오류 | 36/36 | 가상 하드웨어 경계 검증(`MOCK_VERIFIED`) | 실제 센서·RTD 하드웨어 실행 아님 |
+| ESP32 Gateway | 통신 Frame·Gateway 기본 경계 | 2/2 | `HOST_INTEGRATION_PASS` | 시험한 Gateway 처리 부분 |
+| ESP32 Adapter | 등록·Context·만료·안전 제한 | 6/6 | `HOST_INTEGRATION_PASS` | 시험한 Adapter·Fixture 부분 |
+| ESP32 State Interop | 상태 데이터 상호운용 | 1/1 | `HOST_INTEGRATION_PASS` | 소프트웨어 상태 처리 구간 |
+| Monitoring Core Interop | ESP32 Context → 실제 Domain 상태 게시 → ESP32 BLE Payload | 1/1 | `HOST_INTEGRATION_PASS` | 단일 Host 부분 경로. 장시간·실제 단말 전체 경로 아님 |
+| VSS 제품 시험 | 입력·우선순위·Playback 요청·오류·설정 | 45개 그룹 / 132,998개 검사 조건 통과(45 groups / 132,998 checks), 0 failed | `MOCK_VERIFIED` | 실제 VSS 제품 로직과 Mock 출력 경계 |
+| Android 단위 시험 | Decoder·저장·표시·연결 관리 등, 앱 내부 DEMO 포함 | 404/404 | `UNIT_TEST_PASS` | XML 32개, failure/error/skip 0. 전체 ECU 연결 시험 수 아님 |
+| Android 추가 Payload 소비 | 실제 ESP32 생성 BLE 데이터 72개를 제품 표시용 상태로 처리 | 1/1 | `UNIT_TEST_PASS` | 초기 연결 조건의 센싱 정보 소비 |
+| 기존 관리자 보조 회귀 | 환경·탑승자·Warning·Event manager | 4/4 | 기존 단위/Host 보조 결과 통과 | 해당 관리자 부분. 새로운 전체 통합 결과 아님 |
+| 이전 연결 구성 보조 회귀 | 이전 bridge/dispatch/query 구성 | 7/7 | 기존 Host 보조 결과 통과 | 실제 Domain Context 8/8과 구분하며 최종 구성 검증으로 승격하지 않음 |
+
+후방·Event·슬롯의 기존 묶음 11/11은 위 5/5 + 5/5 + 1/1과 같다. VSS checks는 assertion/build/config/tool 검사 조건 수이며 독립 시나리오 132,998개가 아니다. Android 404개와 추가 1개는 전체 405개 회귀 시험을 다시 실행한 결과가 아니다. 단계별 통합 경로의 판정은 2절, 상세 관찰과 데이터는 부록 A를 적용한다.
+
+<a id="section-4"></a>
+## 4. 정상 및 예외 상황 시험
+
+### 4.1 제품 동작의 정상·오류·복구 경계
+
+| 시험 상황 | 설계 기대 동작 | 실제 관찰 결과 | 판정 | 검증 한계 |
+|---|---|---|---|---|
+| 정상 환경 데이터 | 값·단위·품질을 보존해 상태 제공 | 23.5°C·55%·300 lux가 초기 유효 연결에서 앱 표시용 상태에 반영 | 해당 전달 시험 범위 부합 | 실제 측정 정확도·무선·화면 미검증 |
+| 후방 위험 단계 변화 | 유효 거리로 주의·긴급 판단, VSS 우선순위 전환 | 100→60→30→60→100cm에 CLEAR·CAUTION·EMERGENCY·CAUTION·CLEAR | 단계별 통과, 시험 범위 부합 | 후보 정책 승인·물리 출력·실시간 성능 미검증 |
+| 위험 해제 | 새 유효 CLEAR에서 위험 후보 제거·중단 | VSS stop 요청 후 `playback_present=0` | 시험 범위 부합 | 스피커 전기·음향 출력 종료 측정 아님 |
+| 정상 미감지 | 유효한 미감지를 오류·무응답과 구분 | `NO_OBJECT`, 거리 없음, VSS idle. echo 38000us의 유효 응답 사용 | 시험 범위 부합 | 실제 센서의 미감지 정확도 미검증 |
+| 탑승자 존재·인원 | 존재·인원·독립 품질 전달 | 탑승자 2명 및 존재=false/0명 표시용 상태 확인 | 전달 부분 부합 | 실제 영상 인식 구현·정확도 미확인 |
+| 센서 범위 밖 오류 | 무효 값을 정상 위험으로 승격하지 않음 | OUT_OF_RANGE/INVALID 및 값 없음, non-OK warning 관찰 | 시험한 차단 동작 부합 | 실제 전기적 센서 고장 시험 아님 |
+| 센서 무응답 | 미감지로 오인하지 않고 품질 저하 | no echo에서 NO_DATA/FAULT·unusable 처리 | 시험 범위 부합 | 물리 echo 수신·배선 미검증 |
+| 최초 데이터 미수신 | 값이 없는 상태를 정상값으로 생성하지 않음 | 초기 store 값 없음·Payload 0개 유지 | 시험한 차단 동작 부합 | 정상 센싱 전달 성공으로 합산하지 않음 |
+| 유효 시간 만료 | 과거 상태를 현재 정상으로 계속 표시하지 않음 | 기존 TTL/표시 freshness에 따른 상태 저하·게시 차단 | 시험한 관측 범위 부합 | Status/Fault TTL 계약과는 별개 |
+| INVALID/STALE/NO_DATA | 원인·품질을 구분 | 환경·탑승자·후방의 상태 해석과 표시용 품질 처리 | 해당 Host/단위 시험 범위 부합 | 모든 ECU·값 조합의 전체 연계 아님 |
+| 원본 AGE | 재전송·새 BLE 수신으로 과거 관측을 새로 만들지 않음 | 원본 AGE 609ms 보존, STALE 처리 및 시간 진행 후 정상 유지 차단 | 해당 시험 범위 부합 | 실제 ECU 시간 동기화·지연 실측 아님 |
+| 통신 단절 | 입력 상실 시 제한 정책으로 안전 종료 | 가상 CAN 4000..4800 tick 단절, VSS 제한 종료 | 해당 경계 통과 | 물리 CAN bus-off·UART/BLE 단절 미검증 |
+| 새로운 유효 관측·복구 | 새 관측으로만 유효 상태 복구 | FAULT→RECOVERING→새 측정 및 CAN 복구 후 CAUTION 재선택 | 시험 범위 부합 | 동일 앱 세션 전체 재연결 성공 아님 |
+| 중복·역순 데이터 | 중복 실행·과거 데이터 정상 승격 금지 | 기존 Host에서 sequence·generation·중복/역순 수용·차단 검사 통과 | Host 시험 대상 부분 부합 | 모든 노드 동시 운용의 순서 보장 아님 |
+| Sequence·시간 rollover | u32 경계에서도 수명·순서를 보존 | 기존 duplicate/expiry/rollover 경계 검사 통과 | Host 시험 대상 부분 부합 | MCU 시간·스케줄링 실기 미검증 |
+| Queue 처리·만료 | 미제출 취소·만료, 제출 직전 AGE 반영 | 기존 UART queue/AGE/codec 및 `queued_revoke` 등 경계 확인 | Host 시험 대상 부분 부합 | 이미 Driver에 제출된 Frame의 취소를 보장한 결과 아님 |
+| Context·Session 변경 | 다른 연결·세션·만료 근거의 재사용 금지 | `missing_session`·`session_change`·불일치·만료에서 제한 | 안전 차단 부분 부합 | 실제 단말 등록·장시간 Context 유지 미검증 |
+| 인증 근거 부족 | 신뢰·실행 근거 부족 시 보호된 경로 제한 | unknown/stale/누락에서 admission 차단 | 차단 로직 시험 범위 부합 | 신뢰된 실기 인증·등록 성공 근거 아님 |
+| 차량 제어 차단 | gate·권한 미충족에서 실제 제어 금지 | SessionReady=false와 제어 비활성 유지 | 차단 동작 부합, 차량 제어 기능은 미충족/미검증 | 실제 잠금·공조·조명·완료 피드백 없음 |
+| VSS Warning | 중앙이 정한 현재 위험만 선택·중단 | 실제 Warning 소비·중재·전이·idle 확인 | E2E-01 시험 범위 부합 | 실제 스피커 미검증 |
+| VSS One-shot | 발생 식별·중복·기한·중단 정책 적용 | 기존 Event 5/5와 VSS 제품 부분 시험 유지 | 처리 기반 부분 부합 | 추가 `0x160` 전체 소비·실제 차량 이벤트 연계 보류 |
+| 상태·오류 전달 제한 | 유효한 Status/Fault를 앱까지 제공 | CIS/VSS의 TTL 미설정으로 모바일 전달 제한 | 차단은 정상, 해당 전달 요구는 미충족 | 승인된 수명·게시·중계·표시·복구 검증 필요 |
+
+### 4.2 시험 환경 문제와 제품 기능 오류의 구분
+
+다음은 기존 시험 당시의 환경·구성 오류와 처리 기록이다. 제품 기능 실패, 미구현 계약, 시험 인프라 문제를 구분하며 이번 개편에서 오류 수정이나 재실행을 하지 않았다.
+
+| 항목 | 기존 관찰·처리 | 분류와 판정 |
+|---|---|---|
+| Windows 경로 | 긴 object/dependency 경로로 구형 전체 Host build 제한 | 필요한 최소 target·짧은 build 경로 사용. 전체 구형 환경의 성공으로 확대하지 않음 |
+| 구형 initializer | VSS 상태 슬롯 추가 전 4개 초기화와 5개 계약이 불일치해 `-Werror` | 보존된 시험 구성의 호환성 문제. 공통 시험 구성의 슬롯·source 연결 수정과 구분 |
+| 등록된 CTest 실행 파일 미생성 | `EXCLUDE_FROM_ALL`로 6개 Fixture가 등록만 되고 기본 build에는 없음 | 해당 Adapter 6/6과 core 1/1의 실제 실행을 구분; 미실행을 PASS로 변경하지 않음 |
+| 실제 bridge 선택 | 이전 시험 스크립트가 다른 bridge/owner를 선택 | 실제 Domain 제품 bridge로 Context 8/8, owner와 core 1/1 확인. 이전 7/7은 보조 결과 |
+| VSS Clock 연결 | 초기 Adapter가 부팅 전 Frame을 같은 수신 시각에 몰아 관찰 mask 1021/1023 | 시험용 Clock 매핑만 수정해 간격 보존 후 기존 실행에서 1023/1023 확인 |
+| Host 링크·도구 | `net_load_traffic.c` 의존성, MinGW `timespec_get` 부재, ESP_LOG variadic macro 모드 | 시험 CMake/Adapter만 연결. benchmark는 `clock()`로 대체하고 제품 시간은 기존 HAL Mock 유지 |
+| 시험 선택 오류 | 최초 `cis_node_` 선택이 0개 | 해당 결과 제외 후 실제 `^cis_node\.`로 36/36 확인 |
+| 권한·환경 설정 | 첫 ESP32 빌드의 환경 권한 문제 | 당시 같은 명령의 유효 실행 결과와 구분. 제품 기능 오류로 판정하지 않음 |
+
+실행한 제품 기능 시험에서 FAIL은 발견되지 않았다. 그러나 차단·미실행·보류·실기 미검증 구간을 포함하여 전체 제품에 오류가 없다고 선언하지 않는다.
+
+<a id="section-5"></a>
+## 5. SR/SysRS 대비 최종 구현 현황
+
+### 5.1 구현 상태·실제 시험 결과·설계 대비 판정
 
 구현 상태는 제품 로직의 존재와 완성 범위를, 검증 상태는 실제 실행한 경계와 관찰 결과를 나타낸다. 아래 요구사항 범위는 추적할 기능군이며, 나열한 요구사항 전체의 충족이나 검증 완료를 뜻하지 않는다. 해당 시험의 입력·종료점과 미검증 조건을 함께 적용한다.
 
@@ -93,11 +211,12 @@ flowchart LR
 |---|---|
 | 구현 완료 | 명시한 모듈·기능 경계의 제품 로직 확인. 시스템 전체 실행·실기 검증과 별개 |
 | 부분 구현 | 기반 로직 또는 일부 처리만 존재 |
-| 구현 후 보완 필요 | 제품 로직은 있으나 운용 계약·구성·연속 동작 보완 필요 |
+| 구현 후 수정·보완 필요 | 제품 로직은 있으나 운용 계약·구성·연속 동작 보완 필요 |
 | 미구현 | 검토한 제품 범위에서 해당 기능 또는 연결이 구현되지 않음 |
 | 연계 미완료 | 양단의 일부 로직이 있어도 전체 흐름을 완성하지 못함 |
 | 구현 확인 불가 | 제품 코드·구성·실행 근거를 확보하지 못해 구현 유무를 확정할 수 없음 |
-| 개발 범위 제외 | 초기 설계는 남아 있으나 현재 개발 대상에서 제외·보류 |
+| 개발 보류 | 초기 설계는 유지하되 현재 구현·연계를 진행하지 않음 |
+| 개발 범위 제외 | 초기 요구를 삭제하지 않고 현재 개발 대상에서 제외 |
 
 | 검증 상태 | 한글 의미와 적용 범위 |
 |---|---|
@@ -105,7 +224,7 @@ flowchart LR
 | `HOST_INTEGRATION_PASS` | 부분 통합 시험 통과. Host에서 연결한 제품 모듈 구간에 한정 |
 | `UNIT_TEST_PASS` | 단위 시험 통과. 개별 로직·상태 처리 범위 |
 | `MOCK_VERIFIED` | 가상 하드웨어 경계 검증. 실제 센서·통신·출력 성공을 뜻하지 않음 |
-| `BLOCKED` | 의존성·계약·안전 조건 부족으로 경로 검증 차단 |
+| `BLOCKED` | 필요한 계약·구현·의존성 부족으로 시험 또는 연계 차단 |
 | `DEFERRED` | 현재 지원 범위에서 시험 또는 기능 연계 보류 |
 | `FAIL` | 실제 실행한 시험에서 실패 확인 |
 | `NOT_RUN` | 해당 시험 미수행 |
@@ -113,99 +232,73 @@ flowchart LR
 | `BUILD_NOT_RUN` | 최종 소프트웨어 기준의 신규 Target 빌드 미수행 |
 | `REPRODUCTION_NOT_RUN` | 경로를 정리한 재현 환경·스크립트를 실행하지 않음 |
 
-### 3.2 기능별 요구사항 추적
 
-검증 열의 SIL/E2E ID는 8절과 부록 A에 연결된다. BCM 및 다른 담당 영역의 코드 미확보를 시스템 전체의 미구현으로 단정하지 않는다.
+| 설계 대비 판정 | 의미 |
+|---|---|
+| 시험 범위 부합 | 실제 시험한 동작이 기존 설계 의도와 일치. 개별 요구사항 전체 충족을 뜻하지 않음 |
+| 부분 부합 | 일부 기능 또는 명시된 조건에서만 설계 동작을 확인 |
+| 미충족 | 설계가 요구한 기능·실행·전달 연계가 미완료 |
+| 미검증 | 실제 시험을 하지 않아 충족 여부 판단 불가 |
 
-| 기능 | 관련 요구사항 ID | 초기 설계 내용 | 최종 구현 상태 | 실제 구현 내용 | 검증 결과 | 남은 사항 |
+예를 들어 VSS 상태의 Domain 저장은 시험 범위 부합이지만 모바일 전달은 미충족이다. 그 경로가 fail-closed로 안전하게 차단됐다는 시험 결과는 모바일 전달 요구의 충족 판정과 다르다.
+
+### 5.2 기능별 구현·시험·설계 판정
+
+첫 열은 구현 상태, 시험 결과 열은 실제 실행 결과, 설계 판정 열은 요구 동작과의 비교다. 요구사항 범위를 나열한 것은 추적 대상 기능군을 표시한 것이며 모든 개별 요구의 검증 완료를 뜻하지 않는다. 관련 SIL/E2E ID는 2·3절과 부록 A를 적용한다.
+
+| 구분(구현 상태) | 기능 | 관련 설계 문서·요구사항·초기 목표 | 실제 구현 범위 | 시험 결과 | 설계 대비 판정 | 필요한 조치 |
 |---|---|---|---|---|---|---|
-| 중앙 상태 관리 | COM-SYS-QLT-001, COM-SYS-CTR-002 | 관측·차량 상태와 품질을 중앙에서 관리 | 구현 완료: 상태 저장·조회 경계 | VehicleStateManager와 상태/관측 binding, snapshot 관리 | SIL-01/03/05, E2E-03의 Host 시험 대상 부분 검증 | 실제 ECU 상태 입력, 모든 기능·값 조합 |
-| 요청·명령·결과 | COM-SYS-REQ-001~003 | 동일 요청 식별, command와 결과 연결, 기한 관리 | 부분 구현 / 차량 완료 연계 미완료 | RequestManager·CommandManager·ResultManager·Coordinator와 local admission | SIL-07 및 관련 Host 회귀 부분 통과 | BCM 실제 수락·구동·완료, 전체 기한 적합성 |
-| 후방 위험 판단 | COM-SYS-REAR-001~007 | 유효 거리로 주의·긴급·해제 판단 | 구현 완료: 시험한 현재 위험 정책 | VssWarningManager, 품질·순번·age 기반 판단과 Warning 게시 | SIL-02, E2E-01/02 단계별 시험 대상 부분 검증 | 후보 정책의 적용 승인, 실제 센서·CAN·음향 |
-| Network 통신 | COM-SYS-REQ-001~003, COM-SYS-QLT-001, COM-SYS-MON-001 | 의미·원본 정보를 보존하는 CAN FD/UART 전달 | 구현 완료: 시험한 codec·수용·전달 경계 | CAN/UART encoder·decoder, CRC, 수신 수용, 큐·순서·수명 관리 | SIL-01~06, CIS RTD Mock 및 E2E-01~03 | 후보 ABI/시간 계약 정합, 물리 링크·전체 동시 운용 |
-| CIS 환경 | CIS-SYS-FUN-008~013/020~026 | 온도·습도·조도 및 독립 품질·최신성 제공 | 구현 완료: 관측 처리·전달 경계 | 실제 env/lux 처리, 오류·만료·복구, CAN 생성 | SIL-01/05, E2E-02의 해당 관측 부분 검증 | 실제 측정 정확도·물리 드라이버·전 값 조합 |
-| CIS 후방 거리 | CIS-SYS-FUN-014~015/020~026 | 거리 측정값과 유효성 제공 | 구현 완료: 환산·품질·상태 경계 | echo/no echo 입력 처리, OUT_OF_RANGE·NO_OBJECT·복구 구분 | SIL-02, E2E-01/02 | 실제 HC-SR04 타이밍·정확도 |
-| CIS 탑승자 | CIS-SYS-FUN-003~007/027 | 존재·인원수·신뢰성 제공 | 부분 구현 / 실제 인식 구현 확인 불가 | Vision 결과의 UART-C 해석·관측 처리·CAN 전달 | SIL-03, E2E-02의 상태 전달 부분 검증 | 실제 Raspberry Pi 영상 인식·카메라·전체 정확도 |
-| VSS Warning | VSS-SYS-FUN-001~020/042~044, VSS-SYS-INT-004~006 | 확정 위험의 우선순위·후방 전이·중복 처리 | 구현 완료: 의미 수용·중재·음향 선택 경계 | 실제 Input/Store/Policy/Playback/Audio 요청 | SIL-02/06, E2E-01 및 기존 VSS Host 시험 대상 부분 검증 | 실제 스피커, 모든 음원·성능·실기 중재 |
-| VSS One-shot | VSS-SYS-FUN-011/028~032/039~041 | 이벤트에 따른 단발성 음향, 기한·중복 관리 | 부분 구현 / 이벤트 연계 미완료 | Domain Event, VSS 단발성 소비 및 BCM Result Fixture | SIL-06 부분 통과, 추가 `0x160` 연결 `DEFERRED` | 실제 BCM·차량 사용 시작/종료 이벤트 공급 |
-| VSS 상태·Fault | VSS-SYS-FUN-021 | 동작·서비스 수준·오류 제공 | 구현 후 보완 필요 | 실제 Status 생성과 Domain 저장 | E2E-03 저장까지 `HOST_INTEGRATION_PASS` | SOURCE_AGE TTL·모바일 전달 `BLOCKED` |
-| ESP32 Gateway | COM-SYS-AUT-001~002, COM-SYS-DK-001 | 단말·Session 확인, BLE↔UART 의미 중계 | 구현 완료: 시험한 Gateway 기반 / 연속 운용 보완 필요 | Parser·Gateway·Context metadata·queue·BLE Payload 생성 | Gateway/Adapter/Interop 및 E2E-02의 부분 검증 | 실제 BLE/UART·등록 저장소 실기·연속 Context |
-| Digital Key | COM-SYS-DK-001~004, MB-SYS-DK-001~006 | 등록·연결·새 접근 근거에 따른 자동 해제 | 부분 구현 / Auto Unlock 연계 미완료 | 등록·Session·요청 차단 기반, UNKNOWN/NO_DATA 근접 처리 | SIL-07 안전 차단 부분 검증, 실제 성공 `BLOCKED` | 신뢰된 근접 이력·차량 조건·BCM 완료 |
-| MOBILE 표시 | MB-SYS-DSP-001~005, MB-SYS-SEM-001~002/007~008 | 수신 상태·품질·원본 age 표시 | 구현 완료: Decoder·저장·표시용 상태 경계 | MessageCodec·StateStore·DisplayProjector·FreshnessEvaluator | Android 단위 시험 및 E2E-02 Payload 소비 | 실제 UI·BLE 수신·단말 lifecycle |
-| MOBILE 요청·조회 | MB-SYS-REQ-001~012, MB-SYS-CON-001~006 | 인증된 요청, 결과 구분, 복구 후 최신 상태 확인 | 부분 구현 / 보호된 차량 경로 연계 미완료 | 요청·결과·연결 관리, 안전 조건에 따른 제어 차단 | SIL-04/07 및 단위 시험 대상 부분 검증 | 실제 보호된 Query/Result·장시간 재연결·차량 완료 |
-| BCM 도어 | BCM-SYS-CMD-001~006, BCM-SYS-DL-001~009 | 잠금/해제 실행 및 목표 상태 확인 | 구현 확인 불가: BCM 제품 미확보 | Domain/Network의 명령·상태·결과 기반만 확인 | SIL-06/07의 Fixture 경계만 검증, 실제 실행 `BLOCKED` | BCM 제품·물리 잠금/개폐·완료 결과 |
-| BCM 공조·자동 제어 | BCM-SYS-CL-001~008, COM-SYS-CTR-001 | Fan·냉각/가열·목표 온도·자동 중재 | BCM 구현 확인 불가 / 중앙 자동 정책 연계 미완료 | 요청·DTO·상태 전달 기반, 완성된 자동 공조 흐름 미확인 | 실제 실행 `NOT_RUN`/`BLOCKED` | 정책·피드백·Fan/온도 장치·로컬 보호 |
-| BCM 실내 조명 | BCM-SYS-AL-001~007 | 알림·밝기·색상 적용과 확인 | 구현 확인 불가 / 실행 연계 미완료 | Domain/Network 조명 인터페이스와 상태 소비 기반 | 실제 적용·점등 `NOT_RUN` | BCM 제품·적용/실제 점등 구분 |
-| WINDOW | WIN-SYS-CMD-001~008, WIN-SYS-MOT-001~007, WIN-SYS-AP-001~007 | 이동·위치·끼임 보호 | 개발 범위 제외: 구현 보류 | 메시지·인터페이스 설계 유지 | `DEFERRED`, 실기 `BOARD_NOT_TESTED` | 실행 ECU·모터·위치·Anti-Pinch 전체 연계 |
-| EXTERIOR_LIGHT | ELS-SYS-CMD-001~007, ELS-SYS-OUT-001~007 | 외부 조명 명령·상태·보호 | 개발 범위 제외 | 초기 설계는 보존, 현재 적용 조명은 BCM INTERIOR_LIGHT | `DEFERRED`/`NOT_RUN` | 해당 기능 완료 또는 요구 충족으로 취급하지 않음 |
-| 공통 품질·최신성 | COM-SYS-QLT-001, COM-SYS-MON-001, MB-SYS-SEM-007~008 | 원본 품질·시점·순서 및 표시 만료 | 구현 완료: 시험한 관측 경계 / Status 보완 필요 | generation·sequence·AGE 보존, 수신 반복으로 원본 갱신 금지 | SIL-05, E2E-01~03 해당 경계 부분 검증 | Status TTL 및 모든 source 정책 |
-| 공통 안전·오류 | COM-SYS-AUT-001~002, COM-SYS-CTR-003 | 인증·품질·실행 보호 분리, 실패 시 안전 제한 | 구현 완료: 확인한 차단 경계 | 누락·만료·불일치에서 차단, 기능 gate 기본 비활성 | SIL-07 및 오류 경계 부분 검증 | 실제 BCM 자체 보호·전기적 차단·MCU 실시간성 |
+| 구현 완료: 상태 저장·조회 경계 | 중앙 상태 관리 | SR 제11절 / SysRS 제2·3절; COM-SYS-QLT-001, COM-SYS-CTR-002. 목표: 관측·차량 상태와 품질을 중앙에서 관리 | VehicleStateManager와 상태/관측 binding, snapshot 관리 | SIL-01/03/05, E2E-03의 Host 시험 대상 부분 검증 | 시험 범위 부합: 상태 저장·품질 처리 | 실제 ECU 상태 입력, 모든 기능·값 조합 |
+| 부분 구현 / 차량 완료 연계 미완료 | 요청·명령·결과 | SR 제11절 / SysRS 제2·3절; COM-SYS-REQ-001~003. 목표: 동일 요청 식별, command와 결과 연결, 기한 관리 | RequestManager·CommandManager·ResultManager·Coordinator와 local admission | SIL-07 및 관련 Host 회귀 부분 통과 | 부분 부합: 처리 기반. 실제 차량 완료 연계 미충족 | BCM 실제 수락·구동·완료, 전체 기한 적합성 |
+| 구현 완료: 시험한 현재 위험 정책 | 후방 위험 판단 | SR 제11절 / SysRS 제2·3절; COM-SYS-REAR-001~007. 목표: 유효 거리로 주의·긴급·해제 판단 | VssWarningManager, 품질·순번·age 기반 판단과 Warning 게시 | SIL-02, E2E-01/02 단계별 시험 대상 부분 검증 | 시험 범위 부합: 해당 위험 정책·전이 | 후보 정책의 적용 승인, 실제 센서·CAN·음향 |
+| 구현 완료: 시험한 codec·수용·전달 경계 | Network 통신 | SR 제11절 / SysRS 제2·3절, Network Interface v2 r1; COM-SYS-REQ-001~003, COM-SYS-QLT-001, COM-SYS-MON-001. 목표: 의미·원본 정보를 보존하는 CAN FD/UART 전달 | CAN/UART encoder·decoder, CRC, 수신 수용, 큐·순서·수명 관리 | SIL-01~06, CIS RTD Mock 및 E2E-01~03 | 시험 범위 부합: 시험한 생성·해석·수용 경계 | 후보 ABI/시간 계약 정합, 물리 링크·전체 동시 운용 |
+| 구현 완료: 관측 처리·전달 경계 | CIS 환경 | SR 제6절 / SysRS 제5절; CIS-SYS-FUN-008~013/020~026. 목표: 온도·습도·조도 및 독립 품질·최신성 제공 | 실제 env/lux 처리, 오류·만료·복구, CAN 생성 | SIL-01/05, E2E-02의 해당 관측 부분 검증 | 시험 범위 부합: 값 환산·품질·전달 | 실제 측정 정확도·물리 드라이버·전 값 조합 |
+| 구현 완료: 환산·품질·상태 경계 | CIS 후방 거리 | SR 제6절 / SysRS 제5절; CIS-SYS-FUN-014~015/020~026. 목표: 거리 측정값과 유효성 제공 | echo/no echo 입력 처리, OUT_OF_RANGE·NO_OBJECT·복구 구분 | SIL-02, E2E-01/02 | 시험 범위 부합: 거리·품질·상태 처리 | 실제 HC-SR04 타이밍·정확도 |
+| 부분 구현 / 실제 인식 구현 확인 불가 | CIS 탑승자 | SR 제6절 / SysRS 제5절; CIS-SYS-FUN-003~007/027. 목표: 존재·인원수·신뢰성 제공 | Vision 결과의 UART-C 해석·관측 처리·CAN 전달 | SIL-03, E2E-02의 상태 전달 부분 검증 | 부분 부합: 상태 전달. 실제 인식 미검증/구현 확인 불가 | 실제 Raspberry Pi 영상 인식·카메라·전체 정확도 |
+| 구현 완료: 의미 수용·중재·음향 선택 경계 | VSS Warning | SR 제8절 / SysRS 제7절; VSS-SYS-FUN-001~020/042~044, VSS-SYS-INT-004~006. 목표: 확정 위험의 우선순위·후방 전이·중복 처리 | 실제 Input/Store/Policy/Playback/Audio 요청 | SIL-02/06, E2E-01 및 기존 VSS Host 시험 대상 부분 검증 | 시험 범위 부합: 후방 음향 선택·중단 | 실제 스피커, 모든 음원·성능·실기 중재 |
+| 부분 구현 / 이벤트 연계 미완료 | VSS One-shot | SR 제8절 / SysRS 제7절; VSS-SYS-FUN-011/028~032/039~041. 목표: 이벤트에 따른 단발성 음향, 기한·중복 관리 | Domain Event, VSS 단발성 소비 및 BCM Result Fixture | SIL-06 부분 통과, 추가 `0x160` 연결 `DEFERRED` | 부분 부합: 단발성 기반. 실제 입력·전체 소비 연계 미충족 | 실제 BCM·차량 사용 시작/종료 이벤트 공급 |
+| 구현 후 수정·보완 필요 | VSS 상태·Fault | SR 제8절 / SysRS 제7절; VSS-SYS-FUN-021. 목표: 동작·서비스 수준·오류 제공 | 실제 Status 생성과 Domain 저장 | E2E-03 저장까지 `HOST_INTEGRATION_PASS` | Domain 저장 시험 범위 부합. 모바일 상태·오류 전달 미충족 | SOURCE_AGE TTL·모바일 전달 `BLOCKED` |
+| 구현 완료: 시험한 Gateway 기반 / 연속 운용 보완 필요 | ESP32 Gateway | SR 제7절 / SysRS 제3.2.8절, Network Interface v2 r1; COM-SYS-AUT-001~002, COM-SYS-DK-001. 목표: 단말·Session 확인, BLE↔UART 의미 중계 | Parser·Gateway·Context metadata·queue·BLE Payload 생성 | Gateway/Adapter/Interop 및 E2E-02의 부분 검증 | 부분 부합: 시험한 게이트웨이 경계 | 실제 BLE/UART·등록 저장소 실기·연속 Context |
+| 부분 구현 / Auto Unlock 연계 미완료 | Digital Key | SR 제7·11절 / SysRS 제3.2.6·6절; COM-SYS-DK-001~004, MB-SYS-DK-001~006. 목표: 등록·연결·새 접근 근거에 따른 자동 해제 | 등록·Session·요청 차단 기반, UNKNOWN/NO_DATA 근접 처리 | SIL-07 안전 차단 부분 검증, 실제 성공 `BLOCKED` | 부분 부합: 등록·차단 기반. Auto Unlock 전체 요구 미충족 | 신뢰된 근접 이력·차량 조건·BCM 완료 |
+| 구현 완료: Decoder·저장·표시용 상태 경계 | MOBILE 표시 | SR 제7절 / SysRS 제6절; MB-SYS-DSP-001~005, MB-SYS-SEM-001~002/007~008. 목표: 수신 상태·품질·원본 age 표시 | MessageCodec·StateStore·DisplayProjector·FreshnessEvaluator | Android 단위 시험 및 E2E-02 Payload 소비 | 부분 부합: 표시용 상태 처리. 실제 화면 미검증 | 실제 UI·BLE 수신·단말 lifecycle |
+| 부분 구현 / 보호된 차량 경로 연계 미완료 | MOBILE 요청·조회 | SR 제7절 / SysRS 제6절; MB-SYS-REQ-001~012, MB-SYS-CON-001~006. 목표: 인증된 요청, 결과 구분, 복구 후 최신 상태 확인 | 요청·결과·연결 관리, 안전 조건에 따른 제어 차단 | SIL-04/07 및 단위 시험 대상 부분 검증 | 부분 부합: 요청·연결 기반. 보호된 Query/Result·제어 연계 미충족 | 실제 보호된 Query/Result·장시간 재연결·차량 완료 |
+| 구현 확인 불가: BCM 제품 미확보 | BCM 도어 | SR 제5절 / SysRS 제4절; BCM-SYS-CMD-001~006, BCM-SYS-DL-001~009. 목표: 잠금/해제 실행 및 목표 상태 확인 | Domain/Network의 명령·상태·결과 기반만 확인 | SIL-06/07의 Fixture 경계만 검증, 실제 실행 `BLOCKED` | BCM 자체 구현·실기 미검증. 전체 차량 실행 연계 미충족 | BCM 제품·물리 잠금/개폐·완료 결과 |
+| BCM 구현 확인 불가 / 중앙 자동 정책 연계 미완료 | BCM 공조·자동 제어 | SR 제5절 / SysRS 제4절; BCM-SYS-CL-001~008, COM-SYS-CTR-001. 목표: Fan·냉각/가열·목표 온도·자동 중재 | 요청·DTO·상태 전달 기반, 완성된 자동 공조 흐름 미확인 | 실제 실행 `NOT_RUN`/`BLOCKED` | 실행 제품 미검증. 자동 제어·피드백 전체 연계 미충족 | 정책·피드백·Fan/온도 장치·로컬 보호 |
+| 구현 확인 불가 / 실행 연계 미완료 | BCM 실내 조명 | SR 제5절 / SysRS 제4절; BCM-SYS-AL-001~007. 목표: 알림·밝기·색상 적용과 확인 | Domain/Network 조명 인터페이스와 상태 소비 기반 | 실제 적용·점등 `NOT_RUN` | 실행 제품 미검증. 실제 적용·완료 연계 미충족 | BCM 제품·적용/실제 점등 구분 |
+| 개발 보류 | WINDOW | SR 제9절 / SysRS 제8절; WIN-SYS-CMD-001~008, WIN-SYS-MOT-001~007, WIN-SYS-AP-001~007. 목표: 이동·위치·끼임 보호 | 메시지·인터페이스 설계 유지 | `DEFERRED`, 실기 `BOARD_NOT_TESTED` | 현재 요구 기능 미충족(개발 보류), 실기 미검증 | 실행 ECU·모터·위치·Anti-Pinch 전체 연계 |
+| 개발 범위 제외 | EXTERIOR_LIGHT | SR 제10절 / SysRS 제9절; ELS-SYS-CMD-001~007, ELS-SYS-OUT-001~007. 목표: 외부 조명 명령·상태·보호 | 초기 설계는 보존, 현재 적용 조명은 BCM INTERIOR_LIGHT | `DEFERRED`/`NOT_RUN` | 현재 요구 기능 미충족(개발 범위 제외) | 해당 기능 완료 또는 요구 충족으로 취급하지 않음 |
+| 구현 완료: 시험한 관측 경계 / Status 보완 필요 | 공통 품질·최신성 | SR 제11절 / SysRS 제2·3절; COM-SYS-QLT-001, COM-SYS-MON-001, MB-SYS-SEM-007~008. 목표: 원본 품질·시점·순서 및 표시 만료 | generation·sequence·AGE 보존, 수신 반복으로 원본 갱신 금지 | SIL-05, E2E-01~03 해당 경계 부분 검증 | 시험 범위 부합: 관측 품질·AGE. Status 계약은 별도 미완료 | Status TTL 및 모든 source 정책 |
+| 구현 완료: 확인한 차단 경계 | 공통 안전·오류 | SR 제11절 / SysRS 제2·3절; COM-SYS-AUT-001~002, COM-SYS-CTR-003. 목표: 인증·품질·실행 보호 분리, 실패 시 안전 제한 | 누락·만료·불일치에서 차단, 기능 gate 기본 비활성 | SIL-07 및 오류 경계 부분 검증 | 시험 범위 부합: 시험한 안전 차단. 차단된 기능 성공 아님 | 실제 BCM 자체 보호·전기적 차단·MCU 실시간성 |
+| 구현 후 수정·보완 필요 / 모바일 연계 미완료 | CIS Status/Fault 모바일 전달 | SR 제6·7.4절 / SysRS 제5·6절; CIS-SYS-FUN-020~026, MB-SYS-SEM-006. 목표: 자체 상태·오류 제공 | Status 0x320 생성·Domain 처리 입력. cisStatusTtlMs=0 | 19개 생성·전달 관찰 유지; 모바일 BLOCKED | 해당 모바일 상태·오류 전달 요구 미충족 | 승인된 원본 유효 시간·게시·중계·앱 상태·만료·복구 전체 확인 |
+| 미구현: 운영 구성의 Alive 공급 연결 / 연속 운용 보완 필요 | 장시간 연속 Monitoring | SR 제7.7절 / SysRS 제3.2.8·6절; COM-SYS-MON-001, MB-SYS-CON-004. 목표: 지속 상태·연결 유지 | 초기 Context 기반 전달은 구현, 주기적 실제 상태 공급 연결 없음 | 연속 입력에서 UART 17/BLE 7 이후 BLOCKED | 연속 전달 요구 미충족. 동일 세션 재연결 미검증 | Alive Provider·Context 유지 연결과 연속 운용·재연결 검증 |
+| 미구현: 확보된 범위의 자동 환기 실행 연결 | 자동 환기 | SR 제11.4절 / SysRS 제3.2.5절. 목표: 사용·이탈·환경·실행 피드백에 따른 환기 | 관측·인터페이스 기반은 있으나 완성된 자동 실행 경로 없음 | 실제 실행 NOT_RUN/DEFERRED | 해당 실행 연계 요구 미충족 | 정책·필수 관측·실행 ECU·피드백 연결 확인 |
+| 부분 구현 / 실제 입력 연계 미완료 | 차량 사용 시작·종료 안내음, 잔류·이탈 경고 | SR 제8·11.3절 / SysRS 제3.2.4·7절; VSS-SYS-FUN-028~029/034. 목표: 실제 차량 상황의 음향·경고 제공 | 단발성·경고 소비 기반과 일부 이벤트 처리만 확보 | SIL-06은 확보된 Fixture에 한정, 실제 발생 경로 NOT_RUN/DEFERRED | 기반 부분 부합, 실제 발생·전체 연계 미충족 | 승인된 사용/이탈·위험 생성원과 중재·이벤트 소비 연결 |
 
-자동 환기와 잔류 탑승자·사용자 이탈 경고의 초기 범위는 SR §11.3~11.4, SysRS §3.2.4~3.2.5 및 관련 음향 요구에 포함된다. 해당 차량 조건·위험 공급과 실제 실행 연계는 5절의 미완료 범위로 남긴다. 전체 요구사항 충족률은 산출하지 않는다.
 
-<a id="section-4"></a>
-## 4. 구현 완료 기능
-
-이 절의 구현 완료는 아래 명시된 제품 로직 경계에 한정한다. 기능별 시험 완료 범위는 8절, 실제 하드웨어 미검증 범위는 9절을 적용한다.
-
-| 기능 | 확인한 제품 로직·실행 모듈 | 구현한 경계와 실기 한계 |
-|---|---|---|
-| CIS 환경 | `env_on_reading/check_stale`, `lux_on_raw/check_stale`, `cis_app_init/run` | 입력 환산, 온·습도·조도별 품질과 만료, 새 관측 복구. 센서 정확도·물리 수신 미검증 |
-| CIS 후방 | `rear_on_echo/no_echo`, `rear_logic`, `cis_net_adapter_init/run` | 유효 거리·범위 밖·NO_OBJECT·no echo 구분 및 CAN 생성. 실물 거리 측정 미검증 |
-| CIS 탑승자 전달 | `CisApp_OnPiVisionResult`, `vision_on_result/check`, Network UART-C decoder | 제공받은 Vision 결과의 존재·인원·품질 처리 및 전달. 실제 인식 알고리즘 성능 미검증 |
-| Domain 상태 관리 | `vehicle_state_manager`, `domain_interface_state_binding`, `DomainRuntime_Init/Poll` | 외부 관측·상태 저장과 조회, source metadata 관리. 실제 모든 ECU 입력 미검증 |
-| Domain 위험·게시 | `VssWarningManager`, `domain_network_transition_binding`, `NetDomainSnapshot_Confirm`, `DomainSnapshotCommit_Notify` | 후방 위험 판단과 유효 snapshot 게시. Publish 성공을 차량 동작 성공으로 해석하지 않음 |
-| Network CAN/UART | `CisNet_Publish*`, `Net_MainFunction`, `net_upper_publish_*`, `net_upper_dispatch` | 실제 Frame 생성·해석·수용·전달 및 원본 정보 보존. 물리 버스·전압·링크 미검증 |
-| VSS 음향 처리 | `VssMain_Boot/LoopOnce`, `VssApp_OnDomainWarningState`, `VssInputNet_*`, Playback/AudioStream/AudioTx | 의미 입력에서 후보·우선순위·세션 전환·Audio 요청. 실제 스피커 출력 미검증 |
-| ESP32 상태 처리 | `gateway_adapter`, Context source metadata, `uart_m_transport_engine_feed`, mapper | 실제 UART Parser·Queue·AGE·BLE semantic Payload 생성. BLE 무선 송신 성공과 별개 |
-| Android 수신 상태 | `MessageCodec.decode` → `VehicleMessageMapper.apply` → `VehicleStateStore.apply/publish` → `DisplayProjector.project` | 실제 Payload에서 표시용 상태 생성과 품질 갱신. 실기 UI 렌더링 미검증 |
-| 안전 차단·수명 | Request/Command/Result 관리, Session/Context 검사, `FreshnessEvaluator` | invalid/stale/누락·세션 변경·만료·중복·rollover 처리. 차량 제어 성공 경로 미완료 |
-
-위 로직이 존재하는 것과 운용 기본 구성에서 활성화되는 것은 다르다. Host Fixture는 시험 대상 provider와 Publisher를 제한적으로 활성화하지만, 운영 기본 구성의 물리 제어·허용 기능을 활성화한 결과는 아니다.
-
-<a id="section-5"></a>
-## 5. 미구현 및 보류 기능
-
-| 기능 | 구현 상태 | 확보한 기반 또는 미확보 내용 | 검증 상태 |
-|---|---|---|---|
-| BCM 자체 실행·차량 제어 | 구현 확인 불가 / 연계 미완료 | 확정 BCM 제품 코드·실행 환경 미확보. 인터페이스·상태·Result Fixture만 확보 | 실제 ECU 실행 `BLOCKED`, 구동 `BOARD_NOT_TESTED` |
-| 도어 잠금·해제 전체 경로 | 부분 구현 / 연계 미완료 | 요청 식별·명령·결과·차단 기반 존재. 실제 BCM 수락·잠금/개폐·완료 근거 없음 | 실제 성공 `BLOCKED` |
-| Digital Key Auto Unlock | 부분 구현 / 연계 미완료 | 등록·Session 기반 존재. 신뢰된 FAR→NEAR 이력·차량 상태·BCM 확인 미충족 | 안전 차단 부분 검증, 성공 `BLOCKED` |
-| 자동 공조·Fan·온도 제어 | 연계 미완료 / 실행 코드 구현 확인 불가 | 확보한 중앙 제품 범위에서 자동 공조의 완성된 정책→실행 연결 미확인. BCM 제품 미확보 | `NOT_RUN`/`BLOCKED` |
-| 실내 조명 제어 | 부분 구현 / BCM 구현 확인 불가 | DTO·상태 소비와 적용 의미 존재. 실제 출력 및 피드백 연결 미확인 | `NOT_RUN`, 실기 `BOARD_NOT_TESTED` |
-| WINDOW·Anti-Pinch | 개발 범위 제외: 구현 보류 | 이동·위치·끼임 설계 유지. 실제 ECU 연결·구동·즉시 보호 미실행 | `DEFERRED` |
-| 자동 환기 | 연계 미완료 | 초기 조건은 설계에 있으나 사용/이탈·환경·창문/공조 피드백을 연결한 전체 운용 미완성 | `DEFERRED`/`NOT_RUN` |
-| EXTERIOR_LIGHT | 개발 범위 제외 | 초기 요구를 삭제하지 않고 현재 구현 대상에서 제외. 실내 조명과 구분 | `DEFERRED`/`NOT_RUN` |
-| Welcome/Goodbye | 부분 구현 / 이벤트 연계 미완료 | VSS 단발성 소비 기반은 있으나 실제 사용 시작/종료 provider·정책 미확정 | 실제 이벤트 연계 `DEFERRED` |
-| 잔류 탑승자 위험 경고 | 부분 구현 / 위험 공급 연계 미완료 | 탑승자 정보 전달과 VSS 경고 소비 기반을 차량 잔류 위험 판단 완료로 취급하지 않음 | `DEFERRED` |
-| 사용자 이탈 관련 경고 | 연계 미완료 | 이탈·도어/차량 조건·경고 생성원의 승인된 연결 미확인 | `DEFERRED`/`NOT_RUN` |
-| 보호된 Query/Result 경로 | 부분 구현 / 연계 미완료 | 로컬 snapshot 조회·결과 저장 기반과 Host 검사 존재. 보호된 원격 요청/조회·실제 완료의 전체 경로는 비활성/미완료 | 전체 연계 `BLOCKED` |
-| Domain Alive 상태 공급 | 미구현: 운영 구성의 provider 연결 | 기본 Alive 서비스만으로 유효한 운용 상태를 공급할 수 없음 | 연속 Monitoring `BLOCKED` |
-
-`QueryGet` API는 로컬 snapshot을 반환한다. 호출만으로 원격 ECU 조회가 전송되거나 오래된 상태가 최신 상태가 되지 않는다. 미구현·미확인·보류 기능을 시험용 정상값이나 임의 계약으로 우회하지 않았다.
+구현을 확인하지 못한 BCM·영상 인식 등은 다른 담당 영역 전체의 미구현으로 단정하지 않는다. WINDOW·끼임 방지와 EXTERIOR_LIGHT의 보류·제외는 초기 설계 요구 자체를 삭제한 것이 아니다. 소스 식별과 공통 제품 코드 사이의 상세 차이는 기존 Manifest 및 기술 근거에서 유지한다.
 
 <a id="section-6"></a>
-## 6. 구현 후 수정 및 보완 필요 사항
+## 6. 설계 미충족 및 수정·보완 필요 사항
 
-다음은 발견된 제약과 필요한 보완의 기록이다. 이번 작업에서 제품 소스·설정·계약을 수정하거나 해당 검증을 실행하지 않았다.
+연속 상태 전달과 CIS/VSS 상태·오류 모바일 제공의 미완료는 해당 설계 요구 미충족이다. 통신 후보 계약·펌웨어 구성·미실행 검증도 구분하여 다음에 필요한 보완으로 기록한다. 이번 작업에서 제품 소스·설정·계약을 수정하거나 해당 검증을 실행하지 않았다.
 
-### 6.1 장시간 Monitoring
+### 6.1 주기적 동작 상태 공급 로직과 장시간 Monitoring
 
 | 항목 | 현재 구현 상태 | 발견된 문제 | 시스템 영향 | 필요한 수정 또는 검증 | 관련 영역 |
 |---|---|---|---|---|---|
-| Alive provider | Context·Gateway·Publisher 경로 존재 | `NetDomainBoard_C2Config()`가 `alive_state`를 설치하지 않음. `alive_value()`는 INIT/NO_DATA로 대체 | 초기 유효 Context 이후 정상 연속 상태 전달을 보장하지 못함 | 실제 Domain 상태 공급 계약·provider 연결 및 연속 운용 검증 | Domain / Network / ESP32 |
-| 초기 구간과 연속 구간 | 초기 유효 Context의 독립 시나리오 전달 통과 | 전체 입력을 단일 Domain/ESP32 인스턴스에 공급하면 초기 Alive 750ms 만료 후 보호 Payload 전달 제한 | 장시간 Monitoring·동일 세션 전체 재연결 `BLOCKED` | 실제 Alive·Context 갱신, 단절/복구 시 동일 세션 동작 확인 | Domain / ESP32 / MOBILE |
+| Alive provider | Context·Gateway·Publisher 경로 존재 | `NetDomainBoard_C2Config()`가 `alive_state`를 설치하지 않음. `alive_value()`는 INIT/NO_DATA로 대체 | 초기 유효 Context 이후 정상 연속 상태 전달을 보장하지 못함 | 주기적 동작 상태 공급 로직(Alive Provider)의 계약·연결 및 연속 운용 검증 | Domain / Network / ESP32 |
+| 초기 구간과 연속 구간 | 초기 유효 Context의 독립 시나리오 전달 통과 | 전체 입력을 단일 Domain/ESP32 인스턴스에 공급하면 초기 Alive 750ms 만료 후 보호 Payload 전달 제한 | 연속 Monitoring `BLOCKED`, 동일 세션 전체 재연결은 차단 조건 하에서 미실행·미검증 | 실제 Alive·Context 갱신, 단절/복구 시 동일 세션 동작 확인 | Domain / ESP32 / MOBILE |
 
 시험 Adapter가 주기 Alive 서비스 전체를 구동하지 않는 제한도 있다. 그러나 서비스만 연결해도 provider 부재 시 INIT/NO_DATA가 생성되므로, READY를 반복 주입해 해결된 것으로 처리하지 않았다.
 
-### 6.2 CIS/VSS Status 및 Fault 모바일 전달
+### 6.2 CIS/VSS 상태·오류 모바일 전달과 원본 정보 유효 시간(SOURCE_AGE TTL)
 
 | 항목 | 현재 구현 상태 | 발견된 문제 | 시스템 영향 | 필요한 수정 또는 검증 | 관련 영역 |
 |---|---|---|---|---|---|
 | VSS Status/Fault | 실제 CAN 50개 생성·Domain 저장 | `vssStatusTtlMs=0`에서 `DomainIf_QueryGetVssStatus()`가 NOT_AVAILABLE | 50회 조회 모두 차단, UART/BLE 출력 0개 | 승인된 Status SOURCE_AGE TTL 및 상태 게시·만료·복구 정책 확정 | VSS / Domain / ESP32 / MOBILE |
 | CIS Status | 실제 `0x320` CAN 19개 생성·전달 | `cisStatusTtlMs` 미설정 | 환경·탑승자·후방 Payload 외 Status/Fault 모바일 경로 미완료 | CIS Status의 원본 수명·품질·전달 정책 확정 | CIS / Domain / MOBILE |
 
-이는 기존 fail-closed 정책의 결과다. 수신·저장 성공을 모바일 전달 성공으로 승격하지 않았고, wire/display의 메시지 timeout을 Domain 원본 TTL로 대신 적용하지 않았다.
+이는 기존 fail-closed 정책의 결과다. 안전 차단 자체는 정상이나 요구된 모바일 전달은 미충족이다. 수신·저장 성공을 모바일 전달 성공으로 승격하지 않았고, wire/display의 메시지 timeout을 Domain 원본 TTL로 대신 적용하지 않았다. 승인된 수명뿐 아니라 게시·원본 품질·만료/복구·ESP32 중계·Android 해석 및 표시용 상태 처리까지 확인해야 한다. TTL을 임의로 양수로 바꾸면 해결된다고 단정하지 않는다.
 
 ### 6.3 Network 설계와 실제 구현의 정합성
 
@@ -233,7 +326,63 @@ Network Interface의 `PROPOSED_DESIGN`, `WIRE_PROPOSED`, `BINDING_OPEN`, `POLICY
 시험 소스와 공통 제품 코드의 상세 차이는 기존 상태 Manifest에서 관리한다. 이 차이를 숨기거나 새 제품 기능 FAIL로 임의 판정하지 않는다. 이전 코드의 보조 시험과 실제 사용한 제품 소스를 연결한 시험도 구분한다.
 
 <a id="section-7"></a>
-## 7. 소프트웨어 통합 시험 방법
+## 7. 미구현·부분 구현·연계 미완료·보류 기능
+
+| 기능 | 구현 상태 | 확보한 기반 또는 미확보 내용 | 검증 상태 |
+|---|---|---|---|
+| BCM 자체 실행·차량 제어 | 구현 확인 불가 / 연계 미완료 | 확정 BCM 제품 코드·실행 환경 미확보. 인터페이스·상태·Result Fixture만 확보 | 실제 ECU 실행 `BLOCKED`, 구동 `BOARD_NOT_TESTED` |
+| 도어 잠금·해제 전체 경로 | 부분 구현 / 연계 미완료 | 요청 식별·명령·결과·차단 기반 존재. 실제 BCM 수락·잠금/개폐·완료 근거 없음 | 실제 성공 `BLOCKED` |
+| Digital Key Auto Unlock | 부분 구현 / 연계 미완료 | 등록·Session 기반 존재. 신뢰된 FAR→NEAR 이력·차량 상태·BCM 확인 미충족 | 안전 차단 부분 검증, 성공 `BLOCKED` |
+| 자동 공조·Fan·온도 제어 | 연계 미완료 / 실행 코드 구현 확인 불가 | 확보한 중앙 제품 범위에서 자동 공조의 완성된 정책→실행 연결 미확인. BCM 제품 미확보 | `NOT_RUN`/`BLOCKED` |
+| 실내 조명 제어 | 부분 구현 / BCM 구현 확인 불가 | DTO·상태 소비와 적용 의미 존재. 실제 출력 및 피드백 연결 미확인 | `NOT_RUN`, 실기 `BOARD_NOT_TESTED` |
+| WINDOW·끼임 방지(Anti-Pinch) | 개발 보류 | 이동·위치·끼임 설계 유지. 실제 ECU 연결·구동·즉시 보호 미실행 | `DEFERRED` |
+| 자동 환기 | 미구현: 확보된 범위의 실행 연결 | 초기 조건은 설계에 있으나 사용/이탈·환경·창문/공조 피드백을 연결한 전체 운용 미완성 | `DEFERRED`/`NOT_RUN` |
+| EXTERIOR_LIGHT | 개발 범위 제외 | 초기 요구를 삭제하지 않고 현재 구현 대상에서 제외. 실내 조명과 구분 | `DEFERRED`/`NOT_RUN` |
+| 차량 사용 시작·종료 안내음(Welcome/Goodbye) | 부분 구현 / 이벤트 연계 미완료 | VSS 단발성 소비 기반은 있으나 실제 사용 시작/종료 provider·정책 미확정 | 실제 이벤트 연계 `DEFERRED` |
+| 잔류 탑승자 위험 경고 | 부분 구현 / 위험 공급 연계 미완료 | 탑승자 정보 전달과 VSS 경고 소비 기반을 차량 잔류 위험 판단 완료로 취급하지 않음 | `DEFERRED` |
+| 사용자 이탈 관련 경고 | 연계 미완료 | 이탈·도어/차량 조건·경고 생성원의 승인된 연결 미확인 | `DEFERRED`/`NOT_RUN` |
+| 보호된 Query/Result 경로 | 부분 구현 / 연계 미완료 | 로컬 snapshot 조회·결과 저장 기반과 Host 검사 존재. 보호된 원격 요청/조회·실제 완료의 전체 경로는 비활성/미완료 | 전체 연계 `BLOCKED` |
+| Domain Alive 상태 공급 | 미구현: 운영 구성의 provider 연결 | 기본 Alive 서비스만으로 유효한 운용 상태를 공급할 수 없음 | 연속 Monitoring `BLOCKED` |
+
+`QueryGet` API는 로컬 snapshot을 반환한다. 호출만으로 원격 ECU 조회가 전송되거나 오래된 상태가 최신 상태가 되지 않는다. 미구현·미확인·보류 기능을 시험용 정상값이나 임의 계약으로 우회하지 않았다.
+
+<a id="section-8"></a>
+## 8. 실제 하드웨어 및 기타 미검증 범위
+
+### 8.1 남은 소프트웨어 시험
+
+| 범위 | 미검증 사유·판정 |
+|---|---|
+| 장시간 연속 Monitoring | Alive 상태 공급·유효 Context 유지 미완료, `BLOCKED` |
+| 동일 세션 전체 재연결 | 독립 시나리오의 복구 관찰만 존재. 차단 조건 하에서 전체 재연결 미실행·미검증(`NOT_RUN`) |
+| CIS/VSS Status·Fault 모바일 전달 | 승인된 SOURCE_AGE TTL·게시 정책 미설정, `BLOCKED` |
+| 전체 ECU 단일 연속 E2E | 단계별 파일 전달과 부분 Host 경로만 확인, `BLOCKED` |
+| BCM 자체 실행·차량 제어 | 제품·실행 환경·실제 완료 근거 미확보, `BLOCKED`/`NOT_RUN` |
+| Welcome/Goodbye·잔류·이탈 경고·추가 One-shot | 실제 provider 및 전체 이벤트 연계 미완료, `DEFERRED` |
+| WINDOW·EXTERIOR_LIGHT | 현재 개발 범위의 보류·제외, `DEFERRED`/`NOT_RUN` |
+| 최종 소프트웨어 ARM/ESP-IDF Target 빌드 | 기존 산출 이력과 별개로 신규 빌드 미수행, `BUILD_NOT_RUN` |
+| 경로를 정리한 재현 환경 | 소스 복구·cold build·재현 스크립트 실행 미수행, `REPRODUCTION_NOT_RUN` |
+
+### 8.2 실제 하드웨어 통합 미수행
+
+다음 항목은 모두 실제 하드웨어 미검증(`BOARD_NOT_TESTED`)이다.
+
+- 실제 CAN FD bus·transceiver·arbitration·bus-off/오류 복구와 CAN0 STB 핀 전기 상태
+- 실제 UART 송수신·baud/timing·framing 오류·장시간 물리 링크
+- 실제 BLE advertising·connection·GATT·fragmentation·RF 조건
+- 레벨 시프터, 5V/3.3V 전압 정합성, 접지·배선·전기적 타이밍
+- 실제 CIS DHT22/VEML7700/거리 센서 측정 및 정확도
+- Raspberry Pi 카메라·Vision 인식·추론 성능
+- MCU 실시간 동작, 실제 RTOS 스케줄링, 메모리·watchdog
+- VSS 실제 스피커의 음량·파형·중재 결과와 음향 출력
+- 도어·Fan·온도 장치·조명·창문 등 실제 액추에이터 및 ECU 수락·완료
+- Android 단말 BLE transport·lifecycle 및 실제 UI 표시
+- 실제 Flash/Debug와 전체 ECU 동시 운용
+
+Mock audio request는 실제 재생 성공이 아니며 BLE Payload 생성은 무선 송신 성공이 아니다. 과거 ELF/BIN 빌드 산출도 이번 최종 소프트웨어의 보드 실행 증거가 아니다.
+
+<a id="section-9"></a>
+## 9. 소프트웨어 통합 시험 방법
 
 SIL(Software-in-the-Loop)은 실제 제품 로직을 Host에서 실행하면서 센서·시간·드라이버 경계를 제어하여 입력부터 상태·출력 요청까지 확인하는 시험이다. 본 시험은 다음 순서로 수행됐다.
 
@@ -257,103 +406,6 @@ Clock·Scheduler·HAL은 가상 경계다. ECU 사이의 시작 시각만 매핑
 
 `STAGED_E2E_PASS`는 앞 단계의 산출물을 다음 제품이 직접 소비한 구간의 성공이다. 모든 ECU를 하나의 연속 실시간 환경에 연결했다는 의미가 아니다. 특히 모바일 독립 시나리오는 각각 새 Domain/ESP32 인스턴스와 초기 유효 Context를 사용했다. 단일 장시간 세션의 운용·재연결 성공으로 합산하지 않는다. 상세 Clock·Identity·통신 데이터는 부록 A에 있다.
 
-<a id="section-8"></a>
-## 8. 통합 시험 결과
-
-### 8.1 개별 및 부분 통합 시험
-
-다음은 보존된 기존 실행 결과다. 보고서 개편에 따른 새 실행 결과가 아니다.
-
-| 시험 | 기존 결과 | 검증 판정·범위 |
-|---|---|---|
-| Domain | 10/10 통과 | `UNIT_TEST_PASS` — 시험한 application/interface/board 경계 |
-| 상태 전달 | 16/16 통과 | `HOST_INTEGRATION_PASS` — 기본 7개와 추가 9개 Publisher 시나리오 |
-| 실제 Domain 제품 Context | 8/8 통과 | `HOST_INTEGRATION_PASS` — 실제 bridge를 연결한 Context 검사 |
-| 후방·Event·슬롯 | 11/11 통과 | `HOST_INTEGRATION_PASS` — 후방 5 + Event 5 + 슬롯 1 |
-| CIS RTD Mock | 36/36 통과 | `MOCK_VERIFIED` — Network/RTD 가상 경계 |
-| ESP32 Gateway | 2/2 통과 | `HOST_INTEGRATION_PASS` — 시험한 Gateway 경계 |
-| ESP32 Adapter | 6/6 통과 | `HOST_INTEGRATION_PASS` — Adapter 및 등록된 관련 Fixture |
-| ESP32 State Interop | 1/1 통과 | `HOST_INTEGRATION_PASS` — 상태 상호운용 경계 |
-| Monitoring Core Interop | 1/1 통과 | `HOST_INTEGRATION_PASS` — 실제 Domain owner/bridge와 연결한 단일 Host 경로 |
-| VSS | 45 groups / 132,998 checks 통과, 0 failed | `MOCK_VERIFIED` — 실제 VSS 로직과 Mock 출력 경계 |
-| Android | 404/404 통과 | `UNIT_TEST_PASS` — XML 32개, failure/error/skip 0 |
-| Android 추가 Payload | 1/1 통과 | `UNIT_TEST_PASS` — 실제 BLE Payload의 제품 표시용 상태 소비 |
-
-VSS checks는 runner가 집계한 assertion/build/config/tool 검사 수이며 독립 시험 시나리오 수가 아니다. Android 추가 1개 결과는 별도 실행이며 전체 405개 회귀 시험을 다시 실행한 결과가 아니다. 기존 manager 보조 회귀 4/4와 이전 bridge/dispatch의 7/7도 기록으로 유지하지만, 실제 제품 Context 8/8이나 최종 구성 전체의 성공으로 대체하지 않는다.
-
-### 8.2 CIS → Domain → VSS
-
-CIS의 실제 거리·품질 처리와 Network CAN 생성, Domain의 실제 위험 판단, VSS 실제 수신·중재·음향 선택을 연결했다. Domain 생성 VSS Warning CAN `0x0C0` 178개를 VSS가 소비했으며 최종 관찰 mask는 `1023/1023`이다.
-
-정상·주의·긴급·위험 해제, INVALID/NO_DATA, 가상 CAN 단절, 새 유효 관측 이후 복구, 최종 입력 중단 후 안전 종료를 확인했다. 판정은 단계별 SIL 통합 시험 통과(`STAGED_E2E_PASS`)다. 실제 CAN 물리 송수신과 스피커 음향 출력은 `BOARD_NOT_TESTED`다.
-
-### 8.3 CIS → Domain → ESP32 → MOBILE
-
-환경·후방·탑승자 CAN을 실제 Domain Runtime/Publisher와 Network UART, ESP32 Parser/Gateway/BLE Payload 생성에 연결했다. Android는 실제 BLE Payload 72개를 Decoder·Mapper·StateStore·DisplayProjector까지 소비했다. 구성은 환경 12개, 탑승자 12개, 후방 48개다.
-
-온도·습도·조도·거리·탑승자 존재/인원, 품질, 원본 AGE와 표시 만료를 확인했다. 판정은 초기 유효 Context를 사용하는 11개 독립 시나리오에 한한 단계별 통과(`STAGED_E2E_PASS`)다. 장시간 연속 Monitoring과 동일 세션 전체 재연결은 `BLOCKED`를 유지한다. 실제 BLE 무선·Android UI 실행은 `BOARD_NOT_TESTED`다.
-
-### 8.4 VSS → Domain → ESP32 → MOBILE
-
-VSS가 실제 생성한 Status/Fault CAN `0x340` 50개를 Domain이 수신·저장했다. 구성은 READY/FULL 31개, PLAYING/FULL 13개, FAULT/UNAVAILABLE 6개다.
-
-Domain 저장까지는 부분 통합 시험 통과(`HOST_INTEGRATION_PASS`)다. Status SOURCE_AGE TTL 미설정에 따라 조회 50회 모두 차단됐고 UART/BLE 출력은 0개다. Domain → ESP32 → MOBILE 구간은 `BLOCKED`이며 VSS 모바일 상태 표시 성공을 선언하지 않는다.
-
-### 8.5 오류 및 예외 처리
-
-| 항목 | 기존 관찰·처리 | 분류와 판정 |
-|---|---|---|
-| INVALID / STALE / NO_DATA | 값·품질·원본 age를 함께 처리하고 과거 값을 새 정상으로 승격하지 않음 | SIL-05 및 해당 단계별 입력 경계 검증 |
-| 통신 단절·복구·만료 | 원본 sequence/age와 제한 정책을 유지하고 새 유효 관측 후 복구 | 시험한 소프트웨어 경계 통과, 물리 링크 미검증 |
-| 중복·오래된 순서·rollover | 중복·역순·과거 generation/sequence와 u32 rollover 검사 | 해당 Host 시험 대상 부분 검증 |
-| 인증·Context·허용 부족 | 누락·불일치·만료에서 보호된 경로와 실제 제어 차단 | 차단 경로 통과, 차량 제어 성공 경로 `BLOCKED` |
-| Windows 경로 | 긴 object/dependency 경로로 구형 전체 Host build 제한 | 필요한 최소 target·짧은 build 경로 사용. 전체 구형 환경의 성공으로 확대하지 않음 |
-| 구형 initializer | VSS 상태 슬롯 추가 전 4개 초기화와 5개 계약이 불일치해 `-Werror` | 보존된 시험 구성의 호환성 문제. 공통 시험 구성의 슬롯·source 연결 수정과 구분 |
-| 등록된 CTest 실행 파일 미생성 | `EXCLUDE_FROM_ALL`로 6개 Fixture가 등록만 되고 기본 build에는 없음 | 해당 Adapter 6/6과 core 1/1의 실제 실행을 구분; 미실행을 PASS로 변경하지 않음 |
-| 실제 bridge 선택 | 이전 시험 스크립트가 다른 bridge/owner를 선택 | 실제 Domain 제품 bridge로 Context 8/8, owner와 core 1/1 확인. 이전 7/7은 보조 결과 |
-| VSS Clock 연결 | 초기 Adapter가 부팅 전 Frame을 같은 수신 시각에 몰아 관찰 mask 1021/1023 | 시험용 Clock 매핑만 수정해 간격 보존 후 기존 실행에서 1023/1023 확인 |
-| Host 링크·도구 | `net_load_traffic.c` 의존성, MinGW `timespec_get` 부재, ESP_LOG variadic macro 모드 | 시험 CMake/Adapter만 연결. benchmark는 `clock()`로 대체하고 제품 시간은 기존 HAL Mock 유지 |
-| 시험 선택 오류 | 최초 `cis_node_` 선택이 0개 | 해당 결과 제외 후 실제 `^cis_node\.`로 36/36 확인 |
-| 권한·환경 설정 | 첫 ESP32 빌드의 환경 권한 문제 | 당시 같은 명령의 유효 실행 결과와 구분. 제품 기능 오류로 판정하지 않음 |
-| 제품 기능 FAIL | 실행한 제품 코드 범위에서 발견 없음 | 미실행·차단 구간을 포함해 전체 제품 무오류를 선언하지 않음 |
-
-오류 수정·재실행으로 언급한 내용은 기존 시험 당시의 처리 기록이다. 이번 보고서 개편에서 제품/시험 소스를 수정하거나 시험·빌드를 반복하지 않았다.
-
-<a id="section-9"></a>
-## 9. 검증하지 못한 범위
-
-### 9.1 남은 소프트웨어 시험
-
-| 범위 | 미검증 사유·판정 |
-|---|---|
-| 장시간 연속 Monitoring | Alive 상태 공급·유효 Context 유지 미완료, `BLOCKED` |
-| 동일 세션 전체 재연결 | 독립 시나리오의 복구 관찰만 존재, 전체 연계 `BLOCKED` |
-| CIS/VSS Status·Fault 모바일 전달 | 승인된 SOURCE_AGE TTL·게시 정책 미설정, `BLOCKED` |
-| 전체 ECU 단일 연속 E2E | 단계별 파일 전달과 부분 Host 경로만 확인, `BLOCKED` |
-| BCM 자체 실행·차량 제어 | 제품·실행 환경·실제 완료 근거 미확보, `BLOCKED`/`NOT_RUN` |
-| Welcome/Goodbye·잔류·이탈 경고·추가 One-shot | 실제 provider 및 전체 이벤트 연계 미완료, `DEFERRED` |
-| WINDOW·EXTERIOR_LIGHT | 현재 개발 범위의 보류·제외, `DEFERRED`/`NOT_RUN` |
-| 최종 소프트웨어 ARM/ESP-IDF Target 빌드 | 기존 산출 이력과 별개로 신규 빌드 미수행, `BUILD_NOT_RUN` |
-| 경로를 정리한 재현 환경 | 소스 복구·cold build·재현 스크립트 실행 미수행, `REPRODUCTION_NOT_RUN` |
-
-### 9.2 실제 하드웨어 통합 미수행
-
-다음 항목은 모두 실제 하드웨어 미검증(`BOARD_NOT_TESTED`)이다.
-
-- 실제 CAN FD bus·transceiver·arbitration·bus-off/오류 복구와 CAN0 STB 핀 전기 상태
-- 실제 UART 송수신·baud/timing·framing 오류·장시간 물리 링크
-- 실제 BLE advertising·connection·GATT·fragmentation·RF 조건
-- 레벨 시프터, 5V/3.3V 전압 정합성, 접지·배선·전기적 타이밍
-- 실제 CIS DHT22/VEML7700/거리 센서 측정 및 정확도
-- Raspberry Pi 카메라·Vision 인식·추론 성능
-- MCU 실시간 동작, 실제 RTOS 스케줄링, 메모리·watchdog
-- VSS 실제 스피커의 음량·파형·중재 결과와 음향 출력
-- 도어·Fan·온도 장치·조명·창문 등 실제 액추에이터 및 ECU 수락·완료
-- Android 단말 BLE transport·lifecycle 및 실제 UI 표시
-- 실제 Flash/Debug와 전체 ECU 동시 운용
-
-Mock audio request는 실제 재생 성공이 아니며 BLE Payload 생성은 무선 송신 성공이 아니다. 과거 ELF/BIN 빌드 산출도 이번 최종 소프트웨어의 보드 실행 증거가 아니다.
-
 <a id="section-10"></a>
 ## 10. 최종 개발 및 검증 판정
 
@@ -361,12 +413,12 @@ Mock audio request는 실제 재생 성공이 아니며 BLE Payload 생성은 �
 
 차량 제어·자동 기능의 전체 성공은 완성하지 못했다. BCM 제품 실행과 완료 근거는 확보하지 못했고, Digital Key Auto Unlock·자동 공조·조명·환기 및 일부 경고의 실제 provider/실행 연결이 남아 있다. WINDOW와 EXTERIOR_LIGHT는 현재 개발 범위에서 보류·제외한다. 구현된 Monitoring·Status 전달도 Alive·TTL·운용 구성 보완이 필요하다.
 
-소프트웨어 개발과 실행 가능한 기존 시험의 결과 정리를 완료하고 프로젝트 개발을 종료한다. 이 판정은 모든 SR/SysRS 충족, 최종 공통 소프트웨어 전체의 신규 통합 검증, 전체 ECU 연속 E2E, 양산·차량 적합성 승인을 의미하지 않는다. 제품 코드가 공통 저장소에 존재한다는 사실도 시험·실기 검증을 대신하지 않는다.
+명시된 시험 범위에 부합한 기능, 조건부·부분 부합 기능, 설계 미충족 기능 및 미검증 범위를 위와 같이 구분하여 확정한다. 소프트웨어 개발과 실행 가능한 기존 시험의 결과 정리를 완료하고 프로젝트 개발을 종료한다. 이 판정은 모든 SR/SysRS 충족, 최종 공통 소프트웨어 전체의 신규 통합 검증, 전체 ECU 연속 E2E, 양산·차량 적합성 승인을 의미하지 않는다. 제품 코드가 공통 저장소에 존재한다는 사실도 시험·실기 검증을 대신하지 않는다.
 
-`Hardware Gate=false`, CAN0 STB HIGH 안전 구성, `SessionReady=false`, 차량 제어·Auto Unlock 비활성을 유지한다. 실제 STB 핀 전압은 미검증이다. 남은 기능·계약·재현·실기는 5·6·9절의 `BLOCKED`, `DEFERRED`, `NOT_RUN`, `BOARD_NOT_TESTED`, `BUILD_NOT_RUN`, `REPRODUCTION_NOT_RUN` 상태로 명시하고 이번 문서 작업에서 변경하지 않는다.
+`Hardware Gate=false`, CAN0 STB HIGH 안전 구성, `SessionReady=false`, 차량 제어·Auto Unlock 비활성을 유지한다. 실제 STB 핀 전압은 미검증이다. 남은 기능·계약·재현·실기는 6·7·8절의 `BLOCKED`, `DEFERRED`, `NOT_RUN`, `BOARD_NOT_TESTED`, `BUILD_NOT_RUN`, `REPRODUCTION_NOT_RUN` 상태로 명시하고 이번 문서 작업에서 변경하지 않는다.
 
 <a id="appendix-a"></a>
-## 부록 A. 상세 시험 결과 및 통신 데이터
+## 부록 A. 상세 시험 시나리오 및 통신 데이터
 
 이 부록은 기존 실행의 관찰과 통신 데이터를 보존한다. Frame/Payload는 제품 코드가 생성한 원본이며, 표의 횟수·시각·가상 경계는 실제 하드웨어 측정값이 아니다.
 
@@ -516,8 +568,28 @@ vss_service 11843 340 1 1 13 31535356320000000302000104030001000000E304003200000
 
 관찰 시작에 데이터가 없는 시나리오나 TTL로 차단된 경로의 empty 산출물도 시험 결과이며 삭제하거나 정상 데이터로 채우지 않았다. Android 운영 설정을 `VdcsConfig()` 직접 참조로 정리한 뒤 추가 Kotlin 시험 1개를 마지막으로 확인한 기존 결과는 위 추가 XML에 남아 있다. 그 처리로 Frame artifact를 변경하지 않았다.
 
+
+### A.8 실제 실행한 제품 모듈과 함수
+
+다음은 기존 시험에서 사용한 실제 제품 로직의 경계다. 구현 범위는 5절, 실제 시험 결과는 2·3절, 실기 한계는 8절과 구분한다.
+
+| 기능 | 확인한 제품 로직·실행 모듈 | 구현한 경계와 실기 한계 |
+|---|---|---|
+| CIS 환경 | `env_on_reading/check_stale`, `lux_on_raw/check_stale`, `cis_app_init/run` | 입력 환산, 온·습도·조도별 품질과 만료, 새 관측 복구. 센서 정확도·물리 수신 미검증 |
+| CIS 후방 | `rear_on_echo/no_echo`, `rear_logic`, `cis_net_adapter_init/run` | 유효 거리·범위 밖·NO_OBJECT·no echo 구분 및 CAN 생성. 실물 거리 측정 미검증 |
+| CIS 탑승자 전달 | `CisApp_OnPiVisionResult`, `vision_on_result/check`, Network UART-C decoder | 제공받은 Vision 결과의 존재·인원·품질 처리 및 전달. 실제 인식 알고리즘 성능 미검증 |
+| Domain 상태 관리 | `vehicle_state_manager`, `domain_interface_state_binding`, `DomainRuntime_Init/Poll` | 외부 관측·상태 저장과 조회, source metadata 관리. 실제 모든 ECU 입력 미검증 |
+| Domain 위험·게시 | `VssWarningManager`, `domain_network_transition_binding`, `NetDomainSnapshot_Confirm`, `DomainSnapshotCommit_Notify` | 후방 위험 판단과 유효 snapshot 게시. Publish 성공을 차량 동작 성공으로 해석하지 않음 |
+| Network CAN/UART | `CisNet_Publish*`, `Net_MainFunction`, `net_upper_publish_*`, `net_upper_dispatch` | 실제 Frame 생성·해석·수용·전달 및 원본 정보 보존. 물리 버스·전압·링크 미검증 |
+| VSS 음향 처리 | `VssMain_Boot/LoopOnce`, `VssApp_OnDomainWarningState`, `VssInputNet_*`, Playback/AudioStream/AudioTx | 의미 입력에서 후보·우선순위·세션 전환·Audio 요청. 실제 스피커 출력 미검증 |
+| ESP32 상태 처리 | `gateway_adapter`, Context source metadata, `uart_m_transport_engine_feed`, mapper | 실제 UART Parser·Queue·AGE·BLE semantic Payload 생성. BLE 무선 송신 성공과 별개 |
+| Android 수신 상태 | `MessageCodec.decode` → `VehicleMessageMapper.apply` → `VehicleStateStore.apply/publish` → `DisplayProjector.project` | 실제 Payload에서 표시용 상태 생성과 품질 갱신. 실기 UI 렌더링 미검증 |
+| 안전 차단·수명 | Request/Command/Result 관리, Session/Context 검사, `FreshnessEvaluator` | invalid/stale/누락·세션 변경·만료·중복·rollover 처리. 차량 제어 성공 경로 미완료 |
+
+위 로직의 존재와 운용 기본 구성에서의 활성화는 다르다. 기존 Host Fixture는 시험 대상을 제한적으로 활성화했으며 물리 제어·허용 기능의 운용 활성화 증거가 아니다.
+
 <a id="appendix-b"></a>
-## 부록 B. 시험 재현 방법
+## 부록 B. 시험 재현 방법 및 의존성
 
 ### B.1 재현 전제와 환경변수
 
@@ -716,7 +788,7 @@ CMake/CTest 결과는 해당 build의 `Testing/Temporary/LastTest.log`와 선택
 실제 소스 접근권한, 정확한 Fixture, Toolchain, JDK/SDK, offline cache, Windows 경로 제약과 구형 전체 CTest 구성 의존성이 남는다. Host clock 매핑은 실제 ECU 시간 동기화나 처리 지연 측정이 아니다. 재현 환경의 실행과 신규 Target 빌드·실기 검증은 각각 `REPRODUCTION_NOT_RUN`, `BUILD_NOT_RUN`, `BOARD_NOT_TESTED`다.
 
 <a id="appendix-c"></a>
-## 부록 C. 참고 문서
+## 부록 C. 공통 설계 문서 및 시험 근거
 
 ### C.1 공통 설계 문서
 
@@ -739,8 +811,8 @@ CMake/CTest 결과는 해당 build의 `Testing/Temporary/LastTest.log`와 선택
 | S32K344 Domain Controller 전체 Software / Interface Architecture | v1.3, 2026-09-30. 설계·구현 보고·TBD 구분 | `docs/Domain/architecture/Domain_Software_Architecture/Domain_Software_Architecture_v1.3.md` |
 | ESP32 Wireless Gateway 전체 Software / Interface Architecture | v0.3, 2026-09-30. CONFIRMED/PROVISIONAL/DESIGN 구분 | `docs/esp32/ESP32_Software_Architecture/ESP32_Wireless_Gateway_Software_Architecture_v0.3.md` |
 | MOBILE SW Architecture | Draft / Team-shareable, Document design only | `docs/architecture/MOBILE_sw_architecture.md` |
-| MOBILE — Interface 정보(Domain 전달용) | DRAFT, SR §7·SysRS §6 기반 | `docs/requirements/MOBILE/06_MOBILE_INTERFACE_INFO_DRAFT.md` |
-| BCM ECU — Interface 정보(Domain 전달용) | DRAFT, SR §5·SysRS §4 기반. 수치는 후보 | `docs/requirements/BCM/06_BCM_ECU_INTERFACE_INFO_DRAFT.md` |
+| MOBILE — Interface 정보(Domain 전달용) | DRAFT, SR 제7절·SysRS 제6절 기반 | `docs/requirements/MOBILE/06_MOBILE_INTERFACE_INFO_DRAFT.md` |
+| BCM ECU — Interface 정보(Domain 전달용) | DRAFT, SR 제5절·SysRS 제4절 기반. 수치는 후보 | `docs/requirements/BCM/06_BCM_ECU_INTERFACE_INFO_DRAFT.md` |
 
 설계 문서의 구현 상태 기술과 모듈 명칭만으로 실제 제품·보드 연결 완료를 판정하지 않았다. 공개 제품 헤더 `firmware/DOMAIN/src/interface/Domain_Interface_v0.5_C2_target.h` 및 `Vehicle_Types_v0.2.h`는 실제 시험 API의 확인 기준이며 후보 API로 교체하지 않았다.
 
@@ -759,4 +831,10 @@ CMake/CTest 결과는 해당 build의 `Testing/Temporary/LastTest.log`와 선택
 | 시험용 경로 정리 식별 자료 | `tests/sil_e2e/fixtures/path_adaptations.json` |
 | 로그/XML의 원본과 배포본 식별 | `docs/test-results/final-sil/sanitization_index.json` |
 
-Manifest와 기술 재현 자료는 기존 시험 소프트웨어 및 원본 근거를 식별하는 자료로 유지한다. 이번 본문 개편에서 이 자료를 재작성하거나 기존 결과를 새 실행 결과로 바꾸지 않았다. 상세 원본·Fixture·로그는 삭제하지 않았다.
+Manifest와 기술 재현 자료는 기존 시험 소프트웨어 및 원본 근거를 식별하는 자료로 유지한다. Manifest의 보고서 크기·해시 항목만 개편 문서와 정합화하며 기존 소스·시험 결과·근거 정보는 변경하지 않는다. 상세 원본·Fixture·로그는 삭제하지 않았고 기존 결과를 새 실행 결과로 바꾸지 않았다.
+
+### C.3 최종 요약 자료와 상세 시험 근거의 적용
+
+별도로 제공된 3쪽 자료 `SR_SysRS_최종_구현_및_전체시험_요약.pdf`는 핵심 경로·전체 시험군·설계 대비 판정의 구성 기준으로 사용했다. 실제 입력·수치·Frame/Payload·가상 시간·함수 및 재현 제한은 기존 상세 보고서와 보존된 시험 근거를 우선한다. 이 자료를 공통 설계 원본이나 새 시험 실행 기록으로 취급하지 않는다.
+
+요약 자료와 이 보고서는 초기 유효 연결에서의 센싱 정보 전달 성공, CIS/VSS 상태·오류 모바일 전달 미충족, 장시간 연속 전달 차단 및 동일 세션 재연결 미검증을 구분한다. CIS 19개는 상태 CAN 생성·전달 수이며 VSS 50개 저장 검사와 같은 수치로 확대하지 않았다. 안전 차단 성공을 요구된 모바일 전달 기능의 성공으로 해석하지 않는다.
