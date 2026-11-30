@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.session.DemoWarningPolicyTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:41.846Z" hostname="redacted" time="0.003">
+  <properties/>
+  <testcase name="후방만 주의·긴급 중 고른다" classname="com.vdcs.mobile.session.DemoWarningPolicyTest" time="0.002"/>
+  <testcase name="어떤 종류도 정보 등급을 만들지 않는다" classname="com.vdcs.mobile.session.DemoWarningPolicyTest" time="0.001"/>
+  <testcase name="끼임·잔류 탑승자는 긴급만" classname="com.vdcs.mobile.session.DemoWarningPolicyTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

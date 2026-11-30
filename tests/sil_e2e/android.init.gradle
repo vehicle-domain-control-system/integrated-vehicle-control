@@ -1,0 +1,10 @@
+// Add only this task's test source. No Android product/build file is edited.
+gradle.projectsEvaluated {
+    def app = gradle.rootProject.project(':app')
+    def root = new File(gradle.startParameter.projectProperties['silRoot'])
+    app.android.sourceSets.getByName('test').java.srcDir(new File(root, 'tests/sil_e2e/android'))
+    app.tasks.withType(org.gradle.api.tasks.testing.Test).configureEach {
+        systemProperty 'sil.artifacts', new File(root, '_build/additional_e2e').absolutePath
+        testLogging.showStandardStreams = true
+    }
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.domain.logic.WarningHistoryTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:41.839Z" hostname="redacted" time="0.004">
+  <properties/>
+  <testcase name="앱 확인은 READ_STATE 를 바꾸지 않고 따로 남고, 미확인에서 빠진다 (D21f)" classname="com.vdcs.mobile.domain.logic.WarningHistoryTest" time="0.0"/>
+  <testcase name="상한 초과 - 확인된 오래된 기록부터, 모두 미확인이면 가장 오래된 기록을 버린다" classname="com.vdcs.mobile.domain.logic.WarningHistoryTest" time="0.0"/>
+  <testcase name="이전 Domain 부팅의 미확인 발생은 최신이어도 앱 확인 대상 - 현재 부팅의 최신 발생은 아니다 (D21f)" classname="com.vdcs.mobile.domain.logic.WarningHistoryTest" time="0.0"/>
+  <testcase name="저장본으로 복원하고 해제 시 비운다" classname="com.vdcs.mobile.domain.logic.WarningHistoryTest" time="0.001"/>
+  <testcase name="주기 보고 반복은 변경 아님 - 해제·확인·등급 변경만 갱신" classname="com.vdcs.mobile.domain.logic.WarningHistoryTest" time="0.0"/>
+  <testcase name="앱 확인 대상은 같은 Type 의 새 발생에 밀려난 미확인 발생만 (D21f)" classname="com.vdcs.mobile.domain.logic.WarningHistoryTest" time="0.0"/>
+  <testcase name="현재 부팅을 모르면(문맥 미확정) 부팅 규칙을 쓰지 않는다 - 밀려난 발생만 대상 (D21f)" classname="com.vdcs.mobile.domain.logic.WarningHistoryTest" time="0.001"/>
+  <testcase name="키는 DOMAIN_BOOT_ID + TYPE + OCCURRENCE_ID" classname="com.vdcs.mobile.domain.logic.WarningHistoryTest" time="0.0"/>
+  <testcase name="같은 Type 의 새 발생은 이전 발생을 덮지 않는다" classname="com.vdcs.mobile.domain.logic.WarningHistoryTest" time="0.0"/>
+  <testcase name="앱 확인 뒤 차량 보고가 와도 앱 확인은 유지되고, 상한 정리에서 확인된 기록으로 먼저 빠진다" classname="com.vdcs.mobile.domain.logic.WarningHistoryTest" time="0.001"/>
+  <testcase name="CLEAR 주기 보고·품질 OK 아닌 ACTIVE 만으로는 발생을 만들지 않는다" classname="com.vdcs.mobile.domain.logic.WarningHistoryTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

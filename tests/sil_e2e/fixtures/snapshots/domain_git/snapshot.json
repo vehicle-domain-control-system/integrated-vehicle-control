@@ -1,0 +1,321 @@
+{
+  "label": "domain_git",
+  "repository": "https://github.com/kyu-choi/S32K344-Domain-controller.git",
+  "baseline_commit": "fcef617360e13e12248ffee613c232550ad97bcc",
+  "baseline_path": "",
+  "content_digest_algorithm": "SHA256 of sorted file<TAB>LF-normalized SHA256<LF> records",
+  "content_digest": "20fe617d423c371dc80b41968dd47019ef70cf66d56f89343387fff3ae9354b1",
+  "scope": "Selected source, fixture, CMake and supporting text; build/vendor/generated outputs excluded",
+  "source_count": 36,
+  "preserved_delta_count": 16,
+  "files": [
+    {
+      "file": "src/application/command_manager.c",
+      "bytes": 13979,
+      "sha256": "ffe66dfcb35139464f1b77a45c9c236570de29ceaef386be8b9b1391e2b1bc62",
+      "lf_sha256": "ffe66dfcb35139464f1b77a45c9c236570de29ceaef386be8b9b1391e2b1bc62",
+      "crlf_count": 0,
+      "recovery": "git_blob",
+      "git_blob": "6d4003bfa0a7ee28ea73f61fa6ca5be9ce12dc2a"
+    },
+    {
+      "file": "src/application/command_manager.h",
+      "bytes": 5405,
+      "sha256": "3e8c1c12a570b7c9ad2326d71d505d7e7c6a9343a302bcc3eaea57af9d010316",
+      "lf_sha256": "3e8c1c12a570b7c9ad2326d71d505d7e7c6a9343a302bcc3eaea57af9d010316",
+      "crlf_count": 0,
+      "recovery": "git_blob",
+      "git_blob": "b842448a3cd2287d443c041b48d207a055c34ed8"
+    },
+    {
+      "file": "src/application/domain_interface_result_binding.c",
+      "bytes": 4938,
+      "sha256": "698e7b794f368de20d64eed7f94e01ab4ba575f355a0da5c6515821e36489fc9",
+      "lf_sha256": "9a5881bce3f11e9893862b2669782403086efbab06a4b1eb1787d6a2240f2598",
+      "crlf_count": 164,
+      "recovery": "git_blob",
+      "git_blob": "c73cdb2bb36078d0030a758ee899145b0602b7e5"
+    },
+    {
+      "file": "src/application/domain_interface_result_binding.h",
+      "bytes": 1094,
+      "sha256": "061026e810b3d8f5b7d160e854976839ada379e99e8e93b87f4e7fa0a79d81de",
+      "lf_sha256": "98d00b16cee6033eaca18e509ff59f6e0c8a5efac8e5332b037d260afb0e4a93",
+      "crlf_count": 37,
+      "recovery": "git_blob",
+      "git_blob": "467c6b36071b2e13daa93634edb3b6a46ade2261"
+    },
+    {
+      "file": "src/application/domain_request_coordinator.c",
+      "bytes": 24131,
+      "sha256": "f9fc87ae16b4b311f367f4660f20fabda4589a69f5427adca771a388a56148ee",
+      "lf_sha256": "f9fc87ae16b4b311f367f4660f20fabda4589a69f5427adca771a388a56148ee",
+      "crlf_count": 0,
+      "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/src/application/domain_request_coordinator.c"
+    },
+    {
+      "file": "src/application/domain_request_coordinator.h",
+      "bytes": 4112,
+      "sha256": "95dfa8803fcc4f6ff1b3da5a5737d57224dcfc772ed67e2030e5682c31122124",
+      "lf_sha256": "95dfa8803fcc4f6ff1b3da5a5737d57224dcfc772ed67e2030e5682c31122124",
+      "crlf_count": 0,
+      "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/src/application/domain_request_coordinator.h"
+    },
+    {
+      "file": "src/application/request_manager.c",
+      "bytes": 20928,
+      "sha256": "6a4b38555cb9097d3b6c572c9b5e3a84fdf485f16d43dba8dcfed2ddec9e96a1",
+      "lf_sha256": "6a4b38555cb9097d3b6c572c9b5e3a84fdf485f16d43dba8dcfed2ddec9e96a1",
+      "crlf_count": 0,
+      "recovery": "git_blob",
+      "git_blob": "f4787c0fa17b651010b2ceb1323919d93785eef5"
+    },
+    {
+      "file": "src/application/request_manager.h",
+      "bytes": 5791,
+      "sha256": "9a489ec5e1ca8862943a2d6f6d7b5106f6f90e52bd3a934a100be0377f54a599",
+      "lf_sha256": "9a489ec5e1ca8862943a2d6f6d7b5106f6f90e52bd3a934a100be0377f54a599",
+      "crlf_count": 0,
+      "recovery": "git_blob",
+      "git_blob": "13e237fe001e96aa2c217291a4b5fe27737d1613"
+    },
+    {
+      "file": "src/application/result_manager.c",
+      "bytes": 36120,
+      "sha256": "4a05b5856f1fb30d17aff301c0f33f23157b90ef8fb6964f29f331db1c427226",
+      "lf_sha256": "4a05b5856f1fb30d17aff301c0f33f23157b90ef8fb6964f29f331db1c427226",
+      "crlf_count": 0,
+      "recovery": "git_blob",
+      "git_blob": "f5af11e89c8111cbc856b1293d0e24dea18e4581"
+    },
+    {
+      "file": "src/application/result_manager.h",
+      "bytes": 5524,
+      "sha256": "6ee4073a4eee0e3f5af1633f850b73a3a0c1c0b1d848fc54d8300a87ad5ef54c",
+      "lf_sha256": "6ee4073a4eee0e3f5af1633f850b73a3a0c1c0b1d848fc54d8300a87ad5ef54c",
+      "crlf_count": 0,
+      "recovery": "git_blob",
+      "git_blob": "dfa3e86376dc699f03baa87a35d7b57077b55cf4"
+    },
+    {
+      "file": "src/application/vehicle_state_manager.c",
+      "bytes": 7674,
+      "sha256": "508dc63aeb9e67c1ebefdeb8f71d258b0101bff8d032804a065d24a8d268f3f6",
+      "lf_sha256": "508dc63aeb9e67c1ebefdeb8f71d258b0101bff8d032804a065d24a8d268f3f6",
+      "crlf_count": 0,
+      "recovery": "git_blob",
+      "git_blob": "5a7e8d0854b2d83164f172d6792676f43b193707"
+    },
+    {
+      "file": "src/application/vehicle_state_manager.h",
+      "bytes": 3117,
+      "sha256": "f1b8867a9263eeccacca4debd26540009c5ec8d2d020458f508e9e46bcf03762",
+      "lf_sha256": "f1b8867a9263eeccacca4debd26540009c5ec8d2d020458f508e9e46bcf03762",
+      "crlf_count": 0,
+      "recovery": "git_blob",
+      "git_blob": "6e25229b823c1607d295941560a682d23c682ab0"
+    },
+    {
+      "file": "src/board/domain_can0_transceiver.h",
+      "bytes": 806,
+      "sha256": "64f5dc39f858b31f08e19e4fa6bb27aea8f4efa597439f55f38f4b537bc74902",
+      "lf_sha256": "64f5dc39f858b31f08e19e4fa6bb27aea8f4efa597439f55f38f4b537bc74902",
+      "crlf_count": 0,
+      "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/src/board/domain_can0_transceiver.h"
+    },
+    {
+      "file": "src/board/domain_network_bootstrap.c",
+      "bytes": 5073,
+      "sha256": "69dbcb13307bce6beffe7256132371fd14370e7914a047615bb3cf9077b06df8",
+      "lf_sha256": "69dbcb13307bce6beffe7256132371fd14370e7914a047615bb3cf9077b06df8",
+      "crlf_count": 0,
+      "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/src/board/domain_network_bootstrap.c"
+    },
+    {
+      "file": "src/board/domain_network_bootstrap.h",
+      "bytes": 2022,
+      "sha256": "122189c49ca19a7f31dd13d0f5f9cb4ba180c4aac3ef0fbd0c33b12d2aa6b369",
+      "lf_sha256": "122189c49ca19a7f31dd13d0f5f9cb4ba180c4aac3ef0fbd0c33b12d2aa6b369",
+      "crlf_count": 0,
+      "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/src/board/domain_network_bootstrap.h"
+    },
+    {
+      "file": "src/board/domain_network_bringup.c",
+      "bytes": 13049,
+      "sha256": "09d4d68bef7502d78ac5a69220feff6ce288db880b5963ead3b29c2f5dfc4d96",
+      "lf_sha256": "09d4d68bef7502d78ac5a69220feff6ce288db880b5963ead3b29c2f5dfc4d96",
+      "crlf_count": 0,
+      "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/src/board/domain_network_bringup.c"
+    },
+    {
+      "file": "src/board/domain_network_bringup.h",
+      "bytes": 4984,
+      "sha256": "43954da2babf44968c1563aa733207cb24356368b5e8575e9e7ab22191b87780",
+      "lf_sha256": "43954da2babf44968c1563aa733207cb24356368b5e8575e9e7ab22191b87780",
+      "crlf_count": 0,
+      "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/src/board/domain_network_bringup.h"
+    },
+    {
+      "file": "src/board/domain_uart_diagnostic_bootstrap.c",
+      "bytes": 3596,
+      "sha256": "c5805c80f8be09994b5058c4907cb136f0efa83fcf8df67aaebe99cc64906cfc",
+      "lf_sha256": "c5805c80f8be09994b5058c4907cb136f0efa83fcf8df67aaebe99cc64906cfc",
+      "crlf_count": 0,
+      "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/src/board/domain_uart_diagnostic_bootstrap.c"
+    },
+    {
+      "file": "src/board/domain_uart_diagnostic_bootstrap.h",
+      "bytes": 1397,
+      "sha256": "0e9819aff37acb3b67177ec42d870b3f0f198343b897ab2183ace084890155a6",
+      "lf_sha256": "0e9819aff37acb3b67177ec42d870b3f0f198343b897ab2183ace084890155a6",
+      "crlf_count": 0,
+      "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/src/board/domain_uart_diagnostic_bootstrap.h"
+    },
+    {
+      "file": "src/interface/Domain_Interface_v0.5_C2_target.h",
+      "bytes": 32263,
+      "sha256": "78436949d2587a12b9f67f7db616ed94d33aa901eedd17f8352270613c6ded47",
+      "lf_sha256": "78436949d2587a12b9f67f7db616ed94d33aa901eedd17f8352270613c6ded47",
+      "crlf_count": 0,
+      "recovery": "git_blob",
+      "git_blob": "885d40f6e9f89c72310f77ec2d5abe57a3273276"
+    },
+    {
+      "file": "src/interface/Vehicle_Types_v0.2.h",
+      "bytes": 16546,
+      "sha256": "3b7ff8ad7cb344854a83bd34f45f9d8d021c5665af0ff57bbd3b66ef0e0b9d8d",
+      "lf_sha256": "3b7ff8ad7cb344854a83bd34f45f9d8d021c5665af0ff57bbd3b66ef0e0b9d8d",
+      "crlf_count": 0,
+      "recovery": "git_blob",
+      "git_blob": "752fec16e4eca0f005c09ec7a38c853da0cb8fb3"
+    },
+    {
+      "file": "src/interface/domain_interface_core.c",
+      "bytes": 38007,
+      "sha256": "a0cf627f0d7626eccd94e1b9719ffb45cfb8500ddb95f535c7fd0931b7213c77",
+      "lf_sha256": "7cccb5a74b6e9c6ae546864646791d2781d47f40d536783da83328e3661e5705",
+      "crlf_count": 1041,
+      "recovery": "git_blob",
+      "git_blob": "a62995732f21649c80a13288169da945241597ff"
+    },
+    {
+      "file": "src/interface/domain_interface_core_internal.h",
+      "bytes": 1180,
+      "sha256": "65b6c7441ca8f39f1aefc298ae9c778edd9682cc287fdc9f41de2581c5096034",
+      "lf_sha256": "09751d10ee3da6e32937d37a43db516d72a383adcaa224780b8fa789d6bf67be",
+      "crlf_count": 38,
+      "recovery": "git_blob",
+      "git_blob": "db0523ece9dab401b7c48834db3b9a5fb9e7c700"
+    },
+    {
+      "file": "tests/host/CMakeLists.txt",
+      "bytes": 7416,
+      "sha256": "4628a848e14bea7f862c42f1c3b746b0568315f5ef0d800764d6d9de77eed677",
+      "lf_sha256": "4d129f277249895e3e2b8f246661ea217fab6cdab2a050f3ede148dd8af12b3d",
+      "crlf_count": 307,
+      "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/tests/host/CMakeLists.txt"
+    },
+    {
+      "file": "tests/host/fakes/network/app/net_if_entry.h",
+      "bytes": 532,
+      "sha256": "ec7c84b018ff08b856e0cb43a839683bfeae49ede479cd657742e0e43f86f183",
+      "lf_sha256": "ec7c84b018ff08b856e0cb43a839683bfeae49ede479cd657742e0e43f86f183",
+      "crlf_count": 0,
+      "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/tests/host/fakes/network/app/net_if_entry.h"
+    },
+    {
+      "file": "tests/host/fakes/network/app/net_uart_alive_diagnostic.h",
+      "bytes": 760,
+      "sha256": "006ac950e0d7787c0947ff8a8982970a26121899148bf7acbcec44ef32cd0796",
+      "lf_sha256": "006ac950e0d7787c0947ff8a8982970a26121899148bf7acbcec44ef32cd0796",
+      "crlf_count": 0,
+      "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/tests/host/fakes/network/app/net_uart_alive_diagnostic.h"
+    },
+    {
+      "file": "tests/host/test_command_manager.c",
+      "bytes": 15611,
+      "sha256": "a4706cc3495321389373e0d58716ae21c105bf76902a68ce3efc634ac20aba0b",
+      "lf_sha256": "a4706cc3495321389373e0d58716ae21c105bf76902a68ce3efc634ac20aba0b",
+      "crlf_count": 0,
+      "recovery": "git_blob",
+      "git_blob": "711fe819f9df2a9e4857595089c2f40e8e4926fa"
+    },
+    {
+      "file": "tests/host/test_domain_interface_core.c",
+      "bytes": 35219,
+      "sha256": "629fdd40529e2a3a8fce4f1dce7a033c429a3d764b9c97d448b95a94d1cb708f",
+      "lf_sha256": "629fdd40529e2a3a8fce4f1dce7a033c429a3d764b9c97d448b95a94d1cb708f",
+      "crlf_count": 0,
+      "recovery": "git_blob",
+      "git_blob": "360ad7656174404d1def3c30e5aca29a69e70cf8"
+    },
+    {
+      "file": "tests/host/test_domain_interface_result_binding.c",
+      "bytes": 18328,
+      "sha256": "65954a4a40fab4e99983b34005fd849e44b5e276b2aa5ac5205ea4c2f63bc0ff",
+      "lf_sha256": "79a2fd881be09ec9b6de73299837449cf63d7a8dea1de22cc67f063cea2ffb97",
+      "crlf_count": 482,
+      "recovery": "git_blob",
+      "git_blob": "af1e294a703f4a1b1b185234e5fec3f3be82ea43"
+    },
+    {
+      "file": "tests/host/test_domain_network_bootstrap.c",
+      "bytes": 9703,
+      "sha256": "f010333ca6c65533fabdfeaa505b902d0cfd1f0340bd823544fb0ef358a0d568",
+      "lf_sha256": "f010333ca6c65533fabdfeaa505b902d0cfd1f0340bd823544fb0ef358a0d568",
+      "crlf_count": 0,
+      "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/tests/host/test_domain_network_bootstrap.c"
+    },
+    {
+      "file": "tests/host/test_domain_network_bringup.c",
+      "bytes": 11180,
+      "sha256": "a9d2384a864252840787e5a7f96ea9ec55903c7775ed31ac060fda239a1e8e77",
+      "lf_sha256": "a9d2384a864252840787e5a7f96ea9ec55903c7775ed31ac060fda239a1e8e77",
+      "crlf_count": 0,
+      "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/tests/host/test_domain_network_bringup.c"
+    },
+    {
+      "file": "tests/host/test_domain_request_coordinator.c",
+      "bytes": 15031,
+      "sha256": "fd6bb785e7ee675ace8ffb2e9f8e7bf6892a26356785da7bbec89dc5979da970",
+      "lf_sha256": "fd6bb785e7ee675ace8ffb2e9f8e7bf6892a26356785da7bbec89dc5979da970",
+      "crlf_count": 0,
+      "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/tests/host/test_domain_request_coordinator.c"
+    },
+    {
+      "file": "tests/host/test_domain_uart_diagnostic_bootstrap.c",
+      "bytes": 4869,
+      "sha256": "a2c5e3ebccbbfee38bcef04d5c039ae06bc5ac0607fb27fc6a57f67c70026857",
+      "lf_sha256": "a2c5e3ebccbbfee38bcef04d5c039ae06bc5ac0607fb27fc6a57f67c70026857",
+      "crlf_count": 0,
+      "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/tests/host/test_domain_uart_diagnostic_bootstrap.c"
+    },
+    {
+      "file": "tests/host/test_request_manager.c",
+      "bytes": 20408,
+      "sha256": "bcad1f4be519f439f1dd3bdcf2ffc45b17c392a97f2a582c7d81c86d17ce0061",
+      "lf_sha256": "bcad1f4be519f439f1dd3bdcf2ffc45b17c392a97f2a582c7d81c86d17ce0061",
+      "crlf_count": 0,
+      "recovery": "git_blob",
+      "git_blob": "402dbe2482bf8effeb50a7248ea44d7168485a13"
+    },
+    {
+      "file": "tests/host/test_result_manager.c",
+      "bytes": 24302,
+      "sha256": "772d640d3e917bf9570107cb0dd0c131d994f90053eb110a0414f0548acda323",
+      "lf_sha256": "772d640d3e917bf9570107cb0dd0c131d994f90053eb110a0414f0548acda323",
+      "crlf_count": 0,
+      "recovery": "git_blob",
+      "git_blob": "d81f96e1a18dd891ed588cb3e372420bf079c3c0"
+    },
+    {
+      "file": "tests/host/test_vehicle_state_manager.c",
+      "bytes": 16539,
+      "sha256": "430f8cf66a3e6b412e1a9708a1cc1daa67abfb60d8bc66a326bdcc4acf65fd1e",
+      "lf_sha256": "430f8cf66a3e6b412e1a9708a1cc1daa67abfb60d8bc66a326bdcc4acf65fd1e",
+      "crlf_count": 0,
+      "recovery": "git_blob",
+      "git_blob": "4c4eb5f22771421b932c0568f2d0cfb0de4a834e"
+    }
+  ]
+}

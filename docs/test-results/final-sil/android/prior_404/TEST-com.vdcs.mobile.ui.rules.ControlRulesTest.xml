@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.ui.rules.ControlRulesTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:41.977Z" hostname="redacted" time="0.01">
+  <properties/>
+  <testcase name="다시 보내기 - 인증 전 문구는 기존 그대로" classname="com.vdcs.mobile.ui.rules.ControlRulesTest" time="0.002"/>
+  <testcase name="요청 기능 매핑 - REQUEST_KIND 묶음" classname="com.vdcs.mobile.ui.rules.ControlRulesTest" time="0.002"/>
+  <testcase name="연결 시작 - 끊김에서만 열리고 그 밖엔 연결 상태 라벨이 사유" classname="com.vdcs.mobile.ui.rules.ControlRulesTest" time="0.0"/>
+  <testcase name="UiState 는 요청의 기능 가용성으로 다시 보내기 사유를 낸다" classname="com.vdcs.mobile.ui.rules.ControlRulesTest" time="0.003"/>
+  <testcase name="읽음 - 인증 전이면 사유, 인증 뒤에는 null" classname="com.vdcs.mobile.ui.rules.ControlRulesTest" time="0.001"/>
+  <testcase name="다시 보내기도 기능 가용성으로 막는다 - D9" classname="com.vdcs.mobile.ui.rules.ControlRulesTest" time="0.0"/>
+  <testcase name="인증 뒤 가용성 사유는 제어와 다시 보내기가 같다" classname="com.vdcs.mobile.ui.rules.ControlRulesTest" time="0.0"/>
+  <testcase name="모두 읽음 - 현재 경고 ACK 가 있으면 읽음 사유를 따르고, 보관 이력 앱 확인만이면 연결과 무관 (D21f)" classname="com.vdcs.mobile.ui.rules.ControlRulesTest" time="0.001"/>
+  <testcase name="연결 해제 - 끊김에서만 막히고 연결 중·인증 대기·인증됨에서는 열린다" classname="com.vdcs.mobile.ui.rules.ControlRulesTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

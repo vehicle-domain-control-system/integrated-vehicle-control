@@ -1,0 +1,2 @@
+Domain caution: CAN input=14, actual warning/event CAN=37, UART=7, VSS input=0, status Query blocked=0 (Production TTL unchanged)
+ESP actual parser/Gateway: BLE payloads=7, M_CONTEXT UART driver submissions=3; SessionReady=0

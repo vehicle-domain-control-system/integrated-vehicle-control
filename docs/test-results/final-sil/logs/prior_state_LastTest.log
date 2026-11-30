@@ -1,0 +1,19 @@
+Start testing: Nov 30 18:52 대한민국 표준시
+----------------------------------------------------------
+1/1 Testing: vehicle_state_interop_tests
+1/1 Test: vehicle_state_interop_tests
+Command: "${SIL_BUILD_ROOT}/final_sil_esp_state_1130/vehicle_state_interop_tests.exe"
+Directory: ${SIL_BUILD_ROOT}/final_sil_esp_state_1130
+"vehicle_state_interop_tests" start time: Nov 30 18:52 대한민국 표준시
+Output:
+----------------------------------------------------------
+vehicle-state Network encoder -> ESP32 mapper interop PASS
+<end of output>
+Test time =   0.13 sec
+----------------------------------------------------------
+Test Passed.
+"vehicle_state_interop_tests" end time: Nov 30 18:52 대한민국 표준시
+"vehicle_state_interop_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 30 18:52 대한민국 표준시

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.domain.logic.SessionContextTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:41.794Z" hostname="redacted" time="0.01">
+  <properties/>
+  <testcase name="SESSION_ID 만 바뀌어도 CHANGED" classname="com.vdcs.mobile.domain.logic.SessionContextTest" time="0.001"/>
+  <testcase name="DEVICE_CONTEXT_ID 변경도 CHANGED" classname="com.vdcs.mobile.domain.logic.SessionContextTest" time="0.001"/>
+  <testcase name="SESSION_ID·DOMAIN_BOOT_ID 변경은 CHANGED" classname="com.vdcs.mobile.domain.logic.SessionContextTest" time="0.001"/>
+  <testcase name="APP_INSTANCE_ID 는 0 이 아닌 u32" classname="com.vdcs.mobile.domain.logic.SessionContextTest" time="0.001"/>
+  <testcase name="프로세스 시작 직후 newAppInstance 는 FIRST 흐름을 막지 않는다" classname="com.vdcs.mobile.domain.logic.SessionContextTest" time="0.002"/>
+  <testcase name="newAppInstance 뒤에는 이전 문맥 하행·요청 발급 금지 - 새 Gateway 문맥이 와야 해제" classname="com.vdcs.mobile.domain.logic.SessionContextTest" time="0.001"/>
+  <testcase name="링크 끊김 - 세션 기억은 남기되 READY 해제" classname="com.vdcs.mobile.domain.logic.SessionContextTest" time="0.001"/>
+  <testcase name="문맥 대조 - 현재가 미확인(0)이면 적용 안 함" classname="com.vdcs.mobile.domain.logic.SessionContextTest" time="0.001"/>
+  <testcase name="Gateway 거울 - 등록·링크·SESSION_READY 를 그대로 반영" classname="com.vdcs.mobile.domain.logic.SessionContextTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

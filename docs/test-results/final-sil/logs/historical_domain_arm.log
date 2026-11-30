@@ -1,0 +1,708 @@
+Building file: ../src/interface/domain_interface_core.c
+Building file: ../src/board/domain_board_runtime.c
+Building file: ../src/board/domain_board_timebase.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/interface/domain_interface_core.args" -MMD -MP -MF"src/interface/domain_interface_core.d" -MT"src/interface/domain_interface_core.o" -o "src/interface/domain_interface_core.o" "../src/interface/domain_interface_core.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/board/domain_board_runtime.args" -MMD -MP -MF"src/board/domain_board_runtime.d" -MT"src/board/domain_board_runtime.o" -o "src/board/domain_board_runtime.o" "../src/board/domain_board_runtime.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/board/domain_board_runtime.args" -MMD -MP -MF"src/board/domain_board_timebase.d" -MT"src/board/domain_board_timebase.o" -o "src/board/domain_board_timebase.o" "../src/board/domain_board_timebase.c"
+Building file: ../src/board/domain_can0_transceiver.c
+Building file: ../src/board/domain_stm0_tick_reader.c
+Building file: ../src/application/cis_environment_manager.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/board/domain_board_runtime.args" -MMD -MP -MF"src/board/domain_can0_transceiver.d" -MT"src/board/domain_can0_transceiver.o" -o "src/board/domain_can0_transceiver.o" "../src/board/domain_can0_transceiver.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/board/domain_board_runtime.args" -MMD -MP -MF"src/board/domain_stm0_tick_reader.d" -MT"src/board/domain_stm0_tick_reader.o" -o "src/board/domain_stm0_tick_reader.o" "../src/board/domain_stm0_tick_reader.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/cis_environment_manager.d" -MT"src/application/cis_environment_manager.o" -o "src/application/cis_environment_manager.o" "../src/application/cis_environment_manager.c"
+Building file: ../src/application/cis_occupant_manager.c
+Building file: ../src/application/command_manager.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/cis_occupant_manager.d" -MT"src/application/cis_occupant_manager.o" -o "src/application/cis_occupant_manager.o" "../src/application/cis_occupant_manager.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/command_manager.d" -MT"src/application/command_manager.o" -o "src/application/command_manager.o" "../src/application/command_manager.c"
+Finished building: ../src/board/domain_board_timebase.c
+Finished building: ../src/interface/domain_interface_core.c
+Finished building: ../src/board/domain_board_runtime.c
+ 
+ 
+ 
+Finished building: ../src/application/command_manager.c
+Finished building: ../src/application/cis_occupant_manager.c
+Finished building: ../src/application/cis_environment_manager.c
+ 
+ 
+ 
+Finished building: ../src/board/domain_stm0_tick_reader.c
+Finished building: ../src/board/domain_can0_transceiver.c
+Building file: ../src/application/domain_application_entry.c
+ 
+ 
+Invoking: Standard S32DS C Compiler
+Building file: ../src/application/domain_cis_environment_private.c
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/domain_application_entry.d" -MT"src/application/domain_application_entry.o" -o "src/application/domain_application_entry.o" "../src/application/domain_application_entry.c"
+Building file: ../src/application/domain_cis_occupant_private.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/domain_cis_environment_private.d" -MT"src/application/domain_cis_environment_private.o" -o "src/application/domain_cis_environment_private.o" "../src/application/domain_cis_environment_private.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/domain_cis_occupant_private.d" -MT"src/application/domain_cis_occupant_private.o" -o "src/application/domain_cis_occupant_private.o" "../src/application/domain_cis_occupant_private.c"
+Building file: ../src/application/domain_interface_cis_environment_binding.c
+Building file: ../src/application/domain_interface_cis_occupant_binding.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/domain_interface_cis_environment_binding.d" -MT"src/application/domain_interface_cis_environment_binding.o" -o "src/application/domain_interface_cis_environment_binding.o" "../src/application/domain_interface_cis_environment_binding.c"
+Building file: ../src/application/domain_interface_query_binding.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/domain_interface_cis_occupant_binding.d" -MT"src/application/domain_interface_cis_occupant_binding.o" -o "src/application/domain_interface_cis_occupant_binding.o" "../src/application/domain_interface_cis_occupant_binding.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/domain_interface_query_binding.d" -MT"src/application/domain_interface_query_binding.o" -o "src/application/domain_interface_query_binding.o" "../src/application/domain_interface_query_binding.c"
+Building file: ../src/application/domain_interface_result_binding.c
+Finished building: ../src/application/domain_application_entry.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/domain_interface_result_binding.d" -MT"src/application/domain_interface_result_binding.o" -o "src/application/domain_interface_result_binding.o" "../src/application/domain_interface_result_binding.c"
+Finished building: ../src/application/domain_cis_environment_private.c
+Finished building: ../src/application/domain_cis_occupant_private.c
+ 
+ 
+Finished building: ../src/application/domain_interface_cis_environment_binding.c
+ 
+Building file: ../src/application/domain_interface_state_binding.c
+ 
+Finished building: ../src/application/domain_interface_cis_occupant_binding.c
+Invoking: Standard S32DS C Compiler
+Building file: ../src/application/domain_network_transition_binding.c
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/domain_interface_state_binding.d" -MT"src/application/domain_interface_state_binding.o" -o "src/application/domain_interface_state_binding.o" "../src/application/domain_interface_state_binding.c"
+ 
+Finished building: ../src/application/domain_interface_query_binding.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/domain_network_transition_binding.d" -MT"src/application/domain_network_transition_binding.o" -o "src/application/domain_network_transition_binding.o" "../src/application/domain_network_transition_binding.c"
+ 
+Finished building: ../src/application/domain_interface_result_binding.c
+Building file: ../src/application/domain_runtime.c
+ 
+Building file: ../src/application/permission_adapter.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/domain_runtime.d" -MT"src/application/domain_runtime.o" -o "src/application/domain_runtime.o" "../src/application/domain_runtime.c"
+Building file: ../src/application/permission_coordinator.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/permission_adapter.d" -MT"src/application/permission_adapter.o" -o "src/application/permission_adapter.o" "../src/application/permission_adapter.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/permission_coordinator.d" -MT"src/application/permission_coordinator.o" -o "src/application/permission_coordinator.o" "../src/application/permission_coordinator.c"
+Finished building: ../src/application/domain_interface_state_binding.c
+Building file: ../src/application/permission_manager.c
+ 
+Building file: ../src/application/permission_unknown_evaluator.c
+Finished building: ../src/application/domain_network_transition_binding.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/permission_manager.d" -MT"src/application/permission_manager.o" -o "src/application/permission_manager.o" "../src/application/permission_manager.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/permission_unknown_evaluator.d" -MT"src/application/permission_unknown_evaluator.o" -o "src/application/permission_unknown_evaluator.o" "../src/application/permission_unknown_evaluator.c"
+ 
+Finished building: ../src/application/permission_adapter.c
+Building file: ../src/application/request_manager.c
+Finished building: ../src/application/domain_runtime.c
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/request_manager.d" -MT"src/application/request_manager.o" -o "src/application/request_manager.o" "../src/application/request_manager.c"
+ 
+Finished building: ../src/application/permission_coordinator.c
+Building file: ../src/application/result_manager.c
+ 
+Finished building: ../src/application/permission_unknown_evaluator.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/result_manager.d" -MT"src/application/result_manager.o" -o "src/application/result_manager.o" "../src/application/result_manager.c"
+Finished building: ../src/application/permission_manager.c
+ 
+ 
+Building file: ../src/application/vehicle_state_manager.c
+Building file: ../src/main.c
+Building file: ../network/src/platform/rtd/net_hal_rtd.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/application/cis_environment_manager.args" -MMD -MP -MF"src/application/vehicle_state_manager.d" -MT"src/application/vehicle_state_manager.o" -o "src/application/vehicle_state_manager.o" "../src/application/vehicle_state_manager.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@src/main.args" -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+Finished building: ../src/application/request_manager.c
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/platform/rtd/net_hal_rtd.args" -MMD -MP -MF"network/src/platform/rtd/net_hal_rtd.d" -MT"network/src/platform/rtd/net_hal_rtd.o" -o "network/src/platform/rtd/net_hal_rtd.o" "../network/src/platform/rtd/net_hal_rtd.c"
+Building file: ../network/src/platform/rtd/net_hal_rtd_can.c
+Building file: ../network/src/platform/rtd/net_hal_rtd_uart.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/platform/rtd/net_hal_rtd.args" -MMD -MP -MF"network/src/platform/rtd/net_hal_rtd_can.d" -MT"network/src/platform/rtd/net_hal_rtd_can.o" -o "network/src/platform/rtd/net_hal_rtd_can.o" "../network/src/platform/rtd/net_hal_rtd_can.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/platform/rtd/net_hal_rtd.args" -MMD -MP -MF"network/src/platform/rtd/net_hal_rtd_uart.d" -MT"network/src/platform/rtd/net_hal_rtd_uart.o" -o "network/src/platform/rtd/net_hal_rtd_uart.o" "../network/src/platform/rtd/net_hal_rtd_uart.c"
+Building file: ../network/src/platform/net_boot_id.c
+Invoking: Standard S32DS C Compiler
+Building file: ../network/src/node/net_entry.c
+Finished building: ../src/application/vehicle_state_manager.c
+Finished building: ../src/application/result_manager.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/node/net_entry.args" -MMD -MP -MF"network/src/node/net_entry.d" -MT"network/src/node/net_entry.o" -o "network/src/node/net_entry.o" "../network/src/node/net_entry.c"
+ 
+arm-none-eabi-gcc "@network/src/platform/net_boot_id.args" -MMD -MP -MF"network/src/platform/net_boot_id.d" -MT"network/src/platform/net_boot_id.o" -o "network/src/platform/net_boot_id.o" "../network/src/platform/net_boot_id.c"
+ 
+Building file: ../network/src/node/net_node_domain.c
+Building file: ../network/src/l05_transport_port/m09_observation/net_observation.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/node/net_entry.args" -MMD -MP -MF"network/src/node/net_node_domain.d" -MT"network/src/node/net_node_domain.o" -o "network/src/node/net_node_domain.o" "../network/src/node/net_node_domain.c"
+Finished building: ../src/main.c
+Finished building: ../network/src/platform/rtd/net_hal_rtd.c
+ 
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l05_transport_port/m09_observation/net_observation.args" -MMD -MP -MF"network/src/l05_transport_port/m09_observation/net_observation.d" -MT"network/src/l05_transport_port/m09_observation/net_observation.o" -o "network/src/l05_transport_port/m09_observation/net_observation.o" "../network/src/l05_transport_port/m09_observation/net_observation.c"
+Building file: ../network/src/l05_transport_port/m09_observation/net_upper_diagnostics.c
+Finished building: ../network/src/platform/net_boot_id.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l05_transport_port/m09_observation/net_observation.args" -MMD -MP -MF"network/src/l05_transport_port/m09_observation/net_upper_diagnostics.d" -MT"network/src/l05_transport_port/m09_observation/net_upper_diagnostics.o" -o "network/src/l05_transport_port/m09_observation/net_upper_diagnostics.o" "../network/src/l05_transport_port/m09_observation/net_upper_diagnostics.c"
+ 
+Finished building: ../network/src/node/net_entry.c
+Finished building: ../network/src/platform/rtd/net_hal_rtd_uart.c
+ 
+Building file: ../network/src/l05_transport_port/m09_observation/net_upper_observation.c
+ 
+Building file: ../network/src/l05_transport_port/m08_device_port/net_hal_adapter.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l05_transport_port/m09_observation/net_observation.args" -MMD -MP -MF"network/src/l05_transport_port/m09_observation/net_upper_observation.d" -MT"network/src/l05_transport_port/m09_observation/net_upper_observation.o" -o "network/src/l05_transport_port/m09_observation/net_upper_observation.o" "../network/src/l05_transport_port/m09_observation/net_upper_observation.c"
+Finished building: ../network/src/l05_transport_port/m09_observation/net_observation.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l05_transport_port/m08_device_port/net_hal_adapter.args" -MMD -MP -MF"network/src/l05_transport_port/m08_device_port/net_hal_adapter.d" -MT"network/src/l05_transport_port/m08_device_port/net_hal_adapter.o" -o "network/src/l05_transport_port/m08_device_port/net_hal_adapter.o" "../network/src/l05_transport_port/m08_device_port/net_hal_adapter.c"
+ 
+Finished building: ../network/src/node/net_node_domain.c
+Finished building: ../network/src/l05_transport_port/m09_observation/net_upper_diagnostics.c
+Building file: ../network/src/l05_transport_port/m08_device_port/net_port.c
+ 
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l05_transport_port/m08_device_port/net_hal_adapter.args" -MMD -MP -MF"network/src/l05_transport_port/m08_device_port/net_port.d" -MT"network/src/l05_transport_port/m08_device_port/net_port.o" -o "network/src/l05_transport_port/m08_device_port/net_port.o" "../network/src/l05_transport_port/m08_device_port/net_port.c"
+Finished building: ../network/src/platform/rtd/net_hal_rtd_can.c
+Building file: ../network/src/l05_transport_port/m08_device_port/net_upper_port.c
+Finished building: ../network/src/l05_transport_port/m09_observation/net_upper_observation.c
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l05_transport_port/m08_device_port/net_hal_adapter.args" -MMD -MP -MF"network/src/l05_transport_port/m08_device_port/net_upper_port.d" -MT"network/src/l05_transport_port/m08_device_port/net_upper_port.o" -o "network/src/l05_transport_port/m08_device_port/net_upper_port.o" "../network/src/l05_transport_port/m08_device_port/net_upper_port.c"
+ 
+Building file: ../network/src/l05_transport_port/m07_buffer_outcome/net_buffer.c
+Building file: ../network/src/l05_transport_port/m07_buffer_outcome/net_upper_detail.c
+Invoking: Standard S32DS C Compiler
+Building file: ../network/src/l05_transport_port/m07_buffer_outcome/net_upper_outcome.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l05_transport_port/m07_buffer_outcome/net_buffer.args" -MMD -MP -MF"network/src/l05_transport_port/m07_buffer_outcome/net_upper_detail.d" -MT"network/src/l05_transport_port/m07_buffer_outcome/net_upper_detail.o" -o "network/src/l05_transport_port/m07_buffer_outcome/net_upper_detail.o" "../network/src/l05_transport_port/m07_buffer_outcome/net_upper_detail.c"
+Finished building: ../network/src/l05_transport_port/m08_device_port/net_port.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l05_transport_port/m07_buffer_outcome/net_buffer.args" -MMD -MP -MF"network/src/l05_transport_port/m07_buffer_outcome/net_upper_outcome.d" -MT"network/src/l05_transport_port/m07_buffer_outcome/net_upper_outcome.o" -o "network/src/l05_transport_port/m07_buffer_outcome/net_upper_outcome.o" "../network/src/l05_transport_port/m07_buffer_outcome/net_upper_outcome.c"
+ 
+arm-none-eabi-gcc "@network/src/l05_transport_port/m07_buffer_outcome/net_buffer.args" -MMD -MP -MF"network/src/l05_transport_port/m07_buffer_outcome/net_buffer.d" -MT"network/src/l05_transport_port/m07_buffer_outcome/net_buffer.o" -o "network/src/l05_transport_port/m07_buffer_outcome/net_buffer.o" "../network/src/l05_transport_port/m07_buffer_outcome/net_buffer.c"
+Finished building: ../network/src/l05_transport_port/m08_device_port/net_hal_adapter.c
+Building file: ../network/src/l04_frame_codec/m06_uart_codec/net_uart_stream.c
+ 
+Finished building: ../network/src/l05_transport_port/m08_device_port/net_upper_port.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l04_frame_codec/m06_uart_codec/net_uart_stream.args" -MMD -MP -MF"network/src/l04_frame_codec/m06_uart_codec/net_uart_stream.d" -MT"network/src/l04_frame_codec/m06_uart_codec/net_uart_stream.o" -o "network/src/l04_frame_codec/m06_uart_codec/net_uart_stream.o" "../network/src/l04_frame_codec/m06_uart_codec/net_uart_stream.c"
+Building file: ../network/src/l04_frame_codec/m06_uart_codec/net_wire_stream.c
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l04_frame_codec/m06_uart_codec/net_uart_stream.args" -MMD -MP -MF"network/src/l04_frame_codec/m06_uart_codec/net_wire_stream.d" -MT"network/src/l04_frame_codec/m06_uart_codec/net_wire_stream.o" -o "network/src/l04_frame_codec/m06_uart_codec/net_wire_stream.o" "../network/src/l04_frame_codec/m06_uart_codec/net_wire_stream.c"
+Building file: ../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart.c
+Building file: ../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_c_status.c
+Finished building: ../network/src/l05_transport_port/m07_buffer_outcome/net_upper_detail.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l04_frame_codec/m06_uart_codec/net_uart_stream.args" -MMD -MP -MF"network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_c_status.d" -MT"network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_c_status.o" -o "network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_c_status.o" "../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_c_status.c"
+Finished building: ../network/src/l05_transport_port/m07_buffer_outcome/net_upper_outcome.c
+ 
+ 
+Finished building: ../network/src/l05_transport_port/m07_buffer_outcome/net_buffer.c
+Invoking: Standard S32DS C Compiler
+Building file: ../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_dto.c
+arm-none-eabi-gcc "@network/src/l04_frame_codec/m06_uart_codec/net_uart_stream.args" -MMD -MP -MF"network/src/l04_frame_codec/m06_uart_codec/net_wire_uart.d" -MT"network/src/l04_frame_codec/m06_uart_codec/net_wire_uart.o" -o "network/src/l04_frame_codec/m06_uart_codec/net_wire_uart.o" "../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart.c"
+ 
+Finished building: ../network/src/l04_frame_codec/m06_uart_codec/net_uart_stream.c
+Invoking: Standard S32DS C Compiler
+ 
+Building file: ../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_m_core.c
+Finished building: ../network/src/l04_frame_codec/m06_uart_codec/net_wire_stream.c
+Finished building: ../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_c_status.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l04_frame_codec/m06_uart_codec/net_uart_stream.args" -MMD -MP -MF"network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_m_core.d" -MT"network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_m_core.o" -o "network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_m_core.o" "../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_m_core.c"
+ 
+arm-none-eabi-gcc "@network/src/l04_frame_codec/m06_uart_codec/net_uart_stream.args" -MMD -MP -MF"network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_dto.d" -MT"network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_dto.o" -o "network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_dto.o" "../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_dto.c"
+ 
+Building file: ../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_m_projection.c
+Building file: ../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_typed_internal.c
+Building file: ../network/src/l04_frame_codec/m05_can_codec/net_can_codec.c
+Finished building: ../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l04_frame_codec/m06_uart_codec/net_uart_stream.args" -MMD -MP -MF"network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_m_projection.d" -MT"network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_m_projection.o" -o "network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_m_projection.o" "../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_m_projection.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l04_frame_codec/m05_can_codec/net_can_codec.args" -MMD -MP -MF"network/src/l04_frame_codec/m05_can_codec/net_can_codec.d" -MT"network/src/l04_frame_codec/m05_can_codec/net_can_codec.o" -o "network/src/l04_frame_codec/m05_can_codec/net_can_codec.o" "../network/src/l04_frame_codec/m05_can_codec/net_can_codec.c"
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l04_frame_codec/m06_uart_codec/net_uart_stream.args" -MMD -MP -MF"network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_typed_internal.d" -MT"network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_typed_internal.o" -o "network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_typed_internal.o" "../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_typed_internal.c"
+Building file: ../network/src/l04_frame_codec/m05_can_codec/net_wire_can.c
+Building file: ../network/src/l04_frame_codec/m05_can_codec/net_wire_can_bcm_raw.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l04_frame_codec/m05_can_codec/net_can_codec.args" -MMD -MP -MF"network/src/l04_frame_codec/m05_can_codec/net_wire_can.d" -MT"network/src/l04_frame_codec/m05_can_codec/net_wire_can.o" -o "network/src/l04_frame_codec/m05_can_codec/net_wire_can.o" "../network/src/l04_frame_codec/m05_can_codec/net_wire_can.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l04_frame_codec/m05_can_codec/net_can_codec.args" -MMD -MP -MF"network/src/l04_frame_codec/m05_can_codec/net_wire_can_bcm_raw.d" -MT"network/src/l04_frame_codec/m05_can_codec/net_wire_can_bcm_raw.o" -o "network/src/l04_frame_codec/m05_can_codec/net_wire_can_bcm_raw.o" "../network/src/l04_frame_codec/m05_can_codec/net_wire_can_bcm_raw.c"
+Building file: ../network/src/l04_frame_codec/m05_can_codec/net_wire_can_common.c
+Finished building: ../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_m_core.c
+Finished building: ../network/src/l04_frame_codec/m05_can_codec/net_can_codec.c
+Finished building: ../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_dto.c
+ 
+ 
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l04_frame_codec/m05_can_codec/net_can_codec.args" -MMD -MP -MF"network/src/l04_frame_codec/m05_can_codec/net_wire_can_common.d" -MT"network/src/l04_frame_codec/m05_can_codec/net_wire_can_common.o" -o "network/src/l04_frame_codec/m05_can_codec/net_wire_can_common.o" "../network/src/l04_frame_codec/m05_can_codec/net_wire_can_common.c"
+Finished building: ../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_typed_internal.c
+Building file: ../network/src/l04_frame_codec/m05_can_codec/net_wire_can_nodes_raw.c
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l04_frame_codec/m05_can_codec/net_can_codec.args" -MMD -MP -MF"network/src/l04_frame_codec/m05_can_codec/net_wire_can_nodes_raw.d" -MT"network/src/l04_frame_codec/m05_can_codec/net_wire_can_nodes_raw.o" -o "network/src/l04_frame_codec/m05_can_codec/net_wire_can_nodes_raw.o" "../network/src/l04_frame_codec/m05_can_codec/net_wire_can_nodes_raw.c"
+Finished building: ../network/src/l04_frame_codec/m05_can_codec/net_wire_can.c
+Building file: ../network/src/l04_frame_codec/net_wire_common.c
+ 
+Finished building: ../network/src/l04_frame_codec/m06_uart_codec/net_wire_uart_m_projection.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l04_frame_codec/net_wire_common.args" -MMD -MP -MF"network/src/l04_frame_codec/net_wire_common.d" -MT"network/src/l04_frame_codec/net_wire_common.o" -o "network/src/l04_frame_codec/net_wire_common.o" "../network/src/l04_frame_codec/net_wire_common.c"
+Building file: ../network/src/l04_frame_codec/net_wire_registry.c
+Finished building: ../network/src/l04_frame_codec/m05_can_codec/net_wire_can_bcm_raw.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l04_frame_codec/net_wire_common.args" -MMD -MP -MF"network/src/l04_frame_codec/net_wire_registry.d" -MT"network/src/l04_frame_codec/net_wire_registry.o" -o "network/src/l04_frame_codec/net_wire_registry.o" "../network/src/l04_frame_codec/net_wire_registry.c"
+Finished building: ../network/src/l04_frame_codec/m05_can_codec/net_wire_can_common.c
+ 
+ 
+ 
+Building file: ../network/src/l03_message_service/m04_message_service/net_runtime.c
+Building file: ../network/src/l03_message_service/m04_message_service/net_upper_can.c
+Building file: ../network/src/l03_message_service/m04_message_service/net_upper_control.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l03_message_service/m04_message_service/net_runtime.args" -MMD -MP -MF"network/src/l03_message_service/m04_message_service/net_runtime.d" -MT"network/src/l03_message_service/m04_message_service/net_runtime.o" -o "network/src/l03_message_service/m04_message_service/net_runtime.o" "../network/src/l03_message_service/m04_message_service/net_runtime.c"
+Invoking: Standard S32DS C Compiler
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l03_message_service/m04_message_service/net_runtime.args" -MMD -MP -MF"network/src/l03_message_service/m04_message_service/net_upper_can.d" -MT"network/src/l03_message_service/m04_message_service/net_upper_can.o" -o "network/src/l03_message_service/m04_message_service/net_upper_can.o" "../network/src/l03_message_service/m04_message_service/net_upper_can.c"
+Finished building: ../network/src/l04_frame_codec/net_wire_common.c
+Finished building: ../network/src/l04_frame_codec/net_wire_registry.c
+ 
+arm-none-eabi-gcc "@network/src/l03_message_service/m04_message_service/net_runtime.args" -MMD -MP -MF"network/src/l03_message_service/m04_message_service/net_upper_control.d" -MT"network/src/l03_message_service/m04_message_service/net_upper_control.o" -o "network/src/l03_message_service/m04_message_service/net_upper_control.o" "../network/src/l03_message_service/m04_message_service/net_upper_control.c"
+Finished building: ../network/src/l04_frame_codec/m05_can_codec/net_wire_can_nodes_raw.c
+ 
+ 
+Building file: ../network/src/l03_message_service/m04_message_service/net_upper_profile.c
+Building file: ../network/src/l03_message_service/m04_message_service/net_upper_publish.c
+Building file: ../network/src/l03_message_service/m04_message_service/net_upper_service.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l03_message_service/m04_message_service/net_runtime.args" -MMD -MP -MF"network/src/l03_message_service/m04_message_service/net_upper_profile.d" -MT"network/src/l03_message_service/m04_message_service/net_upper_profile.o" -o "network/src/l03_message_service/m04_message_service/net_upper_profile.o" "../network/src/l03_message_service/m04_message_service/net_upper_profile.c"
+Invoking: Standard S32DS C Compiler
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l03_message_service/m04_message_service/net_runtime.args" -MMD -MP -MF"network/src/l03_message_service/m04_message_service/net_upper_service.d" -MT"network/src/l03_message_service/m04_message_service/net_upper_service.o" -o "network/src/l03_message_service/m04_message_service/net_upper_service.o" "../network/src/l03_message_service/m04_message_service/net_upper_service.c"
+arm-none-eabi-gcc "@network/src/l03_message_service/m04_message_service/net_runtime.args" -MMD -MP -MF"network/src/l03_message_service/m04_message_service/net_upper_publish.d" -MT"network/src/l03_message_service/m04_message_service/net_upper_publish.o" -o "network/src/l03_message_service/m04_message_service/net_upper_publish.o" "../network/src/l03_message_service/m04_message_service/net_upper_publish.c"
+Finished building: ../network/src/l03_message_service/m04_message_service/net_runtime.c
+ 
+Finished building: ../network/src/l03_message_service/m04_message_service/net_upper_can.c
+Building file: ../network/src/l03_message_service/m04_message_service/net_upper_uart.c
+Building file: ../network/src/l02_typed_handoff/m03_typed_handoff/net_app_port_common.c
+Finished building: ../network/src/l03_message_service/m04_message_service/net_upper_control.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l03_message_service/m04_message_service/net_runtime.args" -MMD -MP -MF"network/src/l03_message_service/m04_message_service/net_upper_uart.d" -MT"network/src/l03_message_service/m04_message_service/net_upper_uart.o" -o "network/src/l03_message_service/m04_message_service/net_upper_uart.o" "../network/src/l03_message_service/m04_message_service/net_upper_uart.c"
+Invoking: Standard S32DS C Compiler
+ 
+arm-none-eabi-gcc "@network/src/l02_typed_handoff/m03_typed_handoff/net_app_port_common.args" -MMD -MP -MF"network/src/l02_typed_handoff/m03_typed_handoff/net_app_port_common.d" -MT"network/src/l02_typed_handoff/m03_typed_handoff/net_app_port_common.o" -o "network/src/l02_typed_handoff/m03_typed_handoff/net_app_port_common.o" "../network/src/l02_typed_handoff/m03_typed_handoff/net_app_port_common.c"
+Finished building: ../network/src/l03_message_service/m04_message_service/net_upper_profile.c
+ 
+ 
+Building file: ../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_c2.c
+Building file: ../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_owner_binding.c
+Building file: ../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_query.c
+Invoking: Standard S32DS C Compiler
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l02_typed_handoff/m03_typed_handoff/net_app_port_common.args" -MMD -MP -MF"network/src/l02_typed_handoff/m03_typed_handoff/net_domain_owner_binding.d" -MT"network/src/l02_typed_handoff/m03_typed_handoff/net_domain_owner_binding.o" -o "network/src/l02_typed_handoff/m03_typed_handoff/net_domain_owner_binding.o" "../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_owner_binding.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l02_typed_handoff/m03_typed_handoff/net_app_port_common.args" -MMD -MP -MF"network/src/l02_typed_handoff/m03_typed_handoff/net_domain_query.d" -MT"network/src/l02_typed_handoff/m03_typed_handoff/net_domain_query.o" -o "network/src/l02_typed_handoff/m03_typed_handoff/net_domain_query.o" "../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_query.c"
+Finished building: ../network/src/l03_message_service/m04_message_service/net_upper_publish.c
+arm-none-eabi-gcc "@network/src/l02_typed_handoff/m03_typed_handoff/net_app_port_common.args" -MMD -MP -MF"network/src/l02_typed_handoff/m03_typed_handoff/net_domain_c2.d" -MT"network/src/l02_typed_handoff/m03_typed_handoff/net_domain_c2.o" -o "network/src/l02_typed_handoff/m03_typed_handoff/net_domain_c2.o" "../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_c2.c"
+ 
+Building file: ../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_rx.c
+Finished building: ../network/src/l02_typed_handoff/m03_typed_handoff/net_app_port_common.c
+Building file: ../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_tx.c
+Invoking: Standard S32DS C Compiler
+ 
+arm-none-eabi-gcc "@network/src/l02_typed_handoff/m03_typed_handoff/net_app_port_common.args" -MMD -MP -MF"network/src/l02_typed_handoff/m03_typed_handoff/net_domain_rx.d" -MT"network/src/l02_typed_handoff/m03_typed_handoff/net_domain_rx.o" -o "network/src/l02_typed_handoff/m03_typed_handoff/net_domain_rx.o" "../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_rx.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l02_typed_handoff/m03_typed_handoff/net_app_port_common.args" -MMD -MP -MF"network/src/l02_typed_handoff/m03_typed_handoff/net_domain_tx.d" -MT"network/src/l02_typed_handoff/m03_typed_handoff/net_domain_tx.o" -o "network/src/l02_typed_handoff/m03_typed_handoff/net_domain_tx.o" "../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_tx.c"
+Finished building: ../network/src/l03_message_service/m04_message_service/net_upper_uart.c
+ 
+Finished building: ../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_owner_binding.c
+Building file: ../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_uart.c
+Building file: ../network/src/l02_typed_handoff/m03_typed_handoff/net_ecu_adapter.c
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l02_typed_handoff/m03_typed_handoff/net_app_port_common.args" -MMD -MP -MF"network/src/l02_typed_handoff/m03_typed_handoff/net_domain_uart.d" -MT"network/src/l02_typed_handoff/m03_typed_handoff/net_domain_uart.o" -o "network/src/l02_typed_handoff/m03_typed_handoff/net_domain_uart.o" "../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_uart.c"
+Finished building: ../network/src/l03_message_service/m04_message_service/net_upper_service.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l02_typed_handoff/m03_typed_handoff/net_app_port_common.args" -MMD -MP -MF"network/src/l02_typed_handoff/m03_typed_handoff/net_ecu_adapter.d" -MT"network/src/l02_typed_handoff/m03_typed_handoff/net_ecu_adapter.o" -o "network/src/l02_typed_handoff/m03_typed_handoff/net_ecu_adapter.o" "../network/src/l02_typed_handoff/m03_typed_handoff/net_ecu_adapter.c"
+ 
+Building file: ../network/src/l02_typed_handoff/m03_typed_handoff/net_handoff.c
+Finished building: ../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_query.c
+Building file: ../network/src/l02_typed_handoff/m03_typed_handoff/net_upper_adapter.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l02_typed_handoff/m03_typed_handoff/net_app_port_common.args" -MMD -MP -MF"network/src/l02_typed_handoff/m03_typed_handoff/net_handoff.d" -MT"network/src/l02_typed_handoff/m03_typed_handoff/net_handoff.o" -o "network/src/l02_typed_handoff/m03_typed_handoff/net_handoff.o" "../network/src/l02_typed_handoff/m03_typed_handoff/net_handoff.c"
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l02_typed_handoff/m03_typed_handoff/net_app_port_common.args" -MMD -MP -MF"network/src/l02_typed_handoff/m03_typed_handoff/net_upper_adapter.d" -MT"network/src/l02_typed_handoff/m03_typed_handoff/net_upper_adapter.o" -o "network/src/l02_typed_handoff/m03_typed_handoff/net_upper_adapter.o" "../network/src/l02_typed_handoff/m03_typed_handoff/net_upper_adapter.c"
+Building file: ../network/src/l01_node_context/m02_query_control/net_upper_query.c
+Finished building: ../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_c2.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l01_node_context/m02_query_control/net_upper_query.args" -MMD -MP -MF"network/src/l01_node_context/m02_query_control/net_upper_query.d" -MT"network/src/l01_node_context/m02_query_control/net_upper_query.o" -o "network/src/l01_node_context/m02_query_control/net_upper_query.o" "../network/src/l01_node_context/m02_query_control/net_upper_query.c"
+ 
+Finished building: ../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_uart.c
+Building file: ../network/src/l01_node_context/m01_source_context/net_source.c
+ 
+Finished building: ../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_rx.c
+Finished building: ../network/src/l02_typed_handoff/m03_typed_handoff/net_handoff.c
+Finished building: ../network/src/l02_typed_handoff/m03_typed_handoff/net_domain_tx.c
+ 
+ 
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l01_node_context/m01_source_context/net_source.args" -MMD -MP -MF"network/src/l01_node_context/m01_source_context/net_source.d" -MT"network/src/l01_node_context/m01_source_context/net_source.o" -o "network/src/l01_node_context/m01_source_context/net_source.o" "../network/src/l01_node_context/m01_source_context/net_source.c"
+Finished building: ../network/src/l02_typed_handoff/m03_typed_handoff/net_upper_adapter.c
+Building file: ../network/src/l01_node_context/m01_source_context/net_upper_monitor.c
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l01_node_context/m01_source_context/net_source.args" -MMD -MP -MF"network/src/l01_node_context/m01_source_context/net_upper_monitor.d" -MT"network/src/l01_node_context/m01_source_context/net_upper_monitor.o" -o "network/src/l01_node_context/m01_source_context/net_upper_monitor.o" "../network/src/l01_node_context/m01_source_context/net_upper_monitor.c"
+Finished building: ../network/src/l02_typed_handoff/m03_typed_handoff/net_ecu_adapter.c
+Building file: ../network/src/l01_node_context/m01_source_context/net_upper_receipt.c
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l01_node_context/m01_source_context/net_source.args" -MMD -MP -MF"network/src/l01_node_context/m01_source_context/net_upper_receipt.d" -MT"network/src/l01_node_context/m01_source_context/net_upper_receipt.o" -o "network/src/l01_node_context/m01_source_context/net_upper_receipt.o" "../network/src/l01_node_context/m01_source_context/net_upper_receipt.c"
+Building file: ../network/src/l01_node_context/m01_source_context/net_upper_source.c
+Finished building: ../network/src/l01_node_context/m02_query_control/net_upper_query.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/src/l01_node_context/m01_source_context/net_source.args" -MMD -MP -MF"network/src/l01_node_context/m01_source_context/net_upper_source.d" -MT"network/src/l01_node_context/m01_source_context/net_upper_source.o" -o "network/src/l01_node_context/m01_source_context/net_upper_source.o" "../network/src/l01_node_context/m01_source_context/net_upper_source.c"
+Finished building: ../network/src/l01_node_context/m01_source_context/net_source.c
+ 
+ 
+Building file: ../network/board/s32k344_domain/net_domain_board.c
+Building file: ../generate/src/Clock_Ip_Cfg.c
+Building file: ../generate/src/FlexCAN_Ip_Sa_PBcfg.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@network/board/s32k344_domain/net_domain_board.args" -MMD -MP -MF"network/board/s32k344_domain/net_domain_board.d" -MT"network/board/s32k344_domain/net_domain_board.o" -o "network/board/s32k344_domain/net_domain_board.o" "../network/board/s32k344_domain/net_domain_board.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@generate/src/Clock_Ip_Cfg.args" -MMD -MP -MF"generate/src/Clock_Ip_Cfg.d" -MT"generate/src/Clock_Ip_Cfg.o" -o "generate/src/Clock_Ip_Cfg.o" "../generate/src/Clock_Ip_Cfg.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@generate/src/Clock_Ip_Cfg.args" -MMD -MP -MF"generate/src/FlexCAN_Ip_Sa_PBcfg.d" -MT"generate/src/FlexCAN_Ip_Sa_PBcfg.o" -o "generate/src/FlexCAN_Ip_Sa_PBcfg.o" "../generate/src/FlexCAN_Ip_Sa_PBcfg.c"
+Finished building: ../network/src/l01_node_context/m01_source_context/net_upper_receipt.c
+Finished building: ../network/src/l01_node_context/m01_source_context/net_upper_monitor.c
+Building file: ../generate/src/Igf_Port_Ip_Cfg.c
+ 
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@generate/src/Clock_Ip_Cfg.args" -MMD -MP -MF"generate/src/Igf_Port_Ip_Cfg.d" -MT"generate/src/Igf_Port_Ip_Cfg.o" -o "generate/src/Igf_Port_Ip_Cfg.o" "../generate/src/Igf_Port_Ip_Cfg.c"
+Building file: ../generate/src/IntCtrl_Ip_Cfg.c
+Building file: ../generate/src/Lpuart_Uart_Ip_Sa_PBcfg.c
+Invoking: Standard S32DS C Compiler
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@generate/src/Clock_Ip_Cfg.args" -MMD -MP -MF"generate/src/Lpuart_Uart_Ip_Sa_PBcfg.d" -MT"generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o" -o "generate/src/Lpuart_Uart_Ip_Sa_PBcfg.o" "../generate/src/Lpuart_Uart_Ip_Sa_PBcfg.c"
+Finished building: ../generate/src/FlexCAN_Ip_Sa_PBcfg.c
+Finished building: ../network/board/s32k344_domain/net_domain_board.c
+arm-none-eabi-gcc "@generate/src/Clock_Ip_Cfg.args" -MMD -MP -MF"generate/src/IntCtrl_Ip_Cfg.d" -MT"generate/src/IntCtrl_Ip_Cfg.o" -o "generate/src/IntCtrl_Ip_Cfg.o" "../generate/src/IntCtrl_Ip_Cfg.c"
+ 
+ 
+Building file: ../generate/src/OsIf_Cfg.c
+Finished building: ../generate/src/Clock_Ip_Cfg.c
+Building file: ../generate/src/Stm_Ip_SA_PBcfg.c
+Invoking: Standard S32DS C Compiler
+Finished building: ../network/src/l01_node_context/m01_source_context/net_upper_source.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@generate/src/Clock_Ip_Cfg.args" -MMD -MP -MF"generate/src/Stm_Ip_SA_PBcfg.d" -MT"generate/src/Stm_Ip_SA_PBcfg.o" -o "generate/src/Stm_Ip_SA_PBcfg.o" "../generate/src/Stm_Ip_SA_PBcfg.c"
+Finished building: ../generate/src/Igf_Port_Ip_Cfg.c
+ 
+arm-none-eabi-gcc "@generate/src/Clock_Ip_Cfg.args" -MMD -MP -MF"generate/src/OsIf_Cfg.d" -MT"generate/src/OsIf_Cfg.o" -o "generate/src/OsIf_Cfg.o" "../generate/src/OsIf_Cfg.c"
+ 
+Finished building: ../generate/src/IntCtrl_Ip_Cfg.c
+ 
+Finished building: ../generate/src/Lpuart_Uart_Ip_Sa_PBcfg.c
+ 
+Building file: ../board/Siul2_Port_Ip_Cfg.c
+ 
+Building file: ../board/Tspc_Port_Ip_Cfg.c
+Invoking: Standard S32DS C Compiler
+Building file: ../RTD/src/Clock_Ip.c
+Finished building: ../generate/src/Stm_Ip_SA_PBcfg.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@board/Siul2_Port_Ip_Cfg.args" -MMD -MP -MF"board/Tspc_Port_Ip_Cfg.d" -MT"board/Tspc_Port_Ip_Cfg.o" -o "board/Tspc_Port_Ip_Cfg.o" "../board/Tspc_Port_Ip_Cfg.c"
+Finished building: ../generate/src/OsIf_Cfg.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Clock_Ip.d" -MT"RTD/src/Clock_Ip.o" -o "RTD/src/Clock_Ip.o" "../RTD/src/Clock_Ip.c"
+ 
+arm-none-eabi-gcc "@board/Siul2_Port_Ip_Cfg.args" -MMD -MP -MF"board/Siul2_Port_Ip_Cfg.d" -MT"board/Siul2_Port_Ip_Cfg.o" -o "board/Siul2_Port_Ip_Cfg.o" "../board/Siul2_Port_Ip_Cfg.c"
+ 
+Building file: ../RTD/src/Clock_Ip_Data.c
+Building file: ../RTD/src/Clock_Ip_Divider.c
+Building file: ../RTD/src/Clock_Ip_DividerTrigger.c
+Invoking: Standard S32DS C Compiler
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Clock_Ip_Divider.d" -MT"RTD/src/Clock_Ip_Divider.o" -o "RTD/src/Clock_Ip_Divider.o" "../RTD/src/Clock_Ip_Divider.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Clock_Ip_DividerTrigger.d" -MT"RTD/src/Clock_Ip_DividerTrigger.o" -o "RTD/src/Clock_Ip_DividerTrigger.o" "../RTD/src/Clock_Ip_DividerTrigger.c"
+Finished building: ../board/Tspc_Port_Ip_Cfg.c
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Clock_Ip_Data.d" -MT"RTD/src/Clock_Ip_Data.o" -o "RTD/src/Clock_Ip_Data.o" "../RTD/src/Clock_Ip_Data.c"
+ 
+Building file: ../RTD/src/Clock_Ip_ExtOsc.c
+Building file: ../RTD/src/Clock_Ip_FracDiv.c
+Building file: ../RTD/src/Clock_Ip_Frequency.c
+Finished building: ../board/Siul2_Port_Ip_Cfg.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Clock_Ip_ExtOsc.d" -MT"RTD/src/Clock_Ip_ExtOsc.o" -o "RTD/src/Clock_Ip_ExtOsc.o" "../RTD/src/Clock_Ip_ExtOsc.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Clock_Ip_Frequency.d" -MT"RTD/src/Clock_Ip_Frequency.o" -o "RTD/src/Clock_Ip_Frequency.o" "../RTD/src/Clock_Ip_Frequency.c"
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Clock_Ip_FracDiv.d" -MT"RTD/src/Clock_Ip_FracDiv.o" -o "RTD/src/Clock_Ip_FracDiv.o" "../RTD/src/Clock_Ip_FracDiv.c"
+Building file: ../RTD/src/Clock_Ip_Gate.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Clock_Ip_Gate.d" -MT"RTD/src/Clock_Ip_Gate.o" -o "RTD/src/Clock_Ip_Gate.o" "../RTD/src/Clock_Ip_Gate.c"
+Finished building: ../RTD/src/Clock_Ip_Divider.c
+Finished building: ../RTD/src/Clock_Ip_DividerTrigger.c
+Finished building: ../RTD/src/Clock_Ip.c
+ 
+ 
+ 
+Finished building: ../RTD/src/Clock_Ip_Data.c
+Building file: ../RTD/src/Clock_Ip_IntOsc.c
+Building file: ../RTD/src/Clock_Ip_Irq.c
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Clock_Ip_IntOsc.d" -MT"RTD/src/Clock_Ip_IntOsc.o" -o "RTD/src/Clock_Ip_IntOsc.o" "../RTD/src/Clock_Ip_IntOsc.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Clock_Ip_Irq.d" -MT"RTD/src/Clock_Ip_Irq.o" -o "RTD/src/Clock_Ip_Irq.o" "../RTD/src/Clock_Ip_Irq.c"
+Finished building: ../RTD/src/Clock_Ip_Frequency.c
+ 
+Finished building: ../RTD/src/Clock_Ip_FracDiv.c
+Finished building: ../RTD/src/Clock_Ip_ExtOsc.c
+Building file: ../RTD/src/Clock_Ip_Monitor.c
+Finished building: ../RTD/src/Clock_Ip_Gate.c
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Clock_Ip_Monitor.d" -MT"RTD/src/Clock_Ip_Monitor.o" -o "RTD/src/Clock_Ip_Monitor.o" "../RTD/src/Clock_Ip_Monitor.c"
+ 
+ 
+Building file: ../RTD/src/Clock_Ip_Pll.c
+Building file: ../RTD/src/Clock_Ip_ProgFreqSwitch.c
+Building file: ../RTD/src/Clock_Ip_Selector.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Clock_Ip_Pll.d" -MT"RTD/src/Clock_Ip_Pll.o" -o "RTD/src/Clock_Ip_Pll.o" "../RTD/src/Clock_Ip_Pll.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Clock_Ip_ProgFreqSwitch.d" -MT"RTD/src/Clock_Ip_ProgFreqSwitch.o" -o "RTD/src/Clock_Ip_ProgFreqSwitch.o" "../RTD/src/Clock_Ip_ProgFreqSwitch.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Clock_Ip_Selector.d" -MT"RTD/src/Clock_Ip_Selector.o" -o "RTD/src/Clock_Ip_Selector.o" "../RTD/src/Clock_Ip_Selector.c"
+Building file: ../RTD/src/Clock_Ip_Specific.c
+Finished building: ../RTD/src/Clock_Ip_Irq.c
+Finished building: ../RTD/src/Clock_Ip_IntOsc.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Clock_Ip_Specific.d" -MT"RTD/src/Clock_Ip_Specific.o" -o "RTD/src/Clock_Ip_Specific.o" "../RTD/src/Clock_Ip_Specific.c"
+ 
+ 
+Building file: ../RTD/src/Det.c
+Building file: ../RTD/src/Det_stub.c
+Building file: ../RTD/src/FlexCAN_Ip.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Det.d" -MT"RTD/src/Det.o" -o "RTD/src/Det.o" "../RTD/src/Det.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Det_stub.d" -MT"RTD/src/Det_stub.o" -o "RTD/src/Det_stub.o" "../RTD/src/Det_stub.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/FlexCAN_Ip.d" -MT"RTD/src/FlexCAN_Ip.o" -o "RTD/src/FlexCAN_Ip.o" "../RTD/src/FlexCAN_Ip.c"
+Finished building: ../RTD/src/Clock_Ip_Monitor.c
+ 
+Building file: ../RTD/src/FlexCAN_Ip_HwAccess.c
+Finished building: ../RTD/src/Clock_Ip_Pll.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/FlexCAN_Ip_HwAccess.d" -MT"RTD/src/FlexCAN_Ip_HwAccess.o" -o "RTD/src/FlexCAN_Ip_HwAccess.o" "../RTD/src/FlexCAN_Ip_HwAccess.c"
+Finished building: ../RTD/src/Clock_Ip_ProgFreqSwitch.c
+ 
+ 
+Finished building: ../RTD/src/Clock_Ip_Selector.c
+Building file: ../RTD/src/FlexCAN_Ip_Irq.c
+Building file: ../RTD/src/Igf_Port_Ip.c
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/FlexCAN_Ip_Irq.d" -MT"RTD/src/FlexCAN_Ip_Irq.o" -o "RTD/src/FlexCAN_Ip_Irq.o" "../RTD/src/FlexCAN_Ip_Irq.c"
+Finished building: ../RTD/src/Det_stub.c
+Invoking: Standard S32DS C Compiler
+ 
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Igf_Port_Ip.d" -MT"RTD/src/Igf_Port_Ip.o" -o "RTD/src/Igf_Port_Ip.o" "../RTD/src/Igf_Port_Ip.c"
+Finished building: ../RTD/src/Clock_Ip_Specific.c
+Finished building: ../RTD/src/Det.c
+ 
+ 
+Building file: ../RTD/src/IntCtrl_Ip.c
+Building file: ../RTD/src/Lpuart_Uart_Ip.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/IntCtrl_Ip.d" -MT"RTD/src/IntCtrl_Ip.o" -o "RTD/src/IntCtrl_Ip.o" "../RTD/src/IntCtrl_Ip.c"
+Building file: ../RTD/src/Lpuart_Uart_Ip_Irq.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Lpuart_Uart_Ip.d" -MT"RTD/src/Lpuart_Uart_Ip.o" -o "RTD/src/Lpuart_Uart_Ip.o" "../RTD/src/Lpuart_Uart_Ip.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Lpuart_Uart_Ip_Irq.d" -MT"RTD/src/Lpuart_Uart_Ip_Irq.o" -o "RTD/src/Lpuart_Uart_Ip_Irq.o" "../RTD/src/Lpuart_Uart_Ip_Irq.c"
+Building file: ../RTD/src/OsIf_Interrupts.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/OsIf_Interrupts.d" -MT"RTD/src/OsIf_Interrupts.o" -o "RTD/src/OsIf_Interrupts.o" "../RTD/src/OsIf_Interrupts.c"
+Finished building: ../RTD/src/Igf_Port_Ip.c
+ 
+Building file: ../RTD/src/OsIf_Software_Semaphore.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/OsIf_Software_Semaphore.d" -MT"RTD/src/OsIf_Software_Semaphore.o" -o "RTD/src/OsIf_Software_Semaphore.o" "../RTD/src/OsIf_Software_Semaphore.c"
+Finished building: ../RTD/src/IntCtrl_Ip.c
+Finished building: ../RTD/src/Lpuart_Uart_Ip_Irq.c
+ 
+Finished building: ../RTD/src/OsIf_Interrupts.c
+ 
+Building file: ../RTD/src/OsIf_Timer.c
+ 
+Finished building: ../RTD/src/FlexCAN_Ip_Irq.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/OsIf_Timer.d" -MT"RTD/src/OsIf_Timer.o" -o "RTD/src/OsIf_Timer.o" "../RTD/src/OsIf_Timer.c"
+Building file: ../RTD/src/OsIf_Timer_System.c
+Finished building: ../RTD/src/OsIf_Software_Semaphore.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/OsIf_Timer_System.d" -MT"RTD/src/OsIf_Timer_System.o" -o "RTD/src/OsIf_Timer_System.o" "../RTD/src/OsIf_Timer_System.c"
+ 
+Finished building: ../RTD/src/FlexCAN_Ip_HwAccess.c
+Finished building: ../RTD/src/FlexCAN_Ip.c
+ 
+Finished building: ../RTD/src/Lpuart_Uart_Ip.c
+ 
+ 
+ 
+Building file: ../RTD/src/OsIf_Timer_System_Internal_Systick.c
+Building file: ../RTD/src/SchM_BaseNXP.c
+Building file: ../RTD/src/SchM_Can_43_FLEXCAN.c
+Finished building: ../RTD/src/OsIf_Timer.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/OsIf_Timer_System_Internal_Systick.d" -MT"RTD/src/OsIf_Timer_System_Internal_Systick.o" -o "RTD/src/OsIf_Timer_System_Internal_Systick.o" "../RTD/src/OsIf_Timer_System_Internal_Systick.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/SchM_Can_43_FLEXCAN.d" -MT"RTD/src/SchM_Can_43_FLEXCAN.o" -o "RTD/src/SchM_Can_43_FLEXCAN.o" "../RTD/src/SchM_Can_43_FLEXCAN.c"
+Finished building: ../RTD/src/OsIf_Timer_System.c
+ 
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/SchM_BaseNXP.d" -MT"RTD/src/SchM_BaseNXP.o" -o "RTD/src/SchM_BaseNXP.o" "../RTD/src/SchM_BaseNXP.c"
+Building file: ../RTD/src/SchM_Dio.c
+Building file: ../RTD/src/SchM_Gpt.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/SchM_Dio.d" -MT"RTD/src/SchM_Dio.o" -o "RTD/src/SchM_Dio.o" "../RTD/src/SchM_Dio.c"
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/SchM_Gpt.d" -MT"RTD/src/SchM_Gpt.o" -o "RTD/src/SchM_Gpt.o" "../RTD/src/SchM_Gpt.c"
+Building file: ../RTD/src/SchM_Mcu.c
+Finished building: ../RTD/src/OsIf_Timer_System_Internal_Systick.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/SchM_Mcu.d" -MT"RTD/src/SchM_Mcu.o" -o "RTD/src/SchM_Mcu.o" "../RTD/src/SchM_Mcu.c"
+Building file: ../RTD/src/SchM_Port.c
+ 
+Invoking: Standard S32DS C Compiler
+Building file: ../RTD/src/SchM_Uart.c
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/SchM_Port.d" -MT"RTD/src/SchM_Port.o" -o "RTD/src/SchM_Port.o" "../RTD/src/SchM_Port.c"
+Building file: ../RTD/src/Siul2_Dio_Ip.c
+Finished building: ../RTD/src/SchM_BaseNXP.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Siul2_Dio_Ip.d" -MT"RTD/src/Siul2_Dio_Ip.o" -o "RTD/src/Siul2_Dio_Ip.o" "../RTD/src/Siul2_Dio_Ip.c"
+Finished building: ../RTD/src/SchM_Can_43_FLEXCAN.c
+ 
+Finished building: ../RTD/src/SchM_Dio.c
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/SchM_Uart.d" -MT"RTD/src/SchM_Uart.o" -o "RTD/src/SchM_Uart.o" "../RTD/src/SchM_Uart.c"
+ 
+Building file: ../RTD/src/Siul2_Port_Ip.c
+Finished building: ../RTD/src/SchM_Mcu.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Siul2_Port_Ip.d" -MT"RTD/src/Siul2_Port_Ip.o" -o "RTD/src/Siul2_Port_Ip.o" "../RTD/src/Siul2_Port_Ip.c"
+Building file: ../RTD/src/Stm_Ip.c
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Stm_Ip.d" -MT"RTD/src/Stm_Ip.o" -o "RTD/src/Stm_Ip.o" "../RTD/src/Stm_Ip.c"
+Building file: ../RTD/src/Tspc_Port_Ip.c
+Building file: ../Project_Settings/Startup_Code/Vector_Table.s
+Invoking: Standard S32DS C Compiler
+Invoking: Standard S32DS Assembler
+arm-none-eabi-gcc "@Project_Settings/Startup_Code/Vector_Table.args" -o "Project_Settings/Startup_Code/Vector_Table.o" "../Project_Settings/Startup_Code/Vector_Table.s"
+Finished building: ../RTD/src/Siul2_Dio_Ip.c
+Finished building: ../RTD/src/SchM_Port.c
+arm-none-eabi-gcc "@RTD/src/Clock_Ip.args" -MMD -MP -MF"RTD/src/Tspc_Port_Ip.d" -MT"RTD/src/Tspc_Port_Ip.o" -o "RTD/src/Tspc_Port_Ip.o" "../RTD/src/Tspc_Port_Ip.c"
+ 
+ 
+Building file: ../Project_Settings/Startup_Code/exceptions.c
+Finished building: ../RTD/src/SchM_Gpt.c
+Building file: ../Project_Settings/Startup_Code/nvic.c
+Invoking: Standard S32DS C Compiler
+ 
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@Project_Settings/Startup_Code/exceptions.args" -MMD -MP -MF"Project_Settings/Startup_Code/nvic.d" -MT"Project_Settings/Startup_Code/nvic.o" -o "Project_Settings/Startup_Code/nvic.o" "../Project_Settings/Startup_Code/nvic.c"
+Finished building: ../RTD/src/SchM_Uart.c
+Finished building: ../Project_Settings/Startup_Code/Vector_Table.s
+Finished building: ../RTD/src/Siul2_Port_Ip.c
+ 
+ 
+arm-none-eabi-gcc "@Project_Settings/Startup_Code/exceptions.args" -MMD -MP -MF"Project_Settings/Startup_Code/exceptions.d" -MT"Project_Settings/Startup_Code/exceptions.o" -o "Project_Settings/Startup_Code/exceptions.o" "../Project_Settings/Startup_Code/exceptions.c"
+ 
+Finished building: ../RTD/src/Stm_Ip.c
+Building file: ../Project_Settings/Startup_Code/startup.c
+ 
+Finished building: ../RTD/src/Tspc_Port_Ip.c
+Invoking: Standard S32DS C Compiler
+Building file: ../Project_Settings/Startup_Code/startup_cm7.s
+ 
+arm-none-eabi-gcc "@Project_Settings/Startup_Code/exceptions.args" -MMD -MP -MF"Project_Settings/Startup_Code/startup.d" -MT"Project_Settings/Startup_Code/startup.o" -o "Project_Settings/Startup_Code/startup.o" "../Project_Settings/Startup_Code/startup.c"
+Finished building: ../Project_Settings/Startup_Code/nvic.c
+Invoking: Standard S32DS Assembler
+arm-none-eabi-gcc "@Project_Settings/Startup_Code/Vector_Table.args" -o "Project_Settings/Startup_Code/startup_cm7.o" "../Project_Settings/Startup_Code/startup_cm7.s"
+ 
+Building file: ../Project_Settings/Startup_Code/system.c
+Finished building: ../Project_Settings/Startup_Code/exceptions.c
+Invoking: Standard S32DS C Compiler
+arm-none-eabi-gcc "@Project_Settings/Startup_Code/exceptions.args" -MMD -MP -MF"Project_Settings/Startup_Code/system.d" -MT"Project_Settings/Startup_Code/system.o" -o "Project_Settings/Startup_Code/system.o" "../Project_Settings/Startup_Code/system.c"
+ 
+Finished building: ../Project_Settings/Startup_Code/startup_cm7.s
+Finished building: ../Project_Settings/Startup_Code/startup.c
+ 
+ 
+Finished building: ../Project_Settings/Startup_Code/system.c
+ 
+Building target: S32K344_Domain.elf
+Invoking: Standard S32DS C Linker
+arm-none-eabi-gcc -o "S32K344_Domain.elf" "@S32K344_Domain.args"  
+make.exe : ${S32DS_INSTALL_ROOT}/s32ds3.6.6_s32k344_rtd701/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eab
+i/10.2.0/../../../../arm-none-eabi/bin/real-ld.exe: warning: ${S32DS_INSTALL_ROOT}/s32ds3.6.6_s32k344_rtd701/s32ds/build_tools/gcc_v10
+.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.
+a(lib_a-memcmp.o) uses variable-size enums yet the output is to use 32-bit enums; use of enum values across objects may
+ fail
+At line:2 char:487
++ ... h-Location -LiteralPath $build; try { & $make -j8 all *> $log; $code= ...
++                                           ~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (${S32DS_INSTALL_ROOT}/s32ds3.6...bjects may fail:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+${S32DS_INSTALL_ROOT}/s32ds3.6.6_s32k344_rtd701/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/..
+/../../../arm-none-eabi/bin/real-ld.exe: warning: ${S32DS_INSTALL_ROOT}/s32ds3.6.6_s32k344_rtd701/s32ds/build_tools/gcc_v10.2/gcc-10.2
+-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-mem
+cpy-stub.o) uses variable-size enums yet the output is to use 32-bit enums; use of enum values across objects may fail
+${S32DS_INSTALL_ROOT}/s32ds3.6.6_s32k344_rtd701/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/..
+/../../../arm-none-eabi/bin/real-ld.exe: warning: ${S32DS_INSTALL_ROOT}/s32ds3.6.6_s32k344_rtd701/s32ds/build_tools/gcc_v10.2/gcc-10.2
+-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-mem
+move.o) uses variable-size enums yet the output is to use 32-bit enums; use of enum values across objects may fail
+${S32DS_INSTALL_ROOT}/s32ds3.6.6_s32k344_rtd701/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/..
+/../../../arm-none-eabi/bin/real-ld.exe: warning: ${S32DS_INSTALL_ROOT}/s32ds3.6.6_s32k344_rtd701/s32ds/build_tools/gcc_v10.2/gcc-10.2
+-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-mem
+set.o) uses variable-size enums yet the output is to use 32-bit enums; use of enum values across objects may fail
+${S32DS_INSTALL_ROOT}/s32ds3.6.6_s32k344_rtd701/s32ds/build_tools/gcc_v10.2/gcc-10.2-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/..
+/../../../arm-none-eabi/bin/real-ld.exe: warning: ${S32DS_INSTALL_ROOT}/s32ds3.6.6_s32k344_rtd701/s32ds/build_tools/gcc_v10.2/gcc-10.2
+-arm32-eabi/bin/../lib/gcc/arm-none-eabi/10.2.0/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o) uses variable-size enums ye
+t the output is to use 32-bit enums; use of enum values across objects may fail
+Finished building target: S32K344_Domain.elf
+ 
+Invoking: Standard S32DS Print Size
+arm-none-eabi-size --format=berkeley S32K344_Domain.elf
+   text	   data	    bss	    dec	    hex	filename
+ 184304	      4	  69848	 254156	  3e0cc	S32K344_Domain.elf
+Finished building: S32K344_Domain.siz
+ 

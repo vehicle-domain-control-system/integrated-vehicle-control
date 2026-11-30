@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.domain.logic.RequestTrackerTest" tests="32" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:41.776Z" hostname="redacted" time="0.013">
+  <properties/>
+  <testcase name="등록 해제 정리 - 요청을 모두 지우고 번호는 이어 간다" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="새 세션 - 진행 중은 UNKNOWN, 종결은 그대로" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.001"/>
+  <testcase name="1초 무결과면 UNKNOWN - 그 뒤 온 Result 는 반영" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="같은 세션의 UNKNOWN 재요청은 같은 ID" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="링크 단절 - SENT·ACCEPTED·IN_PROGRESS 는 UNKNOWN, 종결은 그대로 (§40_1)" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="송신 실패 요청은 추적에서 뺀다" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="기능별 최종 기한 - 설정 2 s, 도어 3 s, 공조 Fan 5 s" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="세션이 바뀐 뒤 재요청은 새 번호공간의 새 ID - 예전 요청은 UNKNOWN 으로 남는다" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="Result 는 REQUEST_SESSION 까지 맞아야 연결된다" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.001"/>
+  <testcase name="세션이 바뀌면 1부터, 같은 세션 reset 을 여러 번 해도 이어진다" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="수용 뒤 최종 결과 기한을 넘기면 UNKNOWN - 실패로 단정하지 않는다 (PERF-003)" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="같은 ID 재요청 송신 실패면 지우지 않고 UNKNOWN 으로 되돌린다" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.001"/>
+  <testcase name="UNKNOWN 뒤 늦은 ACCEPTED·IN_PROGRESS 는 UNKNOWN 유지 - 진행 정보만 보관, 최종 결과만 해소" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="UNKNOWN 이 아니면 재요청 대상 아님" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="결과가 난 요청은 최근 한도만 남기고 진행 중은 한도와 무관하게 유지" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.001"/>
+  <testcase name="ID 는 1부터 단조 증가 - 0 없음" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="재요청 송신 실패면 그 시도를 거둔다 - 이전 시도의 이력은 남는다" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="확인된 IN_PROGRESS 뒤 REJECTED 는 순서 불일치 - 상태 유지, UNKNOWN 을 거쳐도 같다" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="종결 뒤 다른 종결값은 상태를 바꾸지 않고 결과 불일치로 표시 - REQ-005" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.001"/>
+  <testcase name="CANCELLED 포함 종결 뒤 늦은 ACCEPTED·IN_PROGRESS 는 무시" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="같은 ID 재요청 뒤 진행 응답은 반영 - ACCEPTED" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="같은 ID 재요청 뒤 진행 응답은 반영 - IN_PROGRESS" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="u32 경계 - 0xFFFFFFFF 까지 발급 후 IdSpaceExhausted" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.001"/>
+  <testcase name="IN_PROGRESS 뒤 늦은 ACCEPTED 는 진행을 되돌리지 않는다" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="최종 기한은 최초 수용 관측부터 - 중간 응답으로 연장하지 않는다" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="같은 종결 상태의 UNCONFIRMED 에서 CONFIRMED 승격은 받는다 - 강등은 무시" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="같은 세션으로 reset 하면 ID 가 이어진다" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="재요청 시도 기준 기한 - 최초 응답은 재송신부터, 최종은 새 시도의 첫 수용부터" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.001"/>
+  <testcase name="UNCONFIRMED 는 FAILED 로 바꾸지 않는다 - 만료·세션 변경을 거쳐도" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="이미 추적 중인 (세션, ID) 와 겹치면 덮어쓰지 않고 다음 ID 로 건너뛴다" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <testcase name="같은 ID 재요청 뒤 늦은 Result 는 그 요청에 반영된다" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.001"/>
+  <testcase name="이전 시도의 IN_PROGRESS 뒤 REJECTED 는 재요청을 거쳐도 순서 불일치" classname="com.vdcs.mobile.domain.logic.RequestTrackerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

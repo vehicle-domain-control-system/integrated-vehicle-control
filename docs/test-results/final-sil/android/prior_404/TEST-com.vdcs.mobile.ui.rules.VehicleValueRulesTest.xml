@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.ui.rules.VehicleValueRulesTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:42.090Z" hostname="redacted" time="0.015">
+  <properties/>
+  <testcase name="과열 차단은 안전 정책 미적용 사유로 강조 - 확인 불가면 정상이라 하지 않는다" classname="com.vdcs.mobile.ui.rules.VehicleValueRulesTest" time="0.002"/>
+  <testcase name="자동 해제 기록이 없으면 기록 없음, 있으면 값 규칙" classname="com.vdcs.mobile.ui.rules.VehicleValueRulesTest" time="0.0"/>
+  <testcase name="PROXIMITY_STATUS 원시값 - 5 는 감지 꺼짐, 표에 없는 값은 모름" classname="com.vdcs.mobile.ui.rules.VehicleValueRulesTest" time="0.0"/>
+  <testcase name="차량 전체 마지막 수신 - 받은 적 없으면 수신 없음" classname="com.vdcs.mobile.ui.rules.VehicleValueRulesTest" time="0.0"/>
+  <testcase name="ECU 수신 시각은 한 번만 - STALE 은 상태 note 가 싣는다" classname="com.vdcs.mobile.ui.rules.VehicleValueRulesTest" time="0.0"/>
+  <testcase name="ECU 고장 세부·대응 행동은 분류가 오류를 말할 때만" classname="com.vdcs.mobile.ui.rules.VehicleValueRulesTest" time="0.003"/>
+  <testcase name="사용 불가·고장·복구 중·감지 꺼짐·모름은 상태 이름만, STALE 이면 수신 시각" classname="com.vdcs.mobile.ui.rules.VehicleValueRulesTest" time="0.0"/>
+  <testcase name="거리 수치 품질은 거리·상태 중 나쁜 쪽" classname="com.vdcs.mobile.ui.rules.VehicleValueRulesTest" time="0.004"/>
+  <testcase name="ECU 이름은 사용자 말 + 약어, 모르는 이름은 그대로" classname="com.vdcs.mobile.ui.rules.VehicleValueRulesTest" time="0.0"/>
+  <testcase name="고장 강조색은 보여 줄 수 있는 고장에만 - INVALID 는 흐리게" classname="com.vdcs.mobile.ui.rules.VehicleValueRulesTest" time="0.001"/>
+  <testcase name="상태를 보여 줄 수 없으면 거리도 물체 없음도 단정 안 함" classname="com.vdcs.mobile.ui.rules.VehicleValueRulesTest" time="0.001"/>
+  <testcase name="조명 실제 점등 확인 세 상태 - 지원·미지원은 보고대로, 모르면 미지원이라 단정 안 함" classname="com.vdcs.mobile.ui.rules.VehicleValueRulesTest" time="0.001"/>
+  <testcase name="ECU 오류 분류 - 보고 안 하는 ECU 는 행 없음, 품질 낮으면 단정 안 함" classname="com.vdcs.mobile.ui.rules.VehicleValueRulesTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

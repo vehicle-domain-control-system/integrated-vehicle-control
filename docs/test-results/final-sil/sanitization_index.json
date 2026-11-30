@@ -1,0 +1,546 @@
+[
+  {
+    "file": "docs/test-results/final-sil/logs/android_gradle.log",
+    "original_sha256": "bb3d550306d925fee80943c322324cb8e4d622b7ad44b29f6f6c62997f085b62",
+    "archived_sha256": "09b3362b0e4a423de07bea67777595baa9bdc5c0ccbcef2fa4f43faff41c92d0",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/android_projection.log",
+    "original_sha256": "d2fd45a66f6e8433b5bc4ab3d42531007c83831f7e0b04520ae85945391c764f",
+    "archived_sha256": "d2fd45a66f6e8433b5bc4ab3d42531007c83831f7e0b04520ae85945391c764f",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": false
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/build_CIS.log",
+    "original_sha256": "cdc66a7d3d31d1ac94d63ba40ff056517017bc99adc65acf68cf2c380871eb2e",
+    "archived_sha256": "25dff9e8d9b674a7eecf521478db30c86ae76f0f26f47ff3ee3b0d39e3c6fc28",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/build_DOMAIN.log",
+    "original_sha256": "11df3c6fed6c23cf1bf438562754883593a9405a270253486a37869dccdb303d",
+    "archived_sha256": "32888a65e04b51406ef4abb6cce420daef1318f3576280adb98500f2d7acd95b",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/build_VSS.log",
+    "original_sha256": "72d6c2868a398bf5da9bd321582f4c1902d48c12e164913e692fa6c6b45f2cae",
+    "archived_sha256": "6ce5ad74826ad61e2dffc51805887393784c02020b387882f248955002f263bf",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/caution_domain.log",
+    "original_sha256": "6aff1f01dcc5497840ec325279e60d50fd934857930af8c37b89f597fcd88178",
+    "archived_sha256": "50ec36854573f3b4544a26eb3927e1a6d3c3d2c3810c5ba5c25d16412f0f0e0e",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/cis.log",
+    "original_sha256": "e3c36d9bd0ce31fac63715295eb584fd94a6e02b97a717bcaef55776bb869946",
+    "archived_sha256": "7bfa2f5dffd01ffd2c608f2d89eba8d3f788e505a96d40a842cc93eb7751874b",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/clear_domain.log",
+    "original_sha256": "d316b5a807f21d6d62f39c20c8802aee29d18c8d2009c5fcbda13659e672e81c",
+    "archived_sha256": "30ee56abf502cce9b589e5083829a766a7901cf5bc2c950f3720baa7e4543582",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/configure_CIS.log",
+    "original_sha256": "9f165d5181d7545d7bb245c2e2c27b3e57254738b6fdc41316bdd38d1fc29856",
+    "archived_sha256": "d508f97693ca112eae3d10b54a812292278f47d0fd820a077ff9df754cb82f93",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/configure_DOMAIN.log",
+    "original_sha256": "07b96f1f89ed9b9d12c0ef9a8b056ea42cb61f9491e56dd3bb873bcb5999341d",
+    "archived_sha256": "e847223169361299c14c8c3cb4bdf5017a6c89c5f382d6835e56bfe044debb34",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/configure_VSS.log",
+    "original_sha256": "71cea44e1c2c19c2911627d1e092cc05222e4508dc9f61ba6411757fe4045b4c",
+    "archived_sha256": "150ceba56ffb5e00f64e9238086dbe6ee9a1bc63e3aaee8866c953676550db67",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/domain_cis.log",
+    "original_sha256": "953a0a7ba1121b70ea327fe0dcb543eab72cdb7b00149114aceb61a80c1c7667",
+    "archived_sha256": "04150e27e26032010f8a2079abe7253b33deb7378ce5e66c59e31698de45f4a8",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/domain_vss.log",
+    "original_sha256": "d5d879efc366b26615e951478442f8d80cd803058070726ae88d4da8d9bb8c30",
+    "archived_sha256": "a005b5a9488fd05e94c53a3fcc383ea03346e1bc80fd10039b6c512f7fbf90c2",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/downgrade_domain.log",
+    "original_sha256": "fca9043c91f70fba24bd6e1a547e2cafe954e075804b2f20771d319bb91bd1bf",
+    "archived_sha256": "f5a457241e23f51eced74b0f487b4b7c75f259d02b57baa6cc10d2a05b368cf5",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/emergency_domain.log",
+    "original_sha256": "06c2fbbf30b1699fe364a133920524fb8d3c49cc720c6db1286b9e2b8a1cb059",
+    "archived_sha256": "661e5f87d05275242b1350c99b9567ce2babe0566cf230ce5aaa7e01c987ccd0",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/initial_no_data_domain.log",
+    "original_sha256": "470110e60f006dc92a6cf675e67140fa3716b56060b2f1cc6322ffebdda3cc86",
+    "archived_sha256": "3962fa2bf583beb596edaec6d5ff2487e34b0cda82d070b5f1abceb40e869aa3",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/invalid_domain.log",
+    "original_sha256": "9a8021ebcf39cd3c9d045f6288acf5f4d776e0733fd304e66d54cae67ee4d9f0",
+    "archived_sha256": "b2eef091718c97ffc70fc0a33b0b0a6b411de88789c25d4a636a2bd2dc77a8fb",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/no_echo_domain.log",
+    "original_sha256": "fcc833483db7cab5809f0a97ec8cb080dfbddcc2bd0f5fe4759a6ed5c2c4e880",
+    "archived_sha256": "977720e93b2a002436bb4ea39c5b061ff4e2b1ff9ef92cbed1cb8173636e14a1",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/no_object_domain.log",
+    "original_sha256": "9fb60654eba5b90bca0baa6d696a021b15c07debde49706134ee8bf73effa6e0",
+    "archived_sha256": "4dbdf7ce992bd0d7ad894c1f6f68a08b91d7ecf664b75726e46094c08f4cb0aa",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/normal_domain.log",
+    "original_sha256": "ceb57cb2f5f9f690d0034e80fee225df36161deb96bdef6e0ff9a1cd506a1175",
+    "archived_sha256": "f232b1ace17eca59232bddc788e3ff8f81781ff58ea6b94b5c923885ee74cebe",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/recover_domain.log",
+    "original_sha256": "ec45692216b8bf6e84b3e65ddda8324e9b4449d1b877673a694887349bbfe368",
+    "archived_sha256": "97de4a7d704cf395f890a509b1665e7e0fd624b137379be9734af287e620ec57",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/restored_domain.log",
+    "original_sha256": "b8f6a8496d65ecfa9f835cdef28d5906f3c2959fe9c53d6071a310d4c7cb14c2",
+    "archived_sha256": "68e0ccf2dc487963d910e5e795032568ea6d3140fcd7743eb2e8e2caa3ef1f81",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/vss.log",
+    "original_sha256": "12a137dfb8f1b693d06fae6ca950dcb9750e8edaadf1295ebaae7e60fd728f53",
+    "archived_sha256": "360d80890639c875dca2c046852554d720acc884df54d82cad0da25608b76780",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.demo.DemoTransportTest.xml",
+    "original_sha256": "91645248a9b480c55385834dcb0dbdf87ecb6c00271752aa4357ee0b574e3a43",
+    "archived_sha256": "1f68153f534941c80d88023833a7f5b96d77f6f649b40b5d2dafd41cc4476baf",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.protocol.BleFrameCodecTest.xml",
+    "original_sha256": "48bd61ce120c1eea8c35351220c14e673e14a89f94b3aa1d17b84b0593a9afbf",
+    "archived_sha256": "63ffef1274e42fb531e8371edd2fc100f43acd393ccc2ff4c0e355509dc769c8",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.protocol.ByteIoTest.xml",
+    "original_sha256": "fcd4a3ffbd1bb8e7cc2f4d86934a53c6f31374f7705806a6afcbebcf787e327f",
+    "archived_sha256": "2e9bfac7d83420bc29619ce09ab1b5948106b69ebdb47c0d7efdd616128f2409",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.protocol.GattPayloadsTest.xml",
+    "original_sha256": "22728fced89ed19c20301cb5c432506b35e678fdf340194cab676511b7b6978a",
+    "archived_sha256": "aa6dfbb8e702429054590e8358bfb1f083c06ee74c6fca01359afc73381b2817",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.protocol.MessageCodecTest.xml",
+    "original_sha256": "7c10c9bbcf65c2ef8b8673a09dc232e2a8ec8316886e0bd686c09e23ef3886d1",
+    "archived_sha256": "a07a026a68f5a8e5c7f238f6f0007dbb26e7e486faf43a98b3693fb29fb29507",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.QueryCoordinatorTest.xml",
+    "original_sha256": "2c12aa94593aed8b6cb3152e337f525588423b225083a9aaa5b0bf533ec3faa6",
+    "archived_sha256": "affa70e32279daf7754d5ab96907103f6e5669e373aa6537707dffef8646ed1d",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.SrCoverageMapperTest.xml",
+    "original_sha256": "dc3f596b0c56bc29209350bb3f11b7b354a5f0a844f269f9a6fb1a5d9b659aad",
+    "archived_sha256": "5db15a76cc843ade8771686a77ebbb8e6d350f7537d163c92f5e6f97591d2870",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.VehicleRepositoryImplTest.xml",
+    "original_sha256": "0641574382b1835d62f4ccc76a5a44934eafa29cb69633319d00a91a662fe4b8",
+    "archived_sha256": "5a527d57eee72b9b0c5668c22d18e5b7593439b83850eaf550528909f382be76",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.WarningHistoryCodecTest.xml",
+    "original_sha256": "467b14ebb5c278c7216ab1c4fec2bf36388dd2332b528ee5d4a2806d94cb2303",
+    "archived_sha256": "b904a2b92fb7d2e4a6fe576cd3dca51fe50c79be6500b8b4cbb618f4a1181882",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.domain.logic.BondSecurityTest.xml",
+    "original_sha256": "2367f981dc0e4d723f2f93235413355ee524ca93f53e5aea53661f78cd25d3a9",
+    "archived_sha256": "18562a7c7a98a87b146508fc233f759b0246b06542a867fa4f622010eeabd61d",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.domain.logic.FreshnessEvaluatorTest.xml",
+    "original_sha256": "990c0184509dc336b2dff652b86f00b959c065fa51dd318d9deaf88a7e58b62c",
+    "archived_sha256": "58a8b8a7660358bf16c1d717c30b95de972ed82894d02ad4d27fe505633ddcd7",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.domain.logic.ReconnectPolicyTest.xml",
+    "original_sha256": "1b166cdbf1fc8f8e40a409bdf2d564517ff5828bb896b4a8510766e820611305",
+    "archived_sha256": "3444415db9145177dd216e4e5f440c7e070e5506b07142c5a89ed80f5fccc9f2",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.domain.logic.RequestTrackerTest.xml",
+    "original_sha256": "c963f2965a990f9e4da2a716f765b743050f6fd5903ca7cd51c646471355cdd1",
+    "archived_sha256": "c6f40865d5cacf9ac761f3a75163739d250bfa03717f0da477e33ef898760387",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.domain.logic.SessionContextTest.xml",
+    "original_sha256": "bd0ac703fa7a20e716d2fda6bda2b7db03fb37207a03aea66f8719d2f8b017d9",
+    "archived_sha256": "f45d0ddf2e2195912989722c5569447f0b30f471b5c25d8d78e195d508f9ed77",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.domain.logic.SessionStateMachineTest.xml",
+    "original_sha256": "e74f25b041f740dd68a39540503fc5497c610352c9ad8105fc5e3d6b8b700cc1",
+    "archived_sha256": "2f42459d5505e79154adc03892889c65d3ce43bffc4b661dcd4d89ebfbf24703",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.domain.logic.WarningHistoryTest.xml",
+    "original_sha256": "9f006ff508923d7643ebb6a65326b7789b6c98c3feeed7ea4e2ca17fd787c520",
+    "archived_sha256": "0d860f31247a1b81a89ccb6362095468478cea8c4e75b31540962837802914c9",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.session.DemoWarningPolicyTest.xml",
+    "original_sha256": "73853d85d1a765727a0b6954f48f83a5852766bbfcc70f87b7849ee21aaa652e",
+    "archived_sha256": "b423ef917a31753fe1088a9bd8563ca1573d2181628f04c4b7f088adbc62569d",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.CarPoseTest.xml",
+    "original_sha256": "242867a23a7afa6edaa3d276c2819ecad16d138ac33d48f5a47212bae1d23980",
+    "archived_sha256": "f05bf7df8c8244979380e86cb6c3f1b36f5a7cd44a8fa5ff2a9401c70ce3b9de",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.CarStatusTest.xml",
+    "original_sha256": "3fac0f6eded54f68d3fc932ae81057b888ee04984e258fb8d2bb6c0dcd66debc",
+    "archived_sha256": "b7238b4a7b4f307e5609391077d0ebd4041d31c31eec37329503d78f8cf2b956",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.ClimateRulesTest.xml",
+    "original_sha256": "905f0b3dea9c9022a8006d73cff01fb84297164f3ad9fdebef45be7934fec48c",
+    "archived_sha256": "ee5e5f238a4e439e8fd98b2f38720f8b8e8f5ed62b80935c83db458b2faba904",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.ControlRulesTest.xml",
+    "original_sha256": "369e1062ef56fb8bbc85336c107605347f1db92df0ad1e0ed6ce8a5ee43339ad",
+    "archived_sha256": "5478280a282a88b01be35b304814d64c4ca69461913bae492dbaaa880049c2ca",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.DisplayRulesTest.xml",
+    "original_sha256": "ab8e01bc800fa11b10a5016a6fca3609dcd9a2952ef3e4358b7359267bdfe4d1",
+    "archived_sha256": "65cdd153a13f46d96445ae2253c190e53c13b82de6bf5eac90947f048d8e0d5d",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.HomeRulesTest.xml",
+    "original_sha256": "a5f2e942b67527299efa7e4c76b06a857d69a4d421387c269a6adc5dd57fe31c",
+    "archived_sha256": "9d16719ac0dd7bfc25308f2b32d6e70ae32f005a7a78445b650456ce3f92ec9e",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.LightRulesTest.xml",
+    "original_sha256": "412fb8d85a985a9c3bfa00fd5257b2da81d884a790fbfaa6c2995e3ada6d99ad",
+    "archived_sha256": "d6ff77fde8a74e27e31a852da30cdb6ac002d71b7e4ab4e6894a5a24a8f070d9",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.QualityRulesTest.xml",
+    "original_sha256": "dcbe12e298a6255433c1266ef8d00f50b019a9e965238117a87e8f38d56c39d7",
+    "archived_sha256": "a9f9cbf0ec67a8fb0520634214661d2f599595619e0adef1f57a837fce9a713e",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.RequestRulesTest.xml",
+    "original_sha256": "3c2bd2a2d641ab9dc4b039f5be9f655939126295bc7f8ae1f4ea21cc30d9eed5",
+    "archived_sha256": "e3b76b7747ad82f641858e44f3635e3f78d12db163efb5745e58ac652f0231ca",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.TabRulesTest.xml",
+    "original_sha256": "68373135aaa5e05b426adb7cb83febe877be6d98d973017e29ba3bd6da6d2c94",
+    "archived_sha256": "fbf326feb47257ea64772a09d7eb06ae9c839a283ce2b3595564a68954e508a3",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.VehicleValueRulesTest.xml",
+    "original_sha256": "d5c63d18a0c800063d0aea37d286c66256168dd6870bfa79170fa3efeff21eae",
+    "archived_sha256": "8d1f038eb694f3bd89c06bc104da1f2b5ae7a333d08c6a0d6999d7766ec2b3ad",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.WarningRulesTest.xml",
+    "original_sha256": "f7347111a38503d99438b6b51d326145cc231bf7c82875122c5dd9fa1cefbe74",
+    "archived_sha256": "98d044739abfc637bd63daa8f157372468403990bd8cda1ba753b9ca99068bdd",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.screen.carview.CalloutPlacementTest.xml",
+    "original_sha256": "4cfd72d1c552d98ead64b882dc4b41c74df00d03b72d1c56ab864277644220b3",
+    "archived_sha256": "32eaed79c9e234608969bf67242390746b15842eccb49b36fe8f4c6bfed9b91a",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.screen.carview.CarPoseTextTest.xml",
+    "original_sha256": "f01da7889d659373240833f1f529b1ca412e4e9bdd60d2c51d32093424cb7030",
+    "archived_sha256": "1208db03f53a846e093e7ffe5e69c8862488cc23b6fed0867edda6f0038e707f",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.screen.EditDraftTest.xml",
+    "original_sha256": "315c5dcb7faa7f51d268d9a5cee1f35cc6e5c186622aefe16ce591276861079e",
+    "archived_sha256": "dec0c0af58fffae5dfb6a82cf7e9474321badad1923bf1fb6e52886224ca35cb",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/android/additional/android_junit.xml",
+    "original_sha256": "640593dbe4ac3f3a631f4279e327755c33eda9e7adda1e394732263a70327f7b",
+    "archived_sha256": "3c82dc9cf7d869b537a347840f48544c66a2dcd4e075755b5042e3f1475c9602",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/vss_host_132998.txt",
+    "original_sha256": "6ecfcb55d15d4884f749f4f8a0301eda88a9d996788503dc8fdc871f0c60910a",
+    "archived_sha256": "6ecfcb55d15d4884f749f4f8a0301eda88a9d996788503dc8fdc871f0c60910a",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": false
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/historical_domain_arm.log",
+    "original_sha256": "8e9e7b73ae175c46442c434cdf45cd1321f194093cea2973f8e1204dfd851529",
+    "archived_sha256": "933def032682281f7872c52bde80674e683990f3b40559dcef623661bc388c5b",
+    "original_encoding": "utf-16",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/historical_esp32_idf_p6b8d.log",
+    "original_sha256": "36e38f9805cbc267b618ac52b7329c228afb1e5e610166893cdf1232084ebdd1",
+    "archived_sha256": "943d9dc897f00b58aa23bf15f61e09e898250650b73fa601264d3dea1fba8c26",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/historical_esp32_idf_diag.log",
+    "original_sha256": "878c807ab175474b4858262ea965efe98974e8041102e7175e96f1ad9c72579c",
+    "archived_sha256": "b9b8a887c380b0d33eef0e97d77474599f8364ecb0c7c64fc72d9bed8a08244e",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/domain_manager_LastTest.log",
+    "original_sha256": "76311face6b609da84f1524bfb4424fcbfd41cbf974d36303169ad85f56a5e74",
+    "archived_sha256": "cd7f81e873d051c1495d269fc68bc3035ffc14f89753a830ef5c5d82de5ed6ad",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/domain_10_LastTest.log",
+    "original_sha256": "38a0f4a9ec6f4410429fc3e4bc08d518a1b5b53dae33ffa8829731043d0d6536",
+    "archived_sha256": "04ba56b76922dc0278978c6abd904373ac5eb82304b2acfbd9d1c5be25d15a8b",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/prior_gateway_LastTest.log",
+    "original_sha256": "0c7dacfbb26349b452cb927cac856bd23874f418f6ac9c45477d3828a13c5ec8",
+    "archived_sha256": "09a2e27dd834b7c14d4d18ba9d19f737175339a7a4dadc83000bb69988773fe5",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/prior_adapter_LastTest.log",
+    "original_sha256": "1140451f58eb31d31196263669bff8842f53d9fc51576fa70266f82468327057",
+    "archived_sha256": "60ca52b0109bdfdb863e2467e910f160733e3f1af193b8be67fa896ebb1a6ff3",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/prior_state_LastTest.log",
+    "original_sha256": "6cba686f6eb25343ce0d05c81a1b6098b618cf94ff6ddeb8b163136625983ec4",
+    "archived_sha256": "8d679f58fb9963a57238cf2c01ed96b9476e127e57d6873295e25b6e497c352c",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/prior_monitor_LastTest.log",
+    "original_sha256": "ef96249bb65b8aa620cbba2bbfbc90e4ab51da6073549be3410c17353f6fcec2",
+    "archived_sha256": "34e89bd1cf8f4f182dc3d65a2ecade9ace390d37560c1387a729d030fac4976f",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/prior_n29_LastTest.log",
+    "original_sha256": "43bb87c7607dce40e2930c9d4020e75103bacd780d5bc4333f59038492ff2b02",
+    "archived_sha256": "21d69721aa08c72ce7c6d1edfb79f006d4ec39d0256727c20e87949e6c245bc4",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  },
+  {
+    "file": "docs/test-results/final-sil/logs/prior_cis_net_LastTest.log",
+    "original_sha256": "5ebd58503ffa5700e92838ae587dfd355c69ba1053c97026aadac8a1efaa33f6",
+    "archived_sha256": "003189d26b2f47455ab6b387b45b0cf1f8d002b10cd621097217bde116246885",
+    "original_encoding": "utf-8-sig",
+    "archived_encoding": "utf-8",
+    "sanitized": true
+  }
+]

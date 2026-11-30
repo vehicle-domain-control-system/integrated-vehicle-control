@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.ui.screen.EditDraftTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:42.127Z" hostname="redacted" time="0.004">
+  <properties/>
+  <testcase name="idle 전 추가 edit 은 타이머를 연장한다" classname="com.vdcs.mobile.ui.screen.EditDraftTest" time="0.003"/>
+  <testcase name="손대기 전에는 보고값을 따라간다" classname="com.vdcs.mobile.ui.screen.EditDraftTest" time="0.0"/>
+  <testcase name="시작값은 보고값, 없으면 fallback" classname="com.vdcs.mobile.ui.screen.EditDraftTest" time="0.0"/>
+  <testcase name="보고값이 없어지면(보여 줄 수 없음) 마지막 값을 유지" classname="com.vdcs.mobile.ui.screen.EditDraftTest" time="0.0"/>
+  <testcase name="편집 중에는 보고값이 와도 덮어쓰지 않는다" classname="com.vdcs.mobile.ui.screen.EditDraftTest" time="0.0"/>
+  <testcase name="거부(보고값 그대로)면 idle 뒤 보고값" classname="com.vdcs.mobile.ui.screen.EditDraftTest" time="0.0"/>
+  <testcase name="commit 직후에는 보낸 값 유지" classname="com.vdcs.mobile.ui.screen.EditDraftTest" time="0.0"/>
+  <testcase name="버린 편집은 idle 뒤 보고값으로 돌아간다" classname="com.vdcs.mobile.ui.screen.EditDraftTest" time="0.0"/>
+  <testcase name="편집 중이 아닐 때 남은 시간은 0" classname="com.vdcs.mobile.ui.screen.EditDraftTest" time="0.0"/>
+  <testcase name="commit 후 보고값이 바뀌면 즉시 반영" classname="com.vdcs.mobile.ui.screen.EditDraftTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

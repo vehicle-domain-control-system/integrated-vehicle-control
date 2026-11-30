@@ -1,0 +1,221 @@
+Start testing: Nov 30 18:51 대한민국 표준시
+----------------------------------------------------------
+1/10 Testing: vehicle_state_manager
+1/10 Test: vehicle_state_manager
+Command: "${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2/test_vehicle_state_manager.exe"
+Directory: ${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2
+"vehicle_state_manager" start time: Nov 30 18:51 대한민국 표준시
+Output:
+----------------------------------------------------------
+Test_InitialNoData: PASS
+Test_NormalStoreAndGet: PASS
+Test_InvalidArgumentsAndSlot: PASS
+Test_QualityPreservation: PASS
+Test_AgeAndTtlBoundary: PASS
+Test_TimeRollover: PASS
+Test_AgeSaturation: PASS
+Test_DuplicateSequence: PASS
+Test_OldSequenceRejectedAndWrapAccepted: PASS
+Test_SourceGenerationChange: PASS
+Test_GetterDoesNotMutateState: PASS
+Test_CapacityAndInvalidQuality: PASS
+Executed 12 tests, 0 failed checks.
+<end of output>
+Test time =   0.14 sec
+----------------------------------------------------------
+Test Passed.
+"vehicle_state_manager" end time: Nov 30 18:51 대한민국 표준시
+"vehicle_state_manager" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/10 Testing: request_manager
+2/10 Test: request_manager
+Command: "${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2/test_request_manager.exe"
+Directory: ${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2
+"request_manager" start time: Nov 30 18:51 대한민국 표준시
+Output:
+----------------------------------------------------------
+Test_ValidAuthenticatedRequests: PASS
+Test_UnregisteredAndSessionMismatch: PASS
+Test_MissingVerifiedContext: PASS
+Test_UnknownKindAndOperation: PASS
+Test_RangeAndPolicyValidation: PASS
+Test_TemperatureAndLightBoundaries: PASS
+Test_RequiredStateQualities: PASS
+Test_RequestQuality: PASS
+Test_DoorLockOpenAndUnknown: PASS
+Test_UnrelatedSensorQualityDoesNotBlock: PASS
+Test_FunctionGateReasons: PASS
+Test_AlreadyAtTargetNeedsNoCommand: PASS
+Test_EvaluationDoesNotExecuteCommand: PASS
+Test_DigitalKeySettingNeverAuthorizesUnlock: PASS
+Test_NullArgumentsAndInvalidEnum: PASS
+Executed 15 tests, 0 failed checks.
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"request_manager" end time: Nov 30 18:51 대한민국 표준시
+"request_manager" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/10 Testing: command_manager
+3/10 Test: command_manager
+Command: "${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2/test_command_manager.exe"
+Directory: ${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2
+"command_manager" start time: Nov 30 18:51 대한민국 표준시
+Output:
+----------------------------------------------------------
+Test_DoorIntentCreation: PASS
+Test_ClimateAndInteriorLightIntents: PASS
+Test_NonAllowedDecisionBlocked: PASS
+Test_NoCommandRequiredBlocked: PASS
+Test_CommandIdZeroReservedAndIncreasing: PASS
+Test_CommandIdWrapAndDuplicateAvoidance: PASS
+Test_RequestAndCommandIdsRemainIndependent: PASS
+Test_DuplicateActiveRequestBlocked: PASS
+Test_FixedCapacityAndRelease: PASS
+Test_SubmissionStateBeforeAndAfter: PASS
+Test_SubmissionFailureNeverBecomesDone: PASS
+Test_InvalidSpecAndDigitalKeyBlocked: PASS
+Test_NullAndLookupErrors: PASS
+Executed 13 tests, 0 failed checks.
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"command_manager" end time: Nov 30 18:51 대한민국 표준시
+"command_manager" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/10 Testing: result_manager
+4/10 Test: result_manager
+Command: "${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2/test_result_manager.exe"
+Directory: ${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2
+"result_manager" start time: Nov 30 18:51 대한민국 표준시
+Output:
+----------------------------------------------------------
+result_manager: all tests passed
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"result_manager" end time: Nov 30 18:51 대한민국 표준시
+"result_manager" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/10 Testing: domain_request_coordinator
+5/10 Test: domain_request_coordinator
+Command: "${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2/test_domain_request_coordinator.exe"
+Directory: ${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2
+"domain_request_coordinator" start time: Nov 30 18:51 대한민국 표준시
+Output:
+----------------------------------------------------------
+domain_request_coordinator: 9/9 scenarios passed
+<end of output>
+Test time =   0.13 sec
+----------------------------------------------------------
+Test Passed.
+"domain_request_coordinator" end time: Nov 30 18:51 대한민국 표준시
+"domain_request_coordinator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/10 Testing: domain_interface_core
+6/10 Test: domain_interface_core
+Command: "${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2/test_domain_interface_core.exe"
+Directory: ${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2
+"domain_interface_core" start time: Nov 30 18:51 대한민국 표준시
+Output:
+----------------------------------------------------------
+Test_InitialState: PASS
+Test_PreInitRegistrationRejected: PASS
+Test_PreInitTxRejected: PASS
+Test_FirstInitialization: PASS
+Test_ObserverNullRegistrationAndUnbind: PASS
+Test_TxPortNullRegistrationAndUnbind: PASS
+Test_ObserverIsCopiedByValue: PASS
+Test_TxPortIsCopiedByValue: PASS
+Test_SerializedReregistrationReplacesTables: PASS
+Test_DuplicateInitPreservesBindings: PASS
+Test_ObserverAndTxPortAreIndependent: PASS
+Test_AllTxNullInputsRejected: PASS
+Test_TxPortAndCallbackAvailability: PASS
+Test_AllTxWrappersForwardAndPreserveStatus: PASS
+Test_TxPortCopyAndReregistration: PASS
+Test_CommandValidationAndRequestContext: PASS
+Test_StateAndResultValidation: PASS
+Test_WindowPayloadValidationStillApplies: PASS
+Test_LocalOkDoesNotCreateExecutionEvidence: PASS
+Executed 19 tests, 0 failed checks.
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"domain_interface_core" end time: Nov 30 18:51 대한민국 표준시
+"domain_interface_core" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/10 Testing: domain_interface_result_binding
+7/10 Test: domain_interface_result_binding
+Command: "${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2/test_c2_rx_binding.exe"
+Directory: ${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2
+"domain_interface_result_binding" start time: Nov 30 18:51 대한민국 표준시
+Output:
+----------------------------------------------------------
+domain_interface_result_binding: 9 tests passed
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Passed.
+"domain_interface_result_binding" end time: Nov 30 18:51 대한민국 표준시
+"domain_interface_result_binding" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/10 Testing: domain_network_bringup
+8/10 Test: domain_network_bringup
+Command: "${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2/test_domain_network_bringup.exe"
+Directory: ${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2
+"domain_network_bringup" start time: Nov 30 18:51 대한민국 표준시
+Output:
+----------------------------------------------------------
+domain_network_bringup: 8/8 PASS
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"domain_network_bringup" end time: Nov 30 18:51 대한민국 표준시
+"domain_network_bringup" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/10 Testing: domain_network_bootstrap
+9/10 Test: domain_network_bootstrap
+Command: "${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2/test_domain_network_bootstrap.exe"
+Directory: ${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2
+"domain_network_bootstrap" start time: Nov 30 18:51 대한민국 표준시
+Output:
+----------------------------------------------------------
+domain_network_bootstrap: 8/8 PASS
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"domain_network_bootstrap" end time: Nov 30 18:51 대한민국 표준시
+"domain_network_bootstrap" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/10 Testing: domain_uart_diagnostic_bootstrap
+10/10 Test: domain_uart_diagnostic_bootstrap
+Command: "${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2/test_domain_uart_diagnostic_bootstrap.exe"
+Directory: ${SIL_ARCHIVE_ROOT}/.codex_tmp_vss25a2
+"domain_uart_diagnostic_bootstrap" start time: Nov 30 18:51 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"domain_uart_diagnostic_bootstrap" end time: Nov 30 18:51 대한민국 표준시
+"domain_uart_diagnostic_bootstrap" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 30 18:51 대한민국 표준시

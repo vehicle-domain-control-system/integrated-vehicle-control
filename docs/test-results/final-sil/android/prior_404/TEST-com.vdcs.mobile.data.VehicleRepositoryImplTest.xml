@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.data.VehicleRepositoryImplTest" tests="60" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:40Z" hostname="redacted" time="1.303">
+  <properties/>
+  <testcase name="App State 미수락 중에는 사용자 Query 를 보내지 않고 기다린다 (E4)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.427"/>
+  <testcase name="QUERY_STATUS 3(문맥 거부)은 개수가 맞아도 미완결, 필수 항목이 빠져도 미완결, 2 는 완결" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.055"/>
+  <testcase name="초기 Query 가 ATT 0x86 으로 거절되면 AUTH_FAILED - 동기화를 되풀이하지 않는다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.035"/>
+  <testcase name="권한 SecurityException 은 PermissionMissing 으로 바뀐다 (B-13)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.021"/>
+  <testcase name="foreground 신호는 transport 한 곳에 - background 면 INACTIVE 한 번, 복귀하면 ACTIVE (D16)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.027"/>
+  <testcase name="수신 수가 ITEM_COUNT 보다 적으면 미완결 - syncRetry 뒤 재Query" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.054"/>
+  <testcase name="AUTH_FAILED 중에는 사용자 Query 를 보내지 않는다 (E4)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.076"/>
+  <testcase name="READY 뒤 App State write 가 실패하면 요청을 막는다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.038"/>
+  <testcase name="§17 DEVICE_CONTEXT_ID·SESSION_ID·DOMAIN_BOOT_ID 중 하나라도 다르면 적용하지 않는다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.018"/>
+  <testcase name="QUERY_END 의 문맥이 현재와 다르면 미완결" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.014"/>
+  <testcase name="문맥이 바뀌면 이전 가용성·ECU 상태는 바로 STALE (D8)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.022"/>
+  <testcase name="SESSION_ID 변경 - 진행 요청 UNKNOWN, 재조립·Query 폐기, 이전 값 STALE, 전체 재Query" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.021"/>
+  <testcase name="WINDOW 상태 표시 - 미수신이면 null, 600 ms 수신 중단이면 STALE (D15)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.012"/>
+  <testcase name="UNKNOWN 이 아닌 요청은 재요청할 수 없다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.013"/>
+  <testcase name="구현 보류 WINDOW(Raw) 응답도 ITEM_COUNT 에 센다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.011"/>
+  <testcase name="QUERY_END 가 대기 한도(3초)를 넘기면 미완결 - 늦은 끝은 무시, 재Query" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.017"/>
+  <testcase name="DIGITAL_KEY_SETTING_STATE 가 0·1 밖이면 값 없음·NO_DATA (자체 추정 금지)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.01"/>
+  <testcase name="현재 문맥이 미확인(0)이면 어떤 하행도 적용하지 않는다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.006"/>
+  <testcase name="ATT 0x85·0x87 거절 - 요청을 추적하지 않고 사유를 알린다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.015"/>
+  <testcase name="READY 전 send 는 요청을 만들지 않는다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.007"/>
+  <testcase name="§46 순서 - Linked 뒤 App State write, Gateway READ, M_QUERY(ALL), QUERY_END 완결 후 READY" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.011"/>
+  <testcase name="원본 경과(SOURCE_AGE)를 더해 STALE 판정 (SEM-007)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.01"/>
+  <testcase name="보관 이력 앱 확인 - 밀려난 발생만, 차량에 보내지 않고 연결 없이도 저장되어 재진입 뒤 남는다 (D21f)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.019"/>
+  <testcase name="§17 다른 문맥의 M_RESULT 는 요청에 반영하지 않는다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.013"/>
+  <testcase name="수신과 같은 밀리초에 단절돼도 즉시 STALE이며 같은 시각 새 세션 값은 정상" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.015"/>
+  <testcase name="첫 응답 기한(3초) 무결과면 UNKNOWN 후 M_QUERY(scope 1, REQUEST_SESSION+ID) - 진행 중 Query 가 끝날 때까지 대기" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.014"/>
+  <testcase name="App State write 실패면 동기화·요청을 막고 heartbeat 간격으로 재시도" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.009"/>
+  <testcase name="차량 전체 마지막 정상 수신 시각 - 문맥이 맞는 완성 메시지만 (DSP-010)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.007"/>
+  <testcase name="DOMAIN_BOOT_ID 미확인(0)이면 Query 도 READY 도 없다 - 확인되면 진행" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.009"/>
+  <testcase name="경고 이력 - 같은 Type 새 발생이 이전을 덮지 않고, 앱 재진입 뒤에도 미확인 이력이 남는다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.01"/>
+  <testcase name="이전 세션에서 지연된 heartbeat 실패는 새 세션을 차단하지 않는다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.018"/>
+  <testcase name="AUTH_FAILED 중 App State 가 실패했다면 connect 로 풀어도 App State 확인 전에는 READY 아님 (E1)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.015"/>
+  <testcase name="foreground 동안 ACTIVE 500ms heartbeat, background 진입 시 INACTIVE 후 중단" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.013"/>
+  <testcase name="다른 QUERY_ID·unsolicited 응답은 개수에 들지 않는다 - ITEM_COUNT 불일치면 미완결" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.008"/>
+  <testcase name="Result ACCEPTED 가 첫 응답 기한 안에 오면 UNKNOWN 이 되지 않는다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.01"/>
+  <testcase name="도어 무결성 - 값은 보고 그대로, COMPOSITE_QUALITY 는 품질로만 (A-4)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.009"/>
+  <testcase name="무결성 품질은 COMPOSITE_QUALITY, 후방 상태 품질은 VALIDITY 를 따른다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.011"/>
+  <testcase name="ATT 0x86 거절은 AUTH_FAILED - 이후 요청 금지, Gateway 알림이 덮지 않는다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.012"/>
+  <testcase name="같은 ID 재요청의 쓰기가 실패하면 기록을 지우지 않고 UNKNOWN 유지" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.012"/>
+  <testcase name="수용 뒤 도어 최종 기한 3 s 를 넘기면 UNKNOWN 과 결과 조회 (PERF-003)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.009"/>
+  <testcase name="등록 해제 - 요청·대기 Query·경고 이력·차량 상태를 정리한다 (SEC-005)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.015"/>
+  <testcase name="App State 실패가 계속되면 재시도는 500ms에 1회" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.005"/>
+  <testcase name="도어 무결성·후방 상태 품질 - 600 ms 수신 중단이면 STALE, 문맥 변경이면 바로 STALE" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.009"/>
+  <testcase name="SYNC 전체 Query 가 STATUS 1(요청 없음)이어도 개수가 맞으면 READY" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.007"/>
+  <testcase name="와이어 범위 밖 요청 값은 InvalidRequest - 추적·송신하지 않는다 (B-13)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.016"/>
+  <testcase name="링크가 없으면 heartbeat 를 쓰지 않는다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.006"/>
+  <testcase name="setForeground 는 저장소 디스패처에서 처리된다 - 호출 즉시가 아니라 다음 실행에서" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.006"/>
+  <testcase name="같은 문맥이어도 인증 거부 후 Notify로 정상값을 갱신하지 않는다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.004"/>
+  <testcase name="DOMAIN_BOOT_ID 만 바뀐 Gateway Status 뒤에도 같은 세션 REQUEST_ID 가 이어진다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.011"/>
+  <testcase name="이전 Domain 부팅의 마지막 발생은 앱 확인 대상 - 현재 부팅은 문맥 확정 뒤에만 안다 (D21f)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.004"/>
+  <testcase name="DOMAIN_BOOT_ID 변경도 같은 연쇄 - 재Query 하고 READY 해제" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.007"/>
+  <testcase name="CIS QUALITY_REASON은 STALE NO_DATA INVALID를 구분한다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.006"/>
+  <testcase name="D10 UNKNOWN 재요청 - 같은 세션이면 같은 REQUEST_ID, 세션이 바뀌면 새 번호공간" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.009"/>
+  <testcase name="범위 밖 요청은 REQUEST_ID 를 쓰지 않는다 - 다음 요청이 1번 (E7)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.006"/>
+  <testcase name="Gateway REGISTRATION_STATE NOT_REGISTERED 면 READY 가 되지 않는다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.003"/>
+  <testcase name="새 세션 수립 뒤 이전 세션 UNKNOWN 결과를 REQUEST_SESSION+ID 로 조회 (CON-004)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.006"/>
+  <testcase name="후방 원본 나이는 새 BLE 수신으로 초기화되지 않고 500ms에서 만료된다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.009"/>
+  <testcase name="끊김 - 재조립 폐기, 재연결 뒤 요청 자동 재전송 없음" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.009"/>
+  <testcase name="가용성·ECU 상태는 3초 수신 중단이면 STALE - 값은 남는다" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.01"/>
+  <testcase name="등록 해제하면 registered 가 false - Gateway 가 다시 알리면 따른다 (E5)" classname="com.vdcs.mobile.data.VehicleRepositoryImplTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

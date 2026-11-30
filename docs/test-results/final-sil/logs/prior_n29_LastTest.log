@@ -1,0 +1,179 @@
+Start testing: Nov 30 18:53 대한민국 표준시
+----------------------------------------------------------
+334/450 Testing: domain_c2_actual_rear_warning_ranges_repeat
+334/450 Test: domain_c2_actual_rear_warning_ranges_repeat
+Command: "${SIL_BUILD_ROOT}/final_sil_n29_1130/test_domain_rear_warning_e2e.exe" "ranges_repeat"
+Directory: ${SIL_BUILD_ROOT}/final_sil_n29_1130
+"domain_c2_actual_rear_warning_ranges_repeat" start time: Nov 30 18:53 대한민국 표준시
+Output:
+----------------------------------------------------------
+CIS_REAR -> Domain Runtime -> VSS_WARNING_STATE ranges_repeat PASS
+<end of output>
+Test time =   0.16 sec
+----------------------------------------------------------
+Test Passed.
+"domain_c2_actual_rear_warning_ranges_repeat" end time: Nov 30 18:53 대한민국 표준시
+"domain_c2_actual_rear_warning_ranges_repeat" time elapsed: 00:00:00
+----------------------------------------------------------
+
+335/450 Testing: domain_c2_actual_rear_warning_quality_fault
+335/450 Test: domain_c2_actual_rear_warning_quality_fault
+Command: "${SIL_BUILD_ROOT}/final_sil_n29_1130/test_domain_rear_warning_e2e.exe" "quality_fault"
+Directory: ${SIL_BUILD_ROOT}/final_sil_n29_1130
+"domain_c2_actual_rear_warning_quality_fault" start time: Nov 30 18:53 대한민국 표준시
+Output:
+----------------------------------------------------------
+CIS_REAR -> Domain Runtime -> VSS_WARNING_STATE quality_fault PASS
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"domain_c2_actual_rear_warning_quality_fault" end time: Nov 30 18:53 대한민국 표준시
+"domain_c2_actual_rear_warning_quality_fault" time elapsed: 00:00:00
+----------------------------------------------------------
+
+336/450 Testing: domain_c2_actual_rear_warning_ttl
+336/450 Test: domain_c2_actual_rear_warning_ttl
+Command: "${SIL_BUILD_ROOT}/final_sil_n29_1130/test_domain_rear_warning_e2e.exe" "ttl"
+Directory: ${SIL_BUILD_ROOT}/final_sil_n29_1130
+"domain_c2_actual_rear_warning_ttl" start time: Nov 30 18:53 대한민국 표준시
+Output:
+----------------------------------------------------------
+CIS_REAR -> Domain Runtime -> VSS_WARNING_STATE ttl PASS
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"domain_c2_actual_rear_warning_ttl" end time: Nov 30 18:53 대한민국 표준시
+"domain_c2_actual_rear_warning_ttl" time elapsed: 00:00:00
+----------------------------------------------------------
+
+337/450 Testing: domain_c2_actual_rear_warning_time_rollover
+337/450 Test: domain_c2_actual_rear_warning_time_rollover
+Command: "${SIL_BUILD_ROOT}/final_sil_n29_1130/test_domain_rear_warning_e2e.exe" "time_rollover"
+Directory: ${SIL_BUILD_ROOT}/final_sil_n29_1130
+"domain_c2_actual_rear_warning_time_rollover" start time: Nov 30 18:53 대한민국 표준시
+Output:
+----------------------------------------------------------
+CIS_REAR -> Domain Runtime -> VSS_WARNING_STATE time_rollover PASS
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"domain_c2_actual_rear_warning_time_rollover" end time: Nov 30 18:53 대한민국 표준시
+"domain_c2_actual_rear_warning_time_rollover" time elapsed: 00:00:00
+----------------------------------------------------------
+
+338/450 Testing: domain_c2_actual_rear_warning_age_saturation
+338/450 Test: domain_c2_actual_rear_warning_age_saturation
+Command: "${SIL_BUILD_ROOT}/final_sil_n29_1130/test_domain_rear_warning_e2e.exe" "age_saturation"
+Directory: ${SIL_BUILD_ROOT}/final_sil_n29_1130
+"domain_c2_actual_rear_warning_age_saturation" start time: Nov 30 18:53 대한민국 표준시
+Output:
+----------------------------------------------------------
+CIS_REAR -> Domain Runtime -> VSS_WARNING_STATE age_saturation PASS
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"domain_c2_actual_rear_warning_age_saturation" end time: Nov 30 18:53 대한민국 표준시
+"domain_c2_actual_rear_warning_age_saturation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+339/450 Testing: domain_c2_actual_vss_event_door_events
+339/450 Test: domain_c2_actual_vss_event_door_events
+Command: "${SIL_BUILD_ROOT}/final_sil_n29_1130/test_domain_vss_event_e2e.exe" "door_events"
+Directory: ${SIL_BUILD_ROOT}/final_sil_n29_1130
+"domain_c2_actual_vss_event_door_events" start time: Nov 30 18:53 대한민국 표준시
+Output:
+----------------------------------------------------------
+BCM result -> Domain -> VSS_EVENT 0x160 door_events PASS
+<end of output>
+Test time =   0.16 sec
+----------------------------------------------------------
+Test Passed.
+"domain_c2_actual_vss_event_door_events" end time: Nov 30 18:53 대한민국 표준시
+"domain_c2_actual_vss_event_door_events" time elapsed: 00:00:00
+----------------------------------------------------------
+
+340/450 Testing: domain_c2_actual_vss_event_exclusions
+340/450 Test: domain_c2_actual_vss_event_exclusions
+Command: "${SIL_BUILD_ROOT}/final_sil_n29_1130/test_domain_vss_event_e2e.exe" "exclusions"
+Directory: ${SIL_BUILD_ROOT}/final_sil_n29_1130
+"domain_c2_actual_vss_event_exclusions" start time: Nov 30 18:53 대한민국 표준시
+Output:
+----------------------------------------------------------
+BCM result -> Domain -> VSS_EVENT 0x160 exclusions PASS
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"domain_c2_actual_vss_event_exclusions" end time: Nov 30 18:53 대한민국 표준시
+"domain_c2_actual_vss_event_exclusions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+341/450 Testing: domain_c2_actual_vss_event_retry_expiry
+341/450 Test: domain_c2_actual_vss_event_retry_expiry
+Command: "${SIL_BUILD_ROOT}/final_sil_n29_1130/test_domain_vss_event_e2e.exe" "retry_expiry"
+Directory: ${SIL_BUILD_ROOT}/final_sil_n29_1130
+"domain_c2_actual_vss_event_retry_expiry" start time: Nov 30 18:53 대한민국 표준시
+Output:
+----------------------------------------------------------
+BCM result -> Domain -> VSS_EVENT 0x160 retry_expiry PASS
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"domain_c2_actual_vss_event_retry_expiry" end time: Nov 30 18:53 대한민국 표준시
+"domain_c2_actual_vss_event_retry_expiry" time elapsed: 00:00:00
+----------------------------------------------------------
+
+342/450 Testing: domain_c2_actual_vss_event_time_rollover
+342/450 Test: domain_c2_actual_vss_event_time_rollover
+Command: "${SIL_BUILD_ROOT}/final_sil_n29_1130/test_domain_vss_event_e2e.exe" "time_rollover"
+Directory: ${SIL_BUILD_ROOT}/final_sil_n29_1130
+"domain_c2_actual_vss_event_time_rollover" start time: Nov 30 18:53 대한민국 표준시
+Output:
+----------------------------------------------------------
+BCM result -> Domain -> VSS_EVENT 0x160 time_rollover PASS
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"domain_c2_actual_vss_event_time_rollover" end time: Nov 30 18:53 대한민국 표준시
+"domain_c2_actual_vss_event_time_rollover" time elapsed: 00:00:00
+----------------------------------------------------------
+
+343/450 Testing: domain_c2_actual_vss_event_wire_unconfirmed
+343/450 Test: domain_c2_actual_vss_event_wire_unconfirmed
+Command: "${SIL_BUILD_ROOT}/final_sil_n29_1130/test_domain_vss_event_e2e.exe" "wire_unconfirmed"
+Directory: ${SIL_BUILD_ROOT}/final_sil_n29_1130
+"domain_c2_actual_vss_event_wire_unconfirmed" start time: Nov 30 18:53 대한민국 표준시
+Output:
+----------------------------------------------------------
+BCM result -> Domain -> VSS_EVENT 0x160 wire_unconfirmed PASS
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"domain_c2_actual_vss_event_wire_unconfirmed" end time: Nov 30 18:53 대한민국 표준시
+"domain_c2_actual_vss_event_wire_unconfirmed" time elapsed: 00:00:00
+----------------------------------------------------------
+
+354/450 Testing: domain_c2_route_slots
+354/450 Test: domain_c2_route_slots
+Command: "${SIL_BUILD_ROOT}/final_sil_n29_1130/test_domain_c2.exe" "route_slots"
+Directory: ${SIL_BUILD_ROOT}/final_sil_n29_1130
+"domain_c2_route_slots" start time: Nov 30 18:53 대한민국 표준시
+Output:
+----------------------------------------------------------
+C2 route_slots PASS
+<end of output>
+Test time =   0.13 sec
+----------------------------------------------------------
+Test Passed.
+"domain_c2_route_slots" end time: Nov 30 18:53 대한민국 표준시
+"domain_c2_route_slots" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 30 18:53 대한민국 표준시

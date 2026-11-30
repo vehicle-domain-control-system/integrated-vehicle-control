@@ -1,0 +1,56 @@
+[
+  {
+    "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio26_27_input_test/README.md",
+    "original_sha256": "2131848740f592219d413d7a69022cfd1111f01efc4fe7b90ca4cb4b34591a5e",
+    "archived_sha256": "d1608a60adea0087c1d8fae90ba662f0786312bd7a72e9f8ff03ad46a95c24fa",
+    "scope": "Path/hostname redaction only; REPRODUCTION_NOT_RUN"
+  },
+  {
+    "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio27_output_test/README.md",
+    "original_sha256": "34e06102307af5b267f93edabb76705fc9bcfb5003b9362c2407c121aba1a5c0",
+    "archived_sha256": "baa78eec254d74fa6305fd4968565a989161c3f123ee0020ef52dbc0b01c269b",
+    "scope": "Path/hostname redaction only; REPRODUCTION_NOT_RUN"
+  },
+  {
+    "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/uart2_loopback_test/README.md",
+    "original_sha256": "ac8189ffe0986bda63612425bd57825a96bcd09d7e2b7d5c22cbac2ee88b766b",
+    "archived_sha256": "b74620526f62d76263b9dea8564e95c916dfa04af8376fc12fc9bdc8f22512de",
+    "scope": "Path/hostname redaction only; REPRODUCTION_NOT_RUN"
+  },
+  {
+    "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio26_27_input_test/README.md",
+    "original_sha256": "2131848740f592219d413d7a69022cfd1111f01efc4fe7b90ca4cb4b34591a5e",
+    "archived_sha256": "d1608a60adea0087c1d8fae90ba662f0786312bd7a72e9f8ff03ad46a95c24fa",
+    "scope": "Path/hostname redaction only; REPRODUCTION_NOT_RUN"
+  },
+  {
+    "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio27_output_test/README.md",
+    "original_sha256": "34e06102307af5b267f93edabb76705fc9bcfb5003b9362c2407c121aba1a5c0",
+    "archived_sha256": "baa78eec254d74fa6305fd4968565a989161c3f123ee0020ef52dbc0b01c269b",
+    "scope": "Path/hostname redaction only; REPRODUCTION_NOT_RUN"
+  },
+  {
+    "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/uart2_loopback_test/README.md",
+    "original_sha256": "ac8189ffe0986bda63612425bd57825a96bcd09d7e2b7d5c22cbac2ee88b766b",
+    "archived_sha256": "b74620526f62d76263b9dea8564e95c916dfa04af8376fc12fc9bdc8f22512de",
+    "scope": "Path/hostname redaction only; REPRODUCTION_NOT_RUN"
+  },
+  {
+    "file": "tests/sil_e2e/fixtures/legacy/mobile_owner_integration/test_host.ps1",
+    "original_sha256": "7e56ec80cbff6c5d3d7ead1fa8e8e40c4b3dffd847719ad8f0d13654b509f01d",
+    "archived_sha256": "8396fc0658c5b036055498c96b911b52943d1cfb5703e80c463c7b67cd71692a",
+    "scope": "Path/hostname redaction only; REPRODUCTION_NOT_RUN"
+  },
+  {
+    "file": "tests/sil_e2e/fixtures/legacy/monitoring_finish/test_host.ps1",
+    "original_sha256": "a73ebdc6aa6c0d75733f0366f19935e7a8727fcf7d50ab9c0189ba41bcc8d83c",
+    "archived_sha256": "7c49c4e03077ba4d928a90d3c70ee95595222da7cbd7ec09a1ef4ed51cf9ee15",
+    "scope": "Path/hostname redaction only; REPRODUCTION_NOT_RUN"
+  },
+  {
+    "file": "tests/sil_e2e/fixtures/legacy/system_integration/test_publishers.ps1",
+    "original_sha256": "2b81087141d4a54ba28da176cd6f88f24d56f493ea0b410515714c848799bc2c",
+    "archived_sha256": "dc1ea69423ab2562b78d34750096506ec8eaba70d5ba3b38504fed6cae9a2065",
+    "scope": "Path/hostname redaction only; REPRODUCTION_NOT_RUN"
+  }
+]

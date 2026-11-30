@@ -1,0 +1,24 @@
+{
+  "record_date": "2026-11-30",
+  "team_develop": "5359ed06a6ef5439b7f4110a3f28bd205a40e75d",
+  "personal_branch": "archive/final-sil-20261130",
+  "team_archive_branch": "docs/final-sil-archive-20261130",
+  "archive_issue": "https://github.com/vehicle-domain-control-system/integrated-vehicle-control/issues/124",
+  "publication_status": "PREPARED_NOT_YET_PUSHED",
+  "product_pr_merges_this_task": 0,
+  "product_prs": {
+    "68": {"state": "MERGED", "merge_commit": "94cdc5ce98c75f9157623240081f8a9d4fd0315f"},
+    "115": {"state": "MERGED", "merge_commit": "87be53c728ae7af216b4d966c37ccace2ce57a83"},
+    "121": {"state": "MERGED", "merge_commit": "a246fc08697b163fa74171ed7d00dd120f1b4055"},
+    "123": {"state": "MERGED", "merge_commit": "5359ed06a6ef5439b7f4110a3f28bd205a40e75d"},
+    "118": {"state": "OPEN", "head": "8b75fcce9ee027b477a6da52e5c69d68fa295622", "base": "function-mobile", "mergeable": true, "reviews": 0, "check_runs": 0, "commit_statuses": 0, "blocked_by": "Team minimum one review not met"},
+    "119": {"state": "OPEN", "head": "4b59965f889fb0330e68c5edfcde14fcc18c2ee3", "base": "develop", "mergeable": true, "reviews": 0, "check_runs": 0, "commit_statuses": 0, "blocked_by": "Team minimum one review and replacement decision for PR83/PR89 not met"},
+    "66": {"state": "OPEN", "head": "8054b69d3ab2a91d80819a58e3443653781c8ed3", "base": "develop", "reviews": 0, "changed": false, "blocked_by": "PR118 not merged; current full-diff review and owner/team merge approval not established"},
+    "83": {"state": "OPEN", "draft": false, "head": "419b2f345b76254929ea1462c39e796d40c1aa0b", "older_only_files_preserved": 15, "changed": false},
+    "89": {"state": "OPEN", "draft": true, "head": "d8e7712f350fc5b8927778dedac44fd7cde2fcef", "older_only_files_preserved": 15, "changed": false}
+  },
+  "ci_note": "No registered check-runs or commit statuses for PR118/119; aggregate pending is not CI PASS.",
+  "reproduction_status": "REPRODUCTION_NOT_RUN",
+  "safety": "Hardware Gate=false; CAN0 STB HIGH safety configuration; SessionReady=false; vehicle control and Auto Unlock disabled; no Flash/Debug",
+  "head_convention": "This file cannot contain its own final commit SHA. Resolve actual final heads from remote branch refs and PR head."
+}

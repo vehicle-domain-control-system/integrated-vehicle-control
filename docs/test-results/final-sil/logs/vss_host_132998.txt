@@ -1,0 +1,48 @@
+2026-11-30 18:54:28
+gcc.exe (x86_64-posix-seh-rev1, Built by MinGW-Builds project) 14.2.0
+library (src/**/*.c)                     PASS  passed=22   failed=0   22 object(s) compiled
+test_audio_control                       PASS  passed=269  failed=0   0.24s
+test_audio_stream                        PASS  passed=515  failed=0   1.00s
+test_audio_tx                            PASS  passed=290  failed=0   0.21s
+test_e2e_product                         PASS  passed=36995 failed=0   1.94s
+test_e2e_test18                          PASS  passed=2549 failed=0   1.15s
+test_hal_audio_tx                        PASS  passed=44   failed=0   0.15s
+test_hal_audio_tx_send                   PASS  passed=21   failed=0   0.14s
+test_hal_board                           PASS  passed=14   failed=0   0.14s
+test_headers                             PASS  passed=2    failed=0   0.11s
+test_health                              PASS  passed=7324 failed=0   1.13s
+test_input_generation                    PASS  passed=199  failed=0   0.37s
+test_input_net                           PASS  passed=581  failed=0   0.41s
+test_input_store                         PASS  passed=2802 failed=0   0.68s
+test_playback                            PASS  passed=11219 failed=0   1.13s
+test_policy_store                        PASS  passed=235  failed=0   0.31s
+test_policy_tiebreak                     PASS  passed=66   failed=0   0.38s
+test_store_reclaim                       PASS  passed=2345 failed=0   0.77s
+test_sw2_button                          PASS  passed=13   failed=0   0.16s
+test_warning_hold                        PASS  passed=965  failed=0   1.39s
+[ubsan] trap probe                       PASS  passed=1    failed=0   out-of-bounds read trapped (exit 0xC000001D)
+[ubsan] library (src/**/*.c)             PASS  passed=22   failed=0   22 object(s) compiled
+[ubsan] test_audio_control               PASS  passed=269  failed=0   0.28s
+[ubsan] test_audio_stream                PASS  passed=515  failed=0   1.71s
+[ubsan] test_audio_tx                    PASS  passed=290  failed=0   0.29s
+[ubsan] test_e2e_product                 PASS  passed=36995 failed=0   3.90s
+[ubsan] test_e2e_test18                  PASS  passed=2549 failed=0   2.69s
+[ubsan] test_hal_audio_tx                PASS  passed=44   failed=0   0.17s
+[ubsan] test_hal_audio_tx_send           PASS  passed=21   failed=0   0.14s
+[ubsan] test_hal_board                   PASS  passed=14   failed=0   0.16s
+[ubsan] test_headers                     PASS  passed=2    failed=0   0.14s
+[ubsan] test_health                      PASS  passed=7324 failed=0   2.30s
+[ubsan] test_input_generation            PASS  passed=199  failed=0   0.62s
+[ubsan] test_input_net                   PASS  passed=581  failed=0   0.60s
+[ubsan] test_input_store                 PASS  passed=2802 failed=0   1.00s
+[ubsan] test_playback                    PASS  passed=11219 failed=0   2.16s
+[ubsan] test_policy_store                PASS  passed=235  failed=0   0.37s
+[ubsan] test_policy_tiebreak             PASS  passed=66   failed=0   0.28s
+[ubsan] test_store_reclaim               PASS  passed=2345 failed=0   0.86s
+[ubsan] test_sw2_button                  PASS  passed=13   failed=0   0.14s
+[ubsan] test_warning_hold                PASS  passed=965  failed=0   1.81s
+config: defaults accepted                PASS  passed=1    failed=0   
+config: invalid values rejected          PASS  passed=11   failed=0   
+check_layers --selftest                  PASS  passed=44   failed=0   
+arm_check --build-dir guard              PASS  passed=1    failed=0   
+host_test: PASS  (132998 checks passed, 0 failed, 45 groups)

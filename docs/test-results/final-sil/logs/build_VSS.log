@@ -1,0 +1,5 @@
+[ 30%] Built target vss_fw_host
+[ 95%] Built target network_node_vss_integ
+[ 95%] Building C object CMakeFiles/vss_stage.dir/vss_stage.c.obj
+[ 97%] Linking C executable vss_stage.exe
+[100%] Built target vss_stage

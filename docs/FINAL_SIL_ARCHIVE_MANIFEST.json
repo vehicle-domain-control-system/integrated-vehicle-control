@@ -1,0 +1,1484 @@
+{
+  "schema_version": 2,
+  "review_date": "2026-11-30",
+  "report": "docs/FINAL_SIL_TEST_REPORT.md",
+  "reproduction_status": "REPRODUCTION_NOT_RUN",
+  "new_test_runs": 0,
+  "new_target_builds": 0,
+  "product_source_changes": 0,
+  "publication": {
+    "personal_repository": "kyu-choi/S32K344-Domain-controller",
+    "personal_branch": "archive/final-sil-20261130",
+    "team_repository": "vehicle-domain-control-system/integrated-vehicle-control",
+    "team_branch": "docs/final-sil-archive-20261130",
+    "team_base": "5359ed06a6ef5439b7f4110a3f28bd205a40e75d",
+    "state_file": "docs/test-results/final-sil/REPOSITORY_STATE.json",
+    "scope": "Only this inventory, report, tests/sil_e2e and docs/test-results/final-sil. Original product branch/index untouched."
+  },
+  "tested_adapter_source_count": 10,
+  "adapters": [
+    {
+      "file": "tests/sil_e2e/android.init.gradle",
+      "bytes": 550,
+      "sha256": "35b294a1fdb90de98cc386d796709d1cc4d90e13e7d0709742b904b8488718b7",
+      "tested_sha256": "35b294a1fdb90de98cc386d796709d1cc4d90e13e7d0709742b904b8488718b7",
+      "tested_bytes": 550,
+      "adaptation": "byte-identical tested source"
+    },
+    {
+      "file": "tests/sil_e2e/android/AdditionalSilPayloadTest.kt",
+      "bytes": 6678,
+      "sha256": "91d6593b3b11a49166d1275d9c0a275cbebbad81839c6dca721b9c0962313daf",
+      "tested_sha256": "91d6593b3b11a49166d1275d9c0a275cbebbad81839c6dca721b9c0962313daf",
+      "tested_bytes": 6678,
+      "adaptation": "byte-identical tested source"
+    },
+    {
+      "file": "tests/sil_e2e/cis_stage.c",
+      "bytes": 3780,
+      "sha256": "4480237cfd27464db08de564f30ee0b946ca508aef5a0cbe3339226c67889567",
+      "tested_sha256": "4480237cfd27464db08de564f30ee0b946ca508aef5a0cbe3339226c67889567",
+      "tested_bytes": 3780,
+      "adaptation": "byte-identical tested source"
+    },
+    {
+      "file": "tests/sil_e2e/CMakeLists.txt",
+      "bytes": 4879,
+      "sha256": "6c99965eef5d38f076d78dbc4f4ef9cd746cce4d5f2304d6782f442fea82c6c9",
+      "tested_sha256": "b7badc6a7e591938aec6664739f1a1b89bbb0ac17be0c037e12e596635083be7",
+      "tested_bytes": 4443,
+      "adaptation": "path-only; REPRODUCTION_NOT_RUN"
+    },
+    {
+      "file": "tests/sil_e2e/domain_stage.c",
+      "bytes": 8097,
+      "sha256": "ad9b0060c3138305e6aa2d3eb4c150c1baa562c98db93a2800ce83a45cce8a47",
+      "tested_sha256": "ad9b0060c3138305e6aa2d3eb4c150c1baa562c98db93a2800ce83a45cce8a47",
+      "tested_bytes": 8097,
+      "adaptation": "byte-identical tested source"
+    },
+    {
+      "file": "tests/sil_e2e/esp_stage.c",
+      "bytes": 4652,
+      "sha256": "c59118fbb2e4eb4b65b655b4fe702f4dc97b9f891e578d814f7427d41ff86c10",
+      "tested_sha256": "c59118fbb2e4eb4b65b655b4fe702f4dc97b9f891e578d814f7427d41ff86c10",
+      "tested_bytes": 4652,
+      "adaptation": "byte-identical tested source"
+    },
+    {
+      "file": "tests/sil_e2e/run_e2e.ps1",
+      "bytes": 5358,
+      "sha256": "95894de6a8844a91fe709716fb7da336fabdee4a51f69d37ac495eec81e1c2b6",
+      "tested_sha256": "0aa669ee0fb9236dfc65b792931d6053f26065e82e69ca96eb422df1119c018b",
+      "tested_bytes": 4774,
+      "adaptation": "path-only; REPRODUCTION_NOT_RUN"
+    },
+    {
+      "file": "tests/sil_e2e/vss_bus.c",
+      "bytes": 1489,
+      "sha256": "02e0ad4b1cfb3bcb24d95327d91d284d09c90f33b58e4bd4b374252b8179fe35",
+      "tested_sha256": "02e0ad4b1cfb3bcb24d95327d91d284d09c90f33b58e4bd4b374252b8179fe35",
+      "tested_bytes": 1489,
+      "adaptation": "byte-identical tested source"
+    },
+    {
+      "file": "tests/sil_e2e/vss_stage.c",
+      "bytes": 3921,
+      "sha256": "39277cb8960c619ac145fd635489a6995bc10b5f76b47ad8626ec5a2a5363faf",
+      "tested_sha256": "39277cb8960c619ac145fd635489a6995bc10b5f76b47ad8626ec5a2a5363faf",
+      "tested_bytes": 3921,
+      "adaptation": "byte-identical tested source"
+    },
+    {
+      "file": "tests/sil_e2e/wire_io.h",
+      "bytes": 962,
+      "sha256": "74050775260872365d34dfa39b82d98327ef1769b68edcd3e88998c592f1c46c",
+      "tested_sha256": "74050775260872365d34dfa39b82d98327ef1769b68edcd3e88998c592f1c46c",
+      "tested_bytes": 962,
+      "adaptation": "byte-identical tested source"
+    }
+  ],
+  "artifact_manifest": "docs/test-results/final-sil/artifacts/artifact_manifest.json",
+  "artifact_hash_verification": {
+    "expected": 54,
+    "matched": 54,
+    "mismatched": 0
+  },
+  "android_results": {
+    "prior_xml_files": 32,
+    "prior_tests": 404,
+    "additional_xml_files": 1,
+    "additional_tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "snapshot_dependency_index": "tests/sil_e2e/fixtures/dependency_index.json",
+  "tested_selected_fixture_inventory": [
+    {
+      "file": "NETWORK_HOST/nodes/cis/tests/cis_node/test_cis_node_e2e.c",
+      "bytes": 124385,
+      "sha256": "8ad2d194b7567ad29f6cba54344f87f9961dc91540e92697af5844973d8dd07a"
+    },
+    {
+      "file": "NETWORK_HOST/tests/node_load/net_load_traffic.c",
+      "bytes": 13949,
+      "sha256": "4fc33b787c41ac69cf29f85a185b5c19280f79dae12cb825c5c3ca727c9142ae"
+    },
+    {
+      "file": "NETWORK_HOST/tests/node_load/net_load_traffic.h",
+      "bytes": 3369,
+      "sha256": "0e171e206507606a6d1a872878f3ebf4f4d320ab352f1391dedea59a6bf94361"
+    },
+    {
+      "file": "NETWORK_HOST/nodes/vss/tests/vss_integ/test_vss_integ.c",
+      "bytes": 48412,
+      "sha256": "bbffeca3630100abc504692ccc7b4f79d908d2a1e71dbc54f792002ba20c0596"
+    },
+    {
+      "file": "NETWORK_HOST/nodes/vss/tests/vss_integ/vss_integ_bus.c",
+      "bytes": 14316,
+      "sha256": "eb30f55da03d09cc37182a8bd6160c60393949b433ceb8f2810930773d5e63b8"
+    },
+    {
+      "file": "NETWORK_HOST/nodes/vss/tests/vss_integ/vss_integ_bus.h",
+      "bytes": 6078,
+      "sha256": "5af3b83f7aec0b8fbf1655cee86f7b0add48c90459bb818da5e360e46907b1d7"
+    },
+    {
+      "file": "NETWORK_HOST/nodes/vss/tests/vss_integ/vss_integ_layout.h",
+      "bytes": 5624,
+      "sha256": "c0124ec640830b22e16374b40f641929b88c1d85300416cb52d059dc73966b54"
+    },
+    {
+      "file": "DOMAIN_HOST_FIXTURE/tests/host/test_domain_network_admission_bridge.c",
+      "bytes": 20377,
+      "sha256": "0eb90a9b673eb81ea8ffe9d3afd3ca0cfe3dc4cdd6c6e7b08ceaca2593d7708b"
+    },
+    {
+      "file": "ESP32/tests/monitoring_interop/domain_peer.c",
+      "bytes": 7822,
+      "sha256": "cfab63d6ac0d84fcff4d0c574bc5b6b47fe59b33c9bf98c4a47e1bab2b0c82fb"
+    },
+    {
+      "file": "ESP32/tests/gateway_adapter/CMakeLists.txt",
+      "bytes": 3577,
+      "sha256": "d571d16fcce1d82dd78983059874a1a38dd23ea80ee7d3f19b613eaea4d71710"
+    },
+    {
+      "file": "ESP32/tests/gateway_adapter/test_gateway_adapter.c",
+      "bytes": 143931,
+      "sha256": "ec6f3c3ead5f026bc775cdb59c48176a1119005dbcc8eb35de84846ea165a022"
+    },
+    {
+      "file": "ESP32/tests/uart_transport/mock_idf.c",
+      "bytes": 10654,
+      "sha256": "7f12d3eba73c2f079b4521f75765e5a1abba27afadc55709891e5dd62abc6530"
+    },
+    {
+      "file": "ESP32/tests/uart_transport/mock_idf.h",
+      "bytes": 1033,
+      "sha256": "e1fb6f4f3be6a75ff589114e4fa5be7a3a6dde72915cde11ad48518eecc2d8cf"
+    },
+    {
+      "file": "VSS/tests/host/hal_mock.c",
+      "bytes": 7970,
+      "sha256": "b915542b24f191be3c7b17106a9effae24f43b84da90303729e99fb7378c1f2f"
+    },
+    {
+      "file": "VSS/tests/host/hal_mock.h",
+      "bytes": 3948,
+      "sha256": "607248abfd7cc33790eb9ff722231741fbb5c5f80d912c8c609abd860c737329"
+    }
+  ],
+  "source_baselines": {
+    "team_develop": "5359ed06a6ef5439b7f4110a3f28bd205a40e75d",
+    "domain_git": "fcef617360e13e12248ffee613c232550ad97bcc",
+    "cis": "74e2abdda3c0dcf8ac2fe6f7d1dfd4a693ccaf55",
+    "vss": "8fcf25cc6d1ac62020a316fbb84bba61e9ca52ad",
+    "esp32_local": "da982d6cc512302f74fc3bfae1a7724b284c7c53",
+    "android_local": "5978ca704e4ef0b8a07eee5d80ab0587bae8eb28",
+    "note": "These are baseline identifiers, not a claim that dirty fixtures equal a clean commit. Domain Production and bundled Network use the file comparisons in report section 12.2."
+  },
+  "source_recovery_instructions": "tests/sil_e2e/README.md",
+  "sanitization_index": "docs/test-results/final-sil/sanitization_index.json",
+  "fixture_path_adaptations": "tests/sil_e2e/fixtures/path_adaptations.json",
+  "preserved_file_count_excluding_this_manifest": 252,
+  "preserved_files": [
+    {
+      "file": "docs/FINAL_SIL_TEST_REPORT.md",
+      "bytes": 80319,
+      "sha256": "a25a3807ab7795530440c2926b832ad6a9e736d91939ae512159a52c181fce2e"
+    },
+    {
+      "file": "docs/test-results/final-sil/.gitattributes",
+      "bytes": 9,
+      "sha256": "48747480eddba024928d03be9bf83dc579e5515768647507a767e8187a85c9ab"
+    },
+    {
+      "file": "docs/test-results/final-sil/REPOSITORY_STATE.json",
+      "bytes": 2265,
+      "sha256": "69752604706f3dff0a63efbd4c2aef3dc4b4632fcc5e460548266a653e382ee7"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/additional/android_junit.xml",
+      "bytes": 9168,
+      "sha256": "3c82dc9cf7d869b537a347840f48544c66a2dcd4e075755b5042e3f1475c9602"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.QueryCoordinatorTest.xml",
+      "bytes": 2950,
+      "sha256": "affa70e32279daf7754d5ab96907103f6e5669e373aa6537707dffef8646ed1d"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.SrCoverageMapperTest.xml",
+      "bytes": 1121,
+      "sha256": "5db15a76cc843ade8771686a77ebbb8e6d350f7537d163c92f5e6f97591d2870"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.VehicleRepositoryImplTest.xml",
+      "bytes": 11126,
+      "sha256": "5a527d57eee72b9b0c5668c22d18e5b7593439b83850eaf550528909f382be76"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.WarningHistoryCodecTest.xml",
+      "bytes": 918,
+      "sha256": "b904a2b92fb7d2e4a6fe576cd3dca51fe50c79be6500b8b4cbb618f4a1181882"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.demo.DemoTransportTest.xml",
+      "bytes": 2317,
+      "sha256": "1f68153f534941c80d88023833a7f5b96d77f6f649b40b5d2dafd41cc4476baf"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.protocol.BleFrameCodecTest.xml",
+      "bytes": 1883,
+      "sha256": "63ffef1274e42fb531e8371edd2fc100f43acd393ccc2ff4c0e355509dc769c8"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.protocol.ByteIoTest.xml",
+      "bytes": 749,
+      "sha256": "2e9bfac7d83420bc29619ce09ab1b5948106b69ebdb47c0d7efdd616128f2409"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.protocol.GattPayloadsTest.xml",
+      "bytes": 1044,
+      "sha256": "aa6dfbb8e702429054590e8358bfb1f083c06ee74c6fca01359afc73381b2817"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.data.protocol.MessageCodecTest.xml",
+      "bytes": 2730,
+      "sha256": "a07a026a68f5a8e5c7f238f6f0007dbb26e7e486faf43a98b3693fb29fb29507"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.domain.logic.BondSecurityTest.xml",
+      "bytes": 960,
+      "sha256": "18562a7c7a98a87b146508fc233f759b0246b06542a867fa4f622010eeabd61d"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.domain.logic.FreshnessEvaluatorTest.xml",
+      "bytes": 945,
+      "sha256": "58a8b8a7660358bf16c1d717c30b95de972ed82894d02ad4d27fe505633ddcd7"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.domain.logic.ReconnectPolicyTest.xml",
+      "bytes": 896,
+      "sha256": "3444415db9145177dd216e4e5f440c7e070e5506b07142c5a89ed80f5fccc9f2"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.domain.logic.RequestTrackerTest.xml",
+      "bytes": 5760,
+      "sha256": "c6f40865d5cacf9ac761f3a75163739d250bfa03717f0da477e33ef898760387"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.domain.logic.SessionContextTest.xml",
+      "bytes": 1714,
+      "sha256": "f45d0ddf2e2195912989722c5569447f0b30f471b5c25d8d78e195d508f9ed77"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.domain.logic.SessionStateMachineTest.xml",
+      "bytes": 3479,
+      "sha256": "2f42459d5505e79154adc03892889c65d3ce43bffc4b661dcd4d89ebfbf24703"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.domain.logic.WarningHistoryTest.xml",
+      "bytes": 2359,
+      "sha256": "0d860f31247a1b81a89ccb6362095468478cea8c4e75b31540962837802914c9"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.session.DemoWarningPolicyTest.xml",
+      "bytes": 743,
+      "sha256": "b423ef917a31753fe1088a9bd8563ca1573d2181628f04c4b7f088adbc62569d"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.CarPoseTest.xml",
+      "bytes": 4550,
+      "sha256": "f05bf7df8c8244979380e86cb6c3f1b36f5a7cd44a8fa5ff2a9401c70ce3b9de"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.CarStatusTest.xml",
+      "bytes": 4128,
+      "sha256": "b7238b4a7b4f307e5609391077d0ebd4041d31c31eec37329503d78f8cf2b956"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.ClimateRulesTest.xml",
+      "bytes": 923,
+      "sha256": "ee5e5f238a4e439e8fd98b2f38720f8b8e8f5ed62b80935c83db458b2faba904"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.ControlRulesTest.xml",
+      "bytes": 1800,
+      "sha256": "5478280a282a88b01be35b304814d64c4ca69461913bae492dbaaa880049c2ca"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.DisplayRulesTest.xml",
+      "bytes": 4256,
+      "sha256": "65cdd153a13f46d96445ae2253c190e53c13b82de6bf5eac90947f048d8e0d5d"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.HomeRulesTest.xml",
+      "bytes": 3444,
+      "sha256": "9d16719ac0dd7bfc25308f2b32d6e70ae32f005a7a78445b650456ce3f92ec9e"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.LightRulesTest.xml",
+      "bytes": 614,
+      "sha256": "d6ff77fde8a74e27e31a852da30cdb6ac002d71b7e4ab4e6894a5a24a8f070d9"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.QualityRulesTest.xml",
+      "bytes": 1177,
+      "sha256": "a9f9cbf0ec67a8fb0520634214661d2f599595619e0adef1f57a837fce9a713e"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.RequestRulesTest.xml",
+      "bytes": 1351,
+      "sha256": "e3b76b7747ad82f641858e44f3635e3f78d12db163efb5745e58ac652f0231ca"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.TabRulesTest.xml",
+      "bytes": 1324,
+      "sha256": "fbf326feb47257ea64772a09d7eb06ae9c839a283ce2b3595564a68954e508a3"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.VehicleValueRulesTest.xml",
+      "bytes": 2600,
+      "sha256": "8d1f038eb694f3bd89c06bc104da1f2b5ae7a333d08c6a0d6999d7766ec2b3ad"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.rules.WarningRulesTest.xml",
+      "bytes": 2979,
+      "sha256": "98d044739abfc637bd63daa8f157372468403990bd8cda1ba753b9ca99068bdd"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.screen.EditDraftTest.xml",
+      "bytes": 1690,
+      "sha256": "dec0c0af58fffae5dfb6a82cf7e9474321badad1923bf1fb6e52886224ca35cb"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.screen.carview.CalloutPlacementTest.xml",
+      "bytes": 849,
+      "sha256": "32eaed79c9e234608969bf67242390746b15842eccb49b36fe8f4c6bfed9b91a"
+    },
+    {
+      "file": "docs/test-results/final-sil/android/prior_404/TEST-com.vdcs.mobile.ui.screen.carview.CarPoseTextTest.xml",
+      "bytes": 1273,
+      "sha256": "1208db03f53a846e093e7ffe5e69c8862488cc23b6fed0867edda6f0038e707f"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/artifact_manifest.json",
+      "bytes": 14025,
+      "sha256": "56ad0dee47f63515ecb9778ccdfeb6e864387c1aa683d31f6d472f2b226a8850"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/caution_ble.txt",
+      "bytes": 761,
+      "sha256": "639872803562d701c75eb7fa06d1c329d6a217e4a5e87dc99462658defa1621b"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/caution_context.txt",
+      "bytes": 378,
+      "sha256": "dc2cb64019f9963012113c5dccfcbb22ebd07c21736f49bbe0cbb9b732af058e"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/caution_uart.txt",
+      "bytes": 901,
+      "sha256": "5e7c1395f8d30858ef0d37095cecf7b3f4964f229d41a4d5e7a8bd23dd80af9e"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/caution_warning.txt",
+      "bytes": 5736,
+      "sha256": "d124aa931d4f8a0d744c809c80b0cf4240ed028b1d68e57f875cd83535f5f070"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/cis_ble.txt",
+      "bytes": 796,
+      "sha256": "7e4e03610b81b2c705a199f6fb49436e0cd310df6dc4d8333399d6e875c29706"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/cis_can.txt",
+      "bytes": 13343,
+      "sha256": "0dd9f360919056bdb4a77c70a995a7fccd11daea6a24f03ab419753dc1ca97c5"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/cis_uart.txt",
+      "bytes": 2259,
+      "sha256": "65c906018d44a2497177c2f263ac065ecbcd0fc6631a6d375463c034365cd34c"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/clear_ble.txt",
+      "bytes": 747,
+      "sha256": "87b43ee2b61a25c7c1731e0342a72511dd3da7ac4e95030d57e6cbc484beb5c6"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/clear_context.txt",
+      "bytes": 378,
+      "sha256": "dc2cb64019f9963012113c5dccfcbb22ebd07c21736f49bbe0cbb9b732af058e"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/clear_uart.txt",
+      "bytes": 887,
+      "sha256": "f630731d293deb80cfe4a1b0f0aff462645be0e4f849f4f82f7d7ef3950b7879"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/clear_warning.txt",
+      "bytes": 5710,
+      "sha256": "c94b5e46a2956f9e5724ca59a9813ef4041f0a521f988a6e5d39555a494c8d5d"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/context_cis.txt",
+      "bytes": 378,
+      "sha256": "d091f68f574da4bc54fe53833ffb51d99943c5d455275df5df2724a828bc503a"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/context_vss.txt",
+      "bytes": 378,
+      "sha256": "5313bf812a54c0e4a7de2e87d384f12b4e8b842f3c40e6136ce49b5de04d1d5e"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/domain_warning_can.txt",
+      "bytes": 27393,
+      "sha256": "1311f47a6560c2aa7390bdfba845858a99fbef4470a25608594a8a5706310391"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/downgrade_ble.txt",
+      "bytes": 775,
+      "sha256": "9b98d6812663cb25d89444378498a38e4886a5b2e8efde9b999726835ca9b0b8"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/downgrade_context.txt",
+      "bytes": 378,
+      "sha256": "dc2cb64019f9963012113c5dccfcbb22ebd07c21736f49bbe0cbb9b732af058e"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/downgrade_uart.txt",
+      "bytes": 915,
+      "sha256": "3428acc86829334062b5cd392928d9c10094461b4b50f96e842f566a1b5f1a61"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/downgrade_warning.txt",
+      "bytes": 5762,
+      "sha256": "ac0077046312c4be644836b7f6c92825e05527f99936fd431c46584a259c554a"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/emergency_ble.txt",
+      "bytes": 775,
+      "sha256": "8a0f5156fd74a9dae0ffdeea0cd3d40283b2a5eae7a3e513872b0fb81b7b3435"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/emergency_context.txt",
+      "bytes": 378,
+      "sha256": "dc2cb64019f9963012113c5dccfcbb22ebd07c21736f49bbe0cbb9b732af058e"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/emergency_uart.txt",
+      "bytes": 915,
+      "sha256": "a8b12e5bf4bc3ed5556cd3bc00f213b850a257c86c7dd71f38cb9a89e0c219b5"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/emergency_warning.txt",
+      "bytes": 5605,
+      "sha256": "eb0be6d5af959f3e8ff636582a28d3679048e7c84b32a3e8ad6ed4b7b6a967de"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/initial_no_data_ble.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/initial_no_data_context.txt",
+      "bytes": 378,
+      "sha256": "882bbc65ef62213326e06c90bd70b873deed9854e04f57478a4b48d7673040b7"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/initial_no_data_uart.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/initial_no_data_warning.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/invalid_ble.txt",
+      "bytes": 761,
+      "sha256": "cae850e4cdc8ff46c46c35e5c46e88f74aca5397438a8f6e1596712410606748"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/invalid_context.txt",
+      "bytes": 378,
+      "sha256": "be0b6557bc1d3a240839aa40c352e54af1db45e013bf048aa5d23cd3f05e7706"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/invalid_uart.txt",
+      "bytes": 901,
+      "sha256": "077c8db4aeecfb06ebd5335bab24d64e8a228008905026c20d658daa887760ca"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/invalid_warning.txt",
+      "bytes": 5736,
+      "sha256": "3f05bb500f73a0468ac79f2cd1ee407a6f64a350c0773acc9d7a354de9e65173"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/no_echo_ble.txt",
+      "bytes": 357,
+      "sha256": "21e4733923411c5044f21773d230fe91bb67741a1a0441517b007f12bdd97076"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/no_echo_context.txt",
+      "bytes": 378,
+      "sha256": "dc2cb64019f9963012113c5dccfcbb22ebd07c21736f49bbe0cbb9b732af058e"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/no_echo_uart.txt",
+      "bytes": 417,
+      "sha256": "86f1533780c847c61a55934e4d520a592750a1fb54511562870d52023b8a9e4c"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/no_echo_warning.txt",
+      "bytes": 5128,
+      "sha256": "77df21c3688b852e5fbccf8c3ce7ffbd4e475a7a3b46f05bca126f030da48e22"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/no_object_ble.txt",
+      "bytes": 775,
+      "sha256": "076af204f8399144147e9949f35b79f37e4a8325dfaff5893f7e49b257f0eefc"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/no_object_context.txt",
+      "bytes": 378,
+      "sha256": "dc2cb64019f9963012113c5dccfcbb22ebd07c21736f49bbe0cbb9b732af058e"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/no_object_uart.txt",
+      "bytes": 915,
+      "sha256": "07e3a16ad475a5299c59d1eb85f52abc77f9377f780a85064a30fb246261abcc"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/no_object_warning.txt",
+      "bytes": 5762,
+      "sha256": "09c81c338e474a4c3ceb974a2b92eddbe2c79fcdda577530d63de42eb4034609"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/normal_ble.txt",
+      "bytes": 654,
+      "sha256": "9bcd6489778bde99ae4e5de112bcbc493d9a2036c4335a5935bcf2120ff60270"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/normal_context.txt",
+      "bytes": 378,
+      "sha256": "dc2cb64019f9963012113c5dccfcbb22ebd07c21736f49bbe0cbb9b732af058e"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/normal_uart.txt",
+      "bytes": 774,
+      "sha256": "fc6d3e0e1b8d86b7e3c646568b7f95e834ed13f1a829a51d58f9c3f498c028eb"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/normal_warning.txt",
+      "bytes": 5270,
+      "sha256": "f5e91722e739bbcc7c8c2b08e11e3008694b284ac88d9fb9b472e0db0d541c37"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/recover_ble.txt",
+      "bytes": 1118,
+      "sha256": "f87d60a430696b88137866c85ba50086e300641ed1d8ac9fb8bed5f0fc92527a"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/recover_context.txt",
+      "bytes": 378,
+      "sha256": "55d297f380899f8a2d517529cd8c52d81d51855023cc41f621409b2138b21d27"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/recover_uart.txt",
+      "bytes": 1318,
+      "sha256": "46db8738312819c8fa69e8485a742cc1095b0eaaf86ad883675ad4c120a65ba1"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/recover_warning.txt",
+      "bytes": 6500,
+      "sha256": "4d73a95ddf85fa65615b4e5c5aefd914564c08184dcbb2024e60a0590834ebd2"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/restored_ble.txt",
+      "bytes": 1230,
+      "sha256": "c46efc40a5d5b4a2e0d2ce0840f475a9dedac1e0442faed2d9a4023abf30e404"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/restored_context.txt",
+      "bytes": 378,
+      "sha256": "55d297f380899f8a2d517529cd8c52d81d51855023cc41f621409b2138b21d27"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/restored_uart.txt",
+      "bytes": 1736,
+      "sha256": "3b3b2e6135d52aaf223183a1263be6295fa42b5d0871b0dbc89a1633bcd4800d"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/restored_warning.txt",
+      "bytes": 6978,
+      "sha256": "833b9d5f7579dc4fe228f20aa66b430cd991c89fa1ac9533d71aa9363895c8e2"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/vss_ble.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/vss_status_can.txt",
+      "bytes": 4708,
+      "sha256": "ffc9a1c7970a2666dcde70b8a0e9334467b510df4c8aded254f03a7c6b7a6dd5"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/vss_uart.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "docs/test-results/final-sil/artifacts/vss_warning.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/android_gradle.log",
+      "bytes": 12234,
+      "sha256": "09b3362b0e4a423de07bea67777595baa9bdc5c0ccbcef2fa4f43faff41c92d0"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/android_projection.log",
+      "bytes": 53375,
+      "sha256": "d2fd45a66f6e8433b5bc4ab3d42531007c83831f7e0b04520ae85945391c764f"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/build_CIS.log",
+      "bytes": 123,
+      "sha256": "25dff9e8d9b674a7eecf521478db30c86ae76f0f26f47ff3ee3b0d39e3c6fc28"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/build_DOMAIN.log",
+      "bytes": 38,
+      "sha256": "32888a65e04b51406ef4abb6cce420daef1318f3576280adb98500f2d7acd95b"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/build_VSS.log",
+      "bytes": 218,
+      "sha256": "6ce5ad74826ad61e2dffc51805887393784c02020b387882f248955002f263bf"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/caution_domain.log",
+      "bytes": 227,
+      "sha256": "50ec36854573f3b4544a26eb3927e1a6d3c3d2c3810c5ba5c25d16412f0f0e0e"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/cis.log",
+      "bytes": 117,
+      "sha256": "7bfa2f5dffd01ffd2c608f2d89eba8d3f788e505a96d40a842cc93eb7751874b"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/clear_domain.log",
+      "bytes": 225,
+      "sha256": "30ee56abf502cce9b589e5083829a766a7901cf5bc2c950f3720baa7e4543582"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/configure_CIS.log",
+      "bytes": 130,
+      "sha256": "d508f97693ca112eae3d10b54a812292278f47d0fd820a077ff9df754cb82f93"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/configure_DOMAIN.log",
+      "bytes": 133,
+      "sha256": "e847223169361299c14c8c3cb4bdf5017a6c89c5f382d6835e56bfe044debb34"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/configure_VSS.log",
+      "bytes": 130,
+      "sha256": "150ceba56ffb5e00f64e9238086dbe6ee9a1bc63e3aaee8866c953676550db67"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/domain_10_LastTest.log",
+      "bytes": 9270,
+      "sha256": "04ba56b76922dc0278978c6abd904373ac5eb82304b2acfbd9d1c5be25d15a8b"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/domain_cis.log",
+      "bytes": 226,
+      "sha256": "04150e27e26032010f8a2079abe7253b33deb7378ce5e66c59e31698de45f4a8"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/domain_manager_LastTest.log",
+      "bytes": 3066,
+      "sha256": "cd7f81e873d051c1495d269fc68bc3035ffc14f89753a830ef5c5d82de5ed6ad"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/domain_vss.log",
+      "bytes": 6533,
+      "sha256": "a005b5a9488fd05e94c53a3fcc383ea03346e1bc80fd10039b6c512f7fbf90c2"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/downgrade_domain.log",
+      "bytes": 229,
+      "sha256": "f5a457241e23f51eced74b0f487b4b7c75f259d02b57baa6cc10d2a05b368cf5"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/emergency_domain.log",
+      "bytes": 229,
+      "sha256": "661e5f87d05275242b1350c99b9567ce2babe0566cf230ce5aaa7e01c987ccd0"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/historical_domain_arm.log",
+      "bytes": 61911,
+      "sha256": "933def032682281f7872c52bde80674e683990f3b40559dcef623661bc388c5b"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/historical_esp32_idf_diag.log",
+      "bytes": 138474,
+      "sha256": "b9b8a887c380b0d33eef0e97d77474599f8364ecb0c7c64fc72d9bed8a08244e"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/historical_esp32_idf_p6b8d.log",
+      "bytes": 138372,
+      "sha256": "943d9dc897f00b58aa23bf15f61e09e898250650b73fa601264d3dea1fba8c26"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/initial_no_data_domain.log",
+      "bytes": 233,
+      "sha256": "3962fa2bf583beb596edaec6d5ff2487e34b0cda82d070b5f1abceb40e869aa3"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/invalid_domain.log",
+      "bytes": 227,
+      "sha256": "b2eef091718c97ffc70fc0a33b0b0a6b411de88789c25d4a636a2bd2dc77a8fb"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/no_echo_domain.log",
+      "bytes": 227,
+      "sha256": "977720e93b2a002436bb4ea39c5b061ff4e2b1ff9ef92cbed1cb8173636e14a1"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/no_object_domain.log",
+      "bytes": 229,
+      "sha256": "4dbdf7ce992bd0d7ad894c1f6f68a08b91d7ecf664b75726e46094c08f4cb0aa"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/normal_domain.log",
+      "bytes": 226,
+      "sha256": "f232b1ace17eca59232bddc788e3ff8f81781ff58ea6b94b5c923885ee74cebe"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/prior_adapter_LastTest.log",
+      "bytes": 4654,
+      "sha256": "60ca52b0109bdfdb863e2467e910f160733e3f1af193b8be67fa896ebb1a6ff3"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/prior_cis_net_LastTest.log",
+      "bytes": 27475,
+      "sha256": "003189d26b2f47455ab6b387b45b0cf1f8d002b10cd621097217bde116246885"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/prior_gateway_LastTest.log",
+      "bytes": 1565,
+      "sha256": "09a2e27dd834b7c14d4d18ba9d19f737175339a7a4dadc83000bb69988773fe5"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/prior_monitor_LastTest.log",
+      "bytes": 1020,
+      "sha256": "34e89bd1cf8f4f182dc3d65a2ecade9ace390d37560c1387a729d030fac4976f"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/prior_n29_LastTest.log",
+      "bytes": 9015,
+      "sha256": "21d69721aa08c72ce7c6d1edfb79f006d4ec39d0256727c20e87949e6c245bc4"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/prior_state_LastTest.log",
+      "bytes": 901,
+      "sha256": "8d679f58fb9963a57238cf2c01ed96b9476e127e57d6873295e25b6e497c352c"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/recover_domain.log",
+      "bytes": 229,
+      "sha256": "97de4a7d704cf395f890a509b1665e7e0fd624b137379be9734af287e620ec57"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/restored_domain.log",
+      "bytes": 230,
+      "sha256": "68e0ccf2dc487963d910e5e795032568ea6d3140fcd7743eb2e8e2caa3ef1f81"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/vss.log",
+      "bytes": 17706,
+      "sha256": "360d80890639c875dca2c046852554d720acc884df54d82cad0da25608b76780"
+    },
+    {
+      "file": "docs/test-results/final-sil/logs/vss_host_132998.txt",
+      "bytes": 3674,
+      "sha256": "6ecfcb55d15d4884f749f4f8a0301eda88a9d996788503dc8fdc871f0c60910a"
+    },
+    {
+      "file": "docs/test-results/final-sil/result_summary.json",
+      "bytes": 1419,
+      "sha256": "60257765214e60f397cd70a247aff4a283cfcbfa46feba167f90e1f6ae9a5fff"
+    },
+    {
+      "file": "docs/test-results/final-sil/sanitization_index.json",
+      "bytes": 26005,
+      "sha256": "2467e1f5929318e8a82b3a07f68d2cef67094b0db920eb769bb261e5afd99032"
+    },
+    {
+      "file": "tests/sil_e2e/.gitattributes",
+      "bytes": 9,
+      "sha256": "48747480eddba024928d03be9bf83dc579e5515768647507a767e8187a85c9ab"
+    },
+    {
+      "file": "tests/sil_e2e/CMakeLists.txt",
+      "bytes": 4879,
+      "sha256": "6c99965eef5d38f076d78dbc4f4ef9cd746cce4d5f2304d6782f442fea82c6c9"
+    },
+    {
+      "file": "tests/sil_e2e/README.md",
+      "bytes": 8790,
+      "sha256": "dc02d170e43bcca3ad2d78f848826543e713e1e3fd4b93ec5824d835034c3032"
+    },
+    {
+      "file": "tests/sil_e2e/android.init.gradle",
+      "bytes": 550,
+      "sha256": "35b294a1fdb90de98cc386d796709d1cc4d90e13e7d0709742b904b8488718b7"
+    },
+    {
+      "file": "tests/sil_e2e/android/AdditionalSilPayloadTest.kt",
+      "bytes": 6678,
+      "sha256": "91d6593b3b11a49166d1275d9c0a275cbebbad81839c6dca721b9c0962313daf"
+    },
+    {
+      "file": "tests/sil_e2e/cis_stage.c",
+      "bytes": 3780,
+      "sha256": "4480237cfd27464db08de564f30ee0b946ca508aef5a0cbe3339226c67889567"
+    },
+    {
+      "file": "tests/sil_e2e/domain_stage.c",
+      "bytes": 8097,
+      "sha256": "ad9b0060c3138305e6aa2d3eb4c150c1baa562c98db93a2800ce83a45cce8a47"
+    },
+    {
+      "file": "tests/sil_e2e/esp_stage.c",
+      "bytes": 4652,
+      "sha256": "c59118fbb2e4eb4b65b655b4fe702f4dc97b9f891e578d814f7427d41ff86c10"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/DOMAIN/tests/host/test_domain_network_admission_bridge.c",
+      "bytes": 20377,
+      "sha256": "0eb90a9b673eb81ea8ffe9d3afd3ca0cfe3dc4cdd6c6e7b08ceaca2593d7708b"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/dependency_index.json",
+      "bytes": 14168,
+      "sha256": "f1cd0b18b36aeb750c264b4c573b6445db9d620ac07a751de4623d0fcaf277d1"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio26_27_input_test/CMakeLists.txt",
+      "bytes": 139,
+      "sha256": "e9db3c345d5db90dfc574fa610a570025c183a0a0a7a6d106d167ad9ac464c2a"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio26_27_input_test/README.md",
+      "bytes": 1811,
+      "sha256": "d1608a60adea0087c1d8fae90ba662f0786312bd7a72e9f8ff03ad46a95c24fa"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio26_27_input_test/main/CMakeLists.txt",
+      "bytes": 114,
+      "sha256": "905e5d15e0149b5bfea0b284dcc8d87a293e2544a91830cea4f7201da62b69c3"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio26_27_input_test/main/gpio26_27_input_test.c",
+      "bytes": 1118,
+      "sha256": "6069bc5ca47ebd4f31752473bd8d034c9774d08d22e97a09137b865f1ff5ffb5"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio26_27_input_test/sdkconfig.defaults",
+      "bytes": 130,
+      "sha256": "7e6321268e0b33332e48b7947df0f8682852e94e38e947b70d400bd3323ab48c"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio27_output_test/CMakeLists.txt",
+      "bytes": 116,
+      "sha256": "651c9ca182a3d8f4942d6d31e6a8b834003c78d6954e256d5fa034e3700c354b"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio27_output_test/README.md",
+      "bytes": 3404,
+      "sha256": "baa78eec254d74fa6305fd4968565a989161c3f123ee0020ef52dbc0b01c269b"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio27_output_test/main/CMakeLists.txt",
+      "bytes": 112,
+      "sha256": "d7f28a2400b3409135602d2985bf392415cc9ae9151f25fae43a74c68fcdddb8"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio27_output_test/main/gpio27_output_test.c",
+      "bytes": 1276,
+      "sha256": "d6c17f1ac55d5dd8a5c488385908225feae652de3ddc2bd933853c27372e7f58"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio27_output_test/sdkconfig.defaults",
+      "bytes": 130,
+      "sha256": "7e6321268e0b33332e48b7947df0f8682852e94e38e947b70d400bd3323ab48c"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/uart2_loopback_test/CMakeLists.txt",
+      "bytes": 138,
+      "sha256": "0c455e963bc9052b31089c947c410eacac796e1d5ad499cded8b1ab4126ff22a"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/uart2_loopback_test/README.md",
+      "bytes": 4049,
+      "sha256": "b74620526f62d76263b9dea8564e95c916dfa04af8376fc12fc9bdc8f22512de"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/uart2_loopback_test/main/CMakeLists.txt",
+      "bytes": 129,
+      "sha256": "d8c381184c3e45f43e45ba5f29e877d0d16aa74472c2aa01037bafcead6d0fa7"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/uart2_loopback_test/main/uart2_loopback_test.c",
+      "bytes": 5642,
+      "sha256": "56837e495dbcf4a19087e08d7d366b8759d4931a92cefaedd702e268e2e0190b"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/uart2_loopback_test/sdkconfig.defaults",
+      "bytes": 130,
+      "sha256": "7e6321268e0b33332e48b7947df0f8682852e94e38e947b70d400bd3323ab48c"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio26_27_input_test/CMakeLists.txt",
+      "bytes": 139,
+      "sha256": "e9db3c345d5db90dfc574fa610a570025c183a0a0a7a6d106d167ad9ac464c2a"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio26_27_input_test/README.md",
+      "bytes": 1811,
+      "sha256": "d1608a60adea0087c1d8fae90ba662f0786312bd7a72e9f8ff03ad46a95c24fa"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio26_27_input_test/main/CMakeLists.txt",
+      "bytes": 114,
+      "sha256": "905e5d15e0149b5bfea0b284dcc8d87a293e2544a91830cea4f7201da62b69c3"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio26_27_input_test/main/gpio26_27_input_test.c",
+      "bytes": 1118,
+      "sha256": "6069bc5ca47ebd4f31752473bd8d034c9774d08d22e97a09137b865f1ff5ffb5"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio26_27_input_test/sdkconfig.defaults",
+      "bytes": 130,
+      "sha256": "7e6321268e0b33332e48b7947df0f8682852e94e38e947b70d400bd3323ab48c"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio27_output_test/CMakeLists.txt",
+      "bytes": 116,
+      "sha256": "651c9ca182a3d8f4942d6d31e6a8b834003c78d6954e256d5fa034e3700c354b"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio27_output_test/README.md",
+      "bytes": 3404,
+      "sha256": "baa78eec254d74fa6305fd4968565a989161c3f123ee0020ef52dbc0b01c269b"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio27_output_test/main/CMakeLists.txt",
+      "bytes": 112,
+      "sha256": "d7f28a2400b3409135602d2985bf392415cc9ae9151f25fae43a74c68fcdddb8"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio27_output_test/main/gpio27_output_test.c",
+      "bytes": 1276,
+      "sha256": "d6c17f1ac55d5dd8a5c488385908225feae652de3ddc2bd933853c27372e7f58"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio27_output_test/sdkconfig.defaults",
+      "bytes": 130,
+      "sha256": "7e6321268e0b33332e48b7947df0f8682852e94e38e947b70d400bd3323ab48c"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/uart2_loopback_test/CMakeLists.txt",
+      "bytes": 138,
+      "sha256": "0c455e963bc9052b31089c947c410eacac796e1d5ad499cded8b1ab4126ff22a"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/uart2_loopback_test/README.md",
+      "bytes": 4049,
+      "sha256": "b74620526f62d76263b9dea8564e95c916dfa04af8376fc12fc9bdc8f22512de"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/uart2_loopback_test/main/CMakeLists.txt",
+      "bytes": 129,
+      "sha256": "d8c381184c3e45f43e45ba5f29e877d0d16aa74472c2aa01037bafcead6d0fa7"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/uart2_loopback_test/main/uart2_loopback_test.c",
+      "bytes": 5642,
+      "sha256": "56837e495dbcf4a19087e08d7d366b8759d4931a92cefaedd702e268e2e0190b"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/uart2_loopback_test/sdkconfig.defaults",
+      "bytes": 130,
+      "sha256": "7e6321268e0b33332e48b7947df0f8682852e94e38e947b70d400bd3323ab48c"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/legacy/mobile_owner_integration/src/application/domain_network_admission_bridge_private.c",
+      "bytes": 18968,
+      "sha256": "74b6a1fd09bb4b85d25d1869370ad9e1a82e5cc178dad4bcb434d6776ccc03a8"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/legacy/mobile_owner_integration/src/application/domain_network_admission_bridge_private.h",
+      "bytes": 4185,
+      "sha256": "a77ff712a6bd54db95ab4b02dc7b620d7e536ce012a2a688620f8b1fc7e8fdad"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/legacy/mobile_owner_integration/test_host.ps1",
+      "bytes": 1723,
+      "sha256": "8396fc0658c5b036055498c96b911b52943d1cfb5703e80c463c7b67cd71692a"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/legacy/mobile_owner_integration/test_mobile_context_owner.c",
+      "bytes": 4442,
+      "sha256": "32f570591726bc11f874ec13cf335dfe26822956620c12d2de9d26f26126c78e"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/legacy/monitoring_finish/network/board/s32k344_domain/net_domain_board.c",
+      "bytes": 10368,
+      "sha256": "bb378b3b8052ecd409be7ba7de7069acb392968b75073ea42cfebd5d230f4b6b"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/legacy/monitoring_finish/network/src/l02_typed_handoff/m03_typed_handoff/net_domain_owner_binding.c",
+      "bytes": 13410,
+      "sha256": "9c372df15e3b53de16caabf5a2a52587abffc7b4a53fbeb0573521f6432df631"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/legacy/monitoring_finish/network/src/l02_typed_handoff/m03_typed_handoff/net_domain_snapshot_private.h",
+      "bytes": 822,
+      "sha256": "cf6cb59bf0065be4d9ee2bb855cd6870e28eac89435cb09ab7c2e050b7ea4f81"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/legacy/monitoring_finish/network/src/node/net_node_domain.c",
+      "bytes": 17151,
+      "sha256": "cd802b0d38a217c2d5a7a169473ebc8b341226f2f3aa6bfda5dd84e088c66b26"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/legacy/monitoring_finish/test_host.ps1",
+      "bytes": 2010,
+      "sha256": "7c49c4e03077ba4d928a90d3c70ee95595222da7cbd7ec09a1ef4ed51cf9ee15"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/legacy/monitoring_finish/test_monitoring_dispatch.c",
+      "bytes": 14087,
+      "sha256": "cd187f81704409f1a422deb73bfd0dfecf4f93c4488ab505f6035ae409c40abe"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/legacy/system_integration/src/application/domain_network_admission_bridge_private.c",
+      "bytes": 29551,
+      "sha256": "ae9f7a475a49450334ff8a48d553c08a94469840b8e03a99f0fe27d7d29ad584"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/legacy/system_integration/src/application/domain_runtime.c",
+      "bytes": 26385,
+      "sha256": "1e3e1bbdcdf6738f8fb27d17841d95f9f3440f23b45dc1415c80b37e680d0fab"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/legacy/system_integration/src/application/domain_runtime.h",
+      "bytes": 12058,
+      "sha256": "c55f20139fcb0240ae3edc04493e2ba361f590394900cbf81ffbfc9098de11de"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/legacy/system_integration/src/main.c",
+      "bytes": 22546,
+      "sha256": "0e3f03f6d44487ae394366077e3fb5e24b5154562a86120b960c31bb97f6e6e8"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/legacy/system_integration/test_mobile_state_commit.c",
+      "bytes": 16142,
+      "sha256": "e2a5e0a4842d3a5aca992c651112fd5b7bd5ba0ec9f7ded3dece1d49b60f5a3a"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/legacy/system_integration/test_publishers.ps1",
+      "bytes": 1983,
+      "sha256": "dc1ea69423ab2562b78d34750096506ec8eaba70d5ba3b38504fed6cae9a2065"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/path_adaptations.json",
+      "bytes": 3235,
+      "sha256": "766957d01dcd5b3f0bff7fbe550fc9b9bb4cd29e7eaa87f98ec59c2f97a517df"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/domain_git/snapshot.json",
+      "bytes": 14674,
+      "sha256": "a89af916c443bbe7602996c97814316ce114e4a4490d404803fa782a0f7232cd"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/domain_git/src/application/domain_request_coordinator.c",
+      "bytes": 24131,
+      "sha256": "f9fc87ae16b4b311f367f4660f20fabda4589a69f5427adca771a388a56148ee"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/domain_git/src/application/domain_request_coordinator.h",
+      "bytes": 4112,
+      "sha256": "95dfa8803fcc4f6ff1b3da5a5737d57224dcfc772ed67e2030e5682c31122124"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/domain_git/src/board/domain_can0_transceiver.h",
+      "bytes": 806,
+      "sha256": "64f5dc39f858b31f08e19e4fa6bb27aea8f4efa597439f55f38f4b537bc74902"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/domain_git/src/board/domain_network_bootstrap.c",
+      "bytes": 5073,
+      "sha256": "69dbcb13307bce6beffe7256132371fd14370e7914a047615bb3cf9077b06df8"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/domain_git/src/board/domain_network_bootstrap.h",
+      "bytes": 2022,
+      "sha256": "122189c49ca19a7f31dd13d0f5f9cb4ba180c4aac3ef0fbd0c33b12d2aa6b369"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/domain_git/src/board/domain_network_bringup.c",
+      "bytes": 13049,
+      "sha256": "09d4d68bef7502d78ac5a69220feff6ce288db880b5963ead3b29c2f5dfc4d96"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/domain_git/src/board/domain_network_bringup.h",
+      "bytes": 4984,
+      "sha256": "43954da2babf44968c1563aa733207cb24356368b5e8575e9e7ab22191b87780"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/domain_git/src/board/domain_uart_diagnostic_bootstrap.c",
+      "bytes": 3596,
+      "sha256": "c5805c80f8be09994b5058c4907cb136f0efa83fcf8df67aaebe99cc64906cfc"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/domain_git/src/board/domain_uart_diagnostic_bootstrap.h",
+      "bytes": 1397,
+      "sha256": "0e9819aff37acb3b67177ec42d870b3f0f198343b897ab2183ace084890155a6"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/domain_git/tests/host/CMakeLists.txt",
+      "bytes": 7416,
+      "sha256": "4628a848e14bea7f862c42f1c3b746b0568315f5ef0d800764d6d9de77eed677"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/domain_git/tests/host/fakes/network/app/net_if_entry.h",
+      "bytes": 532,
+      "sha256": "ec7c84b018ff08b856e0cb43a839683bfeae49ede479cd657742e0e43f86f183"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/domain_git/tests/host/fakes/network/app/net_uart_alive_diagnostic.h",
+      "bytes": 760,
+      "sha256": "006ac950e0d7787c0947ff8a8982970a26121899148bf7acbcec44ef32cd0796"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/domain_git/tests/host/test_domain_network_bootstrap.c",
+      "bytes": 9703,
+      "sha256": "f010333ca6c65533fabdfeaa505b902d0cfd1f0340bd823544fb0ef358a0d568"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/domain_git/tests/host/test_domain_network_bringup.c",
+      "bytes": 11180,
+      "sha256": "a9d2384a864252840787e5a7f96ea9ec55903c7775ed31ac060fda239a1e8e77"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/domain_git/tests/host/test_domain_request_coordinator.c",
+      "bytes": 15031,
+      "sha256": "fd6bb785e7ee675ace8ffb2e9f8e7bf6892a26356785da7bbec89dc5979da970"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/domain_git/tests/host/test_domain_uart_diagnostic_bootstrap.c",
+      "bytes": 4869,
+      "sha256": "a2c5e3ebccbbfee38bcef04d5c039ae06bc5ac0607fb27fc6a57f67c70026857"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/esp32/snapshot.json",
+      "bytes": 41426,
+      "sha256": "b633e14c4fd5f6dd4cbaa89400d680faff1e73ecfe19e7fa28d32ae3fbe1f3af"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/CMakeLists.txt",
+      "bytes": 84478,
+      "sha256": "220a01b14cb5edd4cc3eabbebb2ce1e73391cef1857635d2b7e142decbe7acb1"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/include/network/app/net_if_entry.h",
+      "bytes": 2706,
+      "sha256": "6d5b5882221a0237bb3ac606fcbf0edd44f225d7f8cb4b99535522f692422e74"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/include/network/app/net_uart_alive_diagnostic.h",
+      "bytes": 686,
+      "sha256": "b097c740ab7b4e8abadd0d249264c77b52f68905b3627d2c54343a6689ddf2c7"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/include/network/net_upper.h",
+      "bytes": 15631,
+      "sha256": "19c0a190be699612d54a152bcbd9dd370a50f163ddafa61cf9555de65e90b8ff"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/domain/DOMAIN_NODE_INTEGRATION.md",
+      "bytes": 41729,
+      "sha256": "d5f60274a6230d47b63ed148b480e3d8df1924aea4ccdda24dd1615fcd1592a8"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/domain/board/s32k344_domain/net_domain_board.c",
+      "bytes": 10044,
+      "sha256": "95ebbda0cd3819068fccbc209fbd114cafa572734fda021b5959e41a4ed2dd33"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/domain/src/l02_typed_handoff/m03_typed_handoff/net_domain_owner_binding.c",
+      "bytes": 1458,
+      "sha256": "03d90c967704b08db1f62dab6dd28c2a9583f4020d6e6d4308390b807cb86b19"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/domain/src/l02_typed_handoff/m03_typed_handoff/net_domain_tx.c",
+      "bytes": 24179,
+      "sha256": "db284c7e5ae37d71893a84f901ce30ed2ea1fd35c48f269f44ea6914abd93bec"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/domain/tests/domain_node/test_domain_node.c",
+      "bytes": 150373,
+      "sha256": "ea9143b0ab5c168ebda56fe8c513ec12a0b88734e4d4e32c1cd0745fdfa5f702"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/domain/tests/product/domain_pinned_owner.cmake",
+      "bytes": 3731,
+      "sha256": "3a8f1c3534c67ace9f54a543cd5a78dd29a3d6d5f2f3c5d13ae4ab73a0d2a35e"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/domain/tests/product/test_domain_pinned_owner.c",
+      "bytes": 4254,
+      "sha256": "fe5bda5e64a5f5a7102619035f51209a9f0927ac7dc0152ba90af603a3011c6d"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/domain/tests/product/test_domain_routes.c",
+      "bytes": 18807,
+      "sha256": "59c50304abb168e2369c0eefb8aba7988799fb5fbd8764851d417d5beb5bc695"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/vss/VSS_NODE_INTEGRATION.md",
+      "bytes": 47996,
+      "sha256": "2d5d5121a1c614a2ab20d068a0d4eb22463c081bf4ae13c680116504d3f106bc"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/vss/tests/vss_integ/CMakeLists.txt",
+      "bytes": 6928,
+      "sha256": "b52ee4dfaf73b16086cf8e3b458b456ef0534f180a251ac534ec5e59300cca69"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/vss/tests/vss_integ/test_vss_integ.c",
+      "bytes": 48412,
+      "sha256": "bbffeca3630100abc504692ccc7b4f79d908d2a1e71dbc54f792002ba20c0596"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/vss/tests/vss_node/test_vss_node_e2e.c",
+      "bytes": 79031,
+      "sha256": "33132d945cb8fc289aef3522bdf25762ca6faf77a13599e6a3bdcfde49b7e215"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/sdk_mock/rtd/include/FlexCAN_Ip.h",
+      "bytes": 4582,
+      "sha256": "a3e08dd6194bc72fd6731e6aef762356da90169be693a736e08bdc1d9dc9e339"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/sdk_mock/rtd/include/mock_rtd.h",
+      "bytes": 7041,
+      "sha256": "084377c56e3a4ef3d81c17135bd033a1e012b85a8611d994f710fbdfa0315d02"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/sdk_mock/rtd/src/mock_rtd.c",
+      "bytes": 24490,
+      "sha256": "1fbd3af48a33d0ec7c42efe74ff640b3d927ffe9c6d41aa8abd93781c324a4fd"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/snapshot.json",
+      "bytes": 111267,
+      "sha256": "ec5cbf5d69b878d041e5a3e5e2112897b4dc2c3992d4d2d50d5585e16eb0a8de"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/src/l01_node_context/m01_source_context/net_upper_source.c",
+      "bytes": 90341,
+      "sha256": "8d091a21f0f254d4e2aaf3fcbcb731e12987ec19f7227a25bf252d1730b84e7f"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/src/l03_message_service/m04_message_service/net_upper_service.c",
+      "bytes": 56422,
+      "sha256": "1b85bf8b5c4d977df83136e0817fab5776f3e49ae8800d43b1e7bde972424df5"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/src/node/net_entry.c",
+      "bytes": 6720,
+      "sha256": "307d5bd786c39865c40fa166658e8fd14dc6e3924c3a9723ded017f576c19a34"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/src/platform/rtd/net_hal_rtd.c",
+      "bytes": 19028,
+      "sha256": "65a8bf477254a62a57e64e28e325721f1b431e38d4430808362b2d5c32bb2b1b"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/src/platform/rtd/net_hal_rtd_can.c",
+      "bytes": 30969,
+      "sha256": "8e8099741e70100ff47a1888a5947d0cb1a4ca4dbc8a59e5bc086e7fec08cc29"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/src/platform/rtd/net_hal_rtd_internal.h",
+      "bytes": 5531,
+      "sha256": "a943c91cf123de07fe33147c9651991948c4587df779d311a1b5a3f83cf2183a"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/src/platform/rtd/net_hal_rtd_uart.c",
+      "bytes": 25987,
+      "sha256": "8dc3c8175969c8522de54f7391d98061de1046975f9d896af4611de6d17c615a"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/src/platform/rtd/net_uart_alive_diagnostic.c",
+      "bytes": 6311,
+      "sha256": "d9dad1955ded6123d62a2752f53ba2694f129de45d874b502ebc9e655b320bcb"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/tests/product/test_semantic_identity.c",
+      "bytes": 10750,
+      "sha256": "7931fb9a169e6998c7d357c047ffff7c5388032a1f6bd47e51778d7c34058903"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/tests/uart_hal/test_uart_alive_diagnostic.c",
+      "bytes": 9671,
+      "sha256": "a27eb2c670dc2cc3102cad9df0c9e59f93cd83db79c9a5ad54916cf6c7ff74aa"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_e2e/tools/s32ds_sources.txt",
+      "bytes": 8503,
+      "sha256": "22f23b955022411dc7c5e8948bb6df3ae90245c4e0a3e4b4bd387418fd32f4da"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_legacy/CMakeLists.txt",
+      "bytes": 83892,
+      "sha256": "0ee64018e5e44e6c27e2ad30757ef6d2aa0baca5bdaf9d4b648f4b9fdb9dbaee"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/domain/DOMAIN_NODE_INTEGRATION.md",
+      "bytes": 42775,
+      "sha256": "69d71b103e89d345dac921b6cf495bc8bea8389d9bda66f1a1157363ed69d1e2"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/domain/src/l02_typed_handoff/m03_typed_handoff/net_domain_tx.c",
+      "bytes": 24171,
+      "sha256": "0e9c77fd80326a8a334a4c14fa556645a66b4dd2f48853e9785f7216e49bbb6c"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/domain/tests/domain_node/test_domain_node.c",
+      "bytes": 152084,
+      "sha256": "ff4f2fe424741e4e69dd97850e8a3d9bf3e8c9079a0a1c13464af26b3598287c"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/domain/tests/product/domain_pinned_owner.cmake",
+      "bytes": 8630,
+      "sha256": "ad75e4a1c7267f8d04e34413f8b106e29bb664a64f0bda8d413124d82b52e0d2"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/domain/tests/product/test_domain_pinned_owner.c",
+      "bytes": 4254,
+      "sha256": "fe5bda5e64a5f5a7102619035f51209a9f0927ac7dc0152ba90af603a3011c6d"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/domain/tests/product/test_domain_rear_warning_e2e.c",
+      "bytes": 17613,
+      "sha256": "966421728f5437f730455fb4dc9738ea16290be5014721fb2966caaf2a7ecfc6"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/domain/tests/product/test_domain_routes.c",
+      "bytes": 18807,
+      "sha256": "59c50304abb168e2369c0eefb8aba7988799fb5fbd8764851d417d5beb5bc695"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/domain/tests/product/test_domain_vss_event_e2e.c",
+      "bytes": 17366,
+      "sha256": "600a4b2d998b8651d3abdfbf2b70f3d76fe21626b9a37049885d7f8f8e34c91f"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/vss/VSS_NODE_INTEGRATION.md",
+      "bytes": 49042,
+      "sha256": "05881c53df891ff2278bb8e812f7a182bb3bc67cb8293e31d160ccbacaf44018"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/vss/tests/vss_integ/CMakeLists.txt",
+      "bytes": 7003,
+      "sha256": "e1845d2c64432db690f115bd7f7aca0a035ea8033795e4cfd3a8da93d3a53722"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/vss/tests/vss_integ/test_vss_integ.c",
+      "bytes": 53974,
+      "sha256": "f8bff783a774ae67878d68e33d2a099bf40c39fe2ea38e1785ebf6a99c05edde"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/network_legacy/snapshot.json",
+      "bytes": 110717,
+      "sha256": "b35f3b29c175903096f72190434352635b2943956ffef14f78d55883ce6c5043"
+    },
+    {
+      "file": "tests/sil_e2e/fixtures/snapshots/vss_host/snapshot.json",
+      "bytes": 30461,
+      "sha256": "4c7d643ac38c962daed702f80e1801a0ee2576dbaee4115336e46c77f42380c7"
+    },
+    {
+      "file": "tests/sil_e2e/run_e2e.ps1",
+      "bytes": 5358,
+      "sha256": "95894de6a8844a91fe709716fb7da336fabdee4a51f69d37ac495eec81e1c2b6"
+    },
+    {
+      "file": "tests/sil_e2e/vss_bus.c",
+      "bytes": 1489,
+      "sha256": "02e0ad4b1cfb3bcb24d95327d91d284d09c90f33b58e4bd4b374252b8179fe35"
+    },
+    {
+      "file": "tests/sil_e2e/vss_stage.c",
+      "bytes": 3921,
+      "sha256": "39277cb8960c619ac145fd635489a6995bc10b5f76b47ad8626ec5a2a5363faf"
+    },
+    {
+      "file": "tests/sil_e2e/wire_io.h",
+      "bytes": 962,
+      "sha256": "74050775260872365d34dfa39b82d98327ef1769b68edcd3e88998c592f1c46c"
+    }
+  ],
+  "hash_convention": "SHA256 of actual Git blob bytes. Archive subtree .gitattributes disables text conversion. For source recovery from Git use the snapshot LF hashes; original byte hashes are separate.",
+  "remaining_dependencies": [
+    "Named Git repository/commit access",
+    "Windows PowerShell, MinGW and CMake",
+    "Android JDK/SDK and compatible offline Gradle cache",
+    "Legacy full-CTest/cache recreation not performed",
+    "Console-only historical Publisher/Context/Dispatch raw stdout has no standalone file; report and sources preserved"
+  ],
+  "exclusions": [
+    "Personal absolute paths and hostnames",
+    "Build/SDK binaries and caches",
+    "Whole Production/worktree copies",
+    "Unrelated dirty user files",
+    "Original local scripts containing private paths"
+  ]
+}

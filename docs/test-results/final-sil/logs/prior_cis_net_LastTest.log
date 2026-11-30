@@ -1,0 +1,553 @@
+Start testing: Nov 30 18:54 대한민국 표준시
+----------------------------------------------------------
+192/227 Testing: cis_node.f01_init
+192/227 Test: cis_node.f01_init
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f01_init"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f01_init" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.13 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f01_init" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f01_init" time elapsed: 00:00:00
+----------------------------------------------------------
+
+193/227 Testing: cis_node.f02_permission_rx_relay
+193/227 Test: cis_node.f02_permission_rx_relay
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f02_permission_rx_relay"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f02_permission_rx_relay" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f02_permission_rx_relay" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f02_permission_rx_relay" time elapsed: 00:00:00
+----------------------------------------------------------
+
+194/227 Testing: cis_node.f03_permission_new_evaluations
+194/227 Test: cis_node.f03_permission_new_evaluations
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f03_permission_new_evaluations"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f03_permission_new_evaluations" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f03_permission_new_evaluations" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f03_permission_new_evaluations" time elapsed: 00:00:00
+----------------------------------------------------------
+
+195/227 Testing: cis_node.f04_permission_same_evaluation
+195/227 Test: cis_node.f04_permission_same_evaluation
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f04_permission_same_evaluation"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f04_permission_same_evaluation" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f04_permission_same_evaluation" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f04_permission_same_evaluation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+196/227 Testing: cis_node.f05_permission_rx_timeout
+196/227 Test: cis_node.f05_permission_rx_timeout
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f05_permission_rx_timeout"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f05_permission_rx_timeout" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f05_permission_rx_timeout" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f05_permission_rx_timeout" time elapsed: 00:00:00
+----------------------------------------------------------
+
+197/227 Testing: cis_node.f06_permission_quality
+197/227 Test: cis_node.f06_permission_quality
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f06_permission_quality"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f06_permission_quality" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f06_permission_quality" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f06_permission_quality" time elapsed: 00:00:00
+----------------------------------------------------------
+
+198/227 Testing: cis_node.f07_vision_rx
+198/227 Test: cis_node.f07_vision_rx
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f07_vision_rx"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f07_vision_rx" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f07_vision_rx" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f07_vision_rx" time elapsed: 00:00:00
+----------------------------------------------------------
+
+199/227 Testing: cis_node.f08_publish_frames
+199/227 Test: cis_node.f08_publish_frames
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f08_publish_frames"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f08_publish_frames" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f08_publish_frames" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f08_publish_frames" time elapsed: 00:00:00
+----------------------------------------------------------
+
+200/227 Testing: cis_node.f09_publish_invalid
+200/227 Test: cis_node.f09_publish_invalid
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f09_publish_invalid"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f09_publish_invalid" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f09_publish_invalid" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f09_publish_invalid" time elapsed: 00:00:00
+----------------------------------------------------------
+
+201/227 Testing: cis_node.f10_publish_occupant_relay
+201/227 Test: cis_node.f10_publish_occupant_relay
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f10_publish_occupant_relay"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f10_publish_occupant_relay" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f10_publish_occupant_relay" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f10_publish_occupant_relay" time elapsed: 00:00:00
+----------------------------------------------------------
+
+202/227 Testing: cis_node.f11_publish_in_callback
+202/227 Test: cis_node.f11_publish_in_callback
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f11_publish_in_callback"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f11_publish_in_callback" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f11_publish_in_callback" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f11_publish_in_callback" time elapsed: 00:00:00
+----------------------------------------------------------
+
+203/227 Testing: cis_node.f12_not_ready
+203/227 Test: cis_node.f12_not_ready
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f12_not_ready"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f12_not_ready" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f12_not_ready" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f12_not_ready" time elapsed: 00:00:00
+----------------------------------------------------------
+
+204/227 Testing: cis_node.f14_permission_repeat_delivered
+204/227 Test: cis_node.f14_permission_repeat_delivered
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f14_permission_repeat_delivered"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f14_permission_repeat_delivered" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f14_permission_repeat_delivered" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f14_permission_repeat_delivered" time elapsed: 00:00:00
+----------------------------------------------------------
+
+205/227 Testing: cis_node.f15_permission_quality_drop_same_update
+205/227 Test: cis_node.f15_permission_quality_drop_same_update
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f15_permission_quality_drop_same_update"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f15_permission_quality_drop_same_update" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f15_permission_quality_drop_same_update" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f15_permission_quality_drop_same_update" time elapsed: 00:00:00
+----------------------------------------------------------
+
+206/227 Testing: cis_node.f16_vision_rx_main_3ms
+206/227 Test: cis_node.f16_vision_rx_main_3ms
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f16_vision_rx_main_3ms"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f16_vision_rx_main_3ms" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f16_vision_rx_main_3ms" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f16_vision_rx_main_3ms" time elapsed: 00:00:00
+----------------------------------------------------------
+
+207/227 Testing: cis_node.f17_domain_reboot
+207/227 Test: cis_node.f17_domain_reboot
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f17_domain_reboot"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f17_domain_reboot" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f17_domain_reboot" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f17_domain_reboot" time elapsed: 00:00:00
+----------------------------------------------------------
+
+208/227 Testing: cis_node.f18_pi_reboot
+208/227 Test: cis_node.f18_pi_reboot
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f18_pi_reboot"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f18_pi_reboot" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f18_pi_reboot" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f18_pi_reboot" time elapsed: 00:00:00
+----------------------------------------------------------
+
+209/227 Testing: cis_node.f19_permission_repeat_no_flood
+209/227 Test: cis_node.f19_permission_repeat_no_flood
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f19_permission_repeat_no_flood"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f19_permission_repeat_no_flood" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f19_permission_repeat_no_flood" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f19_permission_repeat_no_flood" time elapsed: 00:00:00
+----------------------------------------------------------
+
+210/227 Testing: cis_node.f20_permission_tx_zero
+210/227 Test: cis_node.f20_permission_tx_zero
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f20_permission_tx_zero"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f20_permission_tx_zero" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f20_permission_tx_zero" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f20_permission_tx_zero" time elapsed: 00:00:00
+----------------------------------------------------------
+
+211/227 Testing: cis_node.f21_permission_quality_drop_relayed
+211/227 Test: cis_node.f21_permission_quality_drop_relayed
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f21_permission_quality_drop_relayed"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f21_permission_quality_drop_relayed" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f21_permission_quality_drop_relayed" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f21_permission_quality_drop_relayed" time elapsed: 00:00:00
+----------------------------------------------------------
+
+212/227 Testing: cis_node.f22_relay_sequence_cis_owned
+212/227 Test: cis_node.f22_relay_sequence_cis_owned
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f22_relay_sequence_cis_owned"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f22_relay_sequence_cis_owned" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f22_relay_sequence_cis_owned" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f22_relay_sequence_cis_owned" time elapsed: 00:00:00
+----------------------------------------------------------
+
+213/227 Testing: cis_node.f23_vision_repeat_delivered
+213/227 Test: cis_node.f23_vision_repeat_delivered
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f23_vision_repeat_delivered"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f23_vision_repeat_delivered" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f23_vision_repeat_delivered" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f23_vision_repeat_delivered" time elapsed: 00:00:00
+----------------------------------------------------------
+
+214/227 Testing: cis_node.f24_occupant_restricted_quality
+214/227 Test: cis_node.f24_occupant_restricted_quality
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f24_occupant_restricted_quality"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f24_occupant_restricted_quality" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f24_occupant_restricted_quality" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f24_occupant_restricted_quality" time elapsed: 00:00:00
+----------------------------------------------------------
+
+215/227 Testing: cis_node.f25_vision_repeat_long_age
+215/227 Test: cis_node.f25_vision_repeat_long_age
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f25_vision_repeat_long_age"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f25_vision_repeat_long_age" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f25_vision_repeat_long_age" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f25_vision_repeat_long_age" time elapsed: 00:00:00
+----------------------------------------------------------
+
+216/227 Testing: cis_node.load_doc_traffic
+216/227 Test: cis_node.load_doc_traffic
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "load_doc_traffic"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.load_doc_traffic" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+load lost: none
+load late: none
+LOAD CIS rx_frames=680 tx_frames=390 lost=0 period_violations=0 can_ring_max=7/16 hal_rx_max=16/16 upper_rx_max=24/24 upper_tx_max=5/5 uart_ring_max=55/256
+load detail: passes=944 injected=680 permission=200/200 vision_result=100/100 vision_status=10/10 submitted=390 refused=0 relays=50 drained_max=16/16 ring_overflow=0 hal_dropped=0 upper_dropped=0 rx_invalid=480 rx_held=0 queue_full=0,0,0,0,0 max_gap_ms=57,214,107,261
+load deferral: tx_deferred=0
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.load_doc_traffic" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.load_doc_traffic" time elapsed: 00:00:00
+----------------------------------------------------------
+
+217/227 Testing: cis_node.load_second_boundary
+217/227 Test: cis_node.load_second_boundary
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "load_second_boundary"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.load_second_boundary" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+load lost: none
+load late: none
+LOAD-BOUNDARY CIS rx_frames=680 tx_frames=380 lost=0 period_violations=0 can_ring_max=7/16 hal_rx_max=16/16 upper_rx_max=24/24 upper_tx_max=5/5 uart_ring_max=55/256
+load detail: passes=944 injected=680 permission=200/200 vision_result=91/91 vision_status=10/10 submitted=380 refused=0 relays=50 drained_max=16/16 ring_overflow=0 hal_dropped=0 upper_dropped=0 rx_invalid=480 rx_held=0 queue_full=0,0,0,0,0 max_gap_ms=57,214,107,254
+load deferral: tx_deferred=9
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.load_second_boundary" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.load_second_boundary" time elapsed: 00:00:00
+----------------------------------------------------------
+
+218/227 Testing: cis_node.f12b_busoff_recovery
+218/227 Test: cis_node.f12b_busoff_recovery
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f12b_busoff_recovery"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f12b_busoff_recovery" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f12b_busoff_recovery" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f12b_busoff_recovery" time elapsed: 00:00:00
+----------------------------------------------------------
+
+219/227 Testing: cis_node.f26_occupant_relay_after_newer_judgement
+219/227 Test: cis_node.f26_occupant_relay_after_newer_judgement
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f26_occupant_relay_after_newer_judgement"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f26_occupant_relay_after_newer_judgement" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f26_occupant_relay_after_newer_judgement" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f26_occupant_relay_after_newer_judgement" time elapsed: 00:00:00
+----------------------------------------------------------
+
+220/227 Testing: cis_node.f27_occupant_relay_after_repetition
+220/227 Test: cis_node.f27_occupant_relay_after_repetition
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f27_occupant_relay_after_repetition"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f27_occupant_relay_after_repetition" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f27_occupant_relay_after_repetition" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f27_occupant_relay_after_repetition" time elapsed: 00:00:00
+----------------------------------------------------------
+
+221/227 Testing: cis_node.f28_permission_relay_one_in_device
+221/227 Test: cis_node.f28_permission_relay_one_in_device
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f28_permission_relay_one_in_device"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f28_permission_relay_one_in_device" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f28_permission_relay_one_in_device" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f28_permission_relay_one_in_device" time elapsed: 00:00:00
+----------------------------------------------------------
+
+222/227 Testing: cis_node.f29_permission_unknown_stream
+222/227 Test: cis_node.f29_permission_unknown_stream
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_e2e.exe" "f29_permission_unknown_stream"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f29_permission_unknown_stream" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f29_permission_unknown_stream" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f29_permission_unknown_stream" time elapsed: 00:00:00
+----------------------------------------------------------
+
+223/227 Testing: cis_node.f13_entry
+223/227 Test: cis_node.f13_entry
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_entry.exe" "f13_entry"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f13_entry" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.13 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f13_entry" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f13_entry" time elapsed: 00:00:00
+----------------------------------------------------------
+
+224/227 Testing: cis_node.f02_permission_rx_relay_entry
+224/227 Test: cis_node.f02_permission_rx_relay_entry
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_entry.exe" "f02_permission_rx_relay"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f02_permission_rx_relay_entry" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f02_permission_rx_relay_entry" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f02_permission_rx_relay_entry" time elapsed: 00:00:00
+----------------------------------------------------------
+
+225/227 Testing: cis_node.f07_vision_rx_entry
+225/227 Test: cis_node.f07_vision_rx_entry
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_entry.exe" "f07_vision_rx"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f07_vision_rx_entry" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f07_vision_rx_entry" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f07_vision_rx_entry" time elapsed: 00:00:00
+----------------------------------------------------------
+
+226/227 Testing: cis_node.f08_publish_frames_entry
+226/227 Test: cis_node.f08_publish_frames_entry
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_entry.exe" "f08_publish_frames"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f08_publish_frames_entry" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f08_publish_frames_entry" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f08_publish_frames_entry" time elapsed: 00:00:00
+----------------------------------------------------------
+
+227/227 Testing: cis_node.f16_vision_rx_main_3ms_entry
+227/227 Test: cis_node.f16_vision_rx_main_3ms_entry
+Command: "${SIL_BUILD_ROOT}/final_sil_cis_net_1130/test_cis_node_entry.exe" "f16_vision_rx_main_3ms"
+Directory: ${SIL_BUILD_ROOT}/final_sil_cis_net_1130
+"cis_node.f16_vision_rx_main_3ms_entry" start time: Nov 30 18:54 대한민국 표준시
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"cis_node.f16_vision_rx_main_3ms_entry" end time: Nov 30 18:54 대한민국 표준시
+"cis_node.f16_vision_rx_main_3ms_entry" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 30 18:54 대한민국 표준시

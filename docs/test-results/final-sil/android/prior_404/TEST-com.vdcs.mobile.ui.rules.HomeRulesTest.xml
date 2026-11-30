@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.ui.rules.HomeRulesTest" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:42.026Z" hostname="redacted" time="0.024">
+  <properties/>
+  <testcase name="일부라도 받았으면 칸마다 품질 문구 - 받지 못한 칸은 값 없음 표기" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.006"/>
+  <testcase name="빠른 제어 - 켜짐 보고일 때만 끄기, 꺼짐·모름이면 켜기" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.0"/>
+  <testcase name="도어 열림은 어느 도어인지 말하지 않는다 - 최신 아니면 그것도 붙는다" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.001"/>
+  <testcase name="값 한 칸 색 규칙 - 칩과 같은 판정" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.002"/>
+  <testcase name="경고 요약 - 동기화 전·보고 없음은 '없음' 으로 단정하지 않는다" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.002"/>
+  <testcase name="차량이 모른다고 보고한 값(UNKNOWN)은 OK 품질이어도 확인 불가" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.0"/>
+  <testcase name="NO_DATA·미수신은 값 없음 표기 - 잠김·닫힘으로 단정하지 않는다" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.0"/>
+  <testcase name="켜기·끄기 요청은 믿을 수 있는 값으로 - 최신 아닌 켜짐은 모름처럼 켜기" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.001"/>
+  <testcase name="OK 값은 문장 그대로 - 잠겨 있음 · 도어 모두 닫힘 · 실내 온도" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.0"/>
+  <testcase name="한 번도 받지 못했으면 값 칸 대신 수신 전이라는 상황을 말한다" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.0"/>
+  <testcase name="연결 CTA 는 연결 영역의 '연결' 버튼과 같은 차단 규칙을 쓴다" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.001"/>
+  <testcase name="경고 요약 - 발생 중이면 주의, 건수와 모의 표기" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.0"/>
+  <testcase name="어떤 문장도 믿을 수 없는 값을 정상 문장으로 말하지 않는다" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.002"/>
+  <testcase name="빠른 제어 채움 - 믿을 수 있는 보고가 켜짐·잠김일 때만" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.0"/>
+  <testcase name="STALE 값은 최신 아님을 글자로 말한다" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.001"/>
+  <testcase name="INVALID 는 확인 불가 - 값을 단정하지 않는다" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.0"/>
+  <testcase name="빠른 제어 낭독 - 요청 · 현재 상태 · 최신 아님 표기" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.006"/>
+  <testcase name="경고 요약 - 확인 불가 경고만 남으면 확인 불가 건수" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.0"/>
+  <testcase name="연결 CTA - 끊김이면 연결 버튼, 연결·인증 대기면 막히고 상태 문구, 인증되면 없음" classname="com.vdcs.mobile.ui.rules.HomeRulesTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

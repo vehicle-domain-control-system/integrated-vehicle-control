@@ -1,0 +1,99 @@
+Start testing: Nov 30 18:52 대한민국 표준시
+----------------------------------------------------------
+1/6 Testing: gateway_adapter_tests
+1/6 Test: gateway_adapter_tests
+Command: "${SIL_BUILD_ROOT}/final_sil_esp_adapter_1130/gateway_adapter_tests.exe"
+Directory: ${SIL_BUILD_ROOT}/final_sil_esp_adapter_1130
+"gateway_adapter_tests" start time: Nov 30 18:52 대한민국 표준시
+Output:
+----------------------------------------------------------
+PASS: 39 gateway adapter tests
+<end of output>
+Test time =   0.53 sec
+----------------------------------------------------------
+Test Passed.
+"gateway_adapter_tests" end time: Nov 30 18:52 대한민국 표준시
+"gateway_adapter_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/6 Testing: gateway_registration_approval_tests
+2/6 Test: gateway_registration_approval_tests
+Command: "${SIL_BUILD_ROOT}/final_sil_esp_adapter_1130/gateway_registration_approval_tests.exe"
+Directory: ${SIL_BUILD_ROOT}/final_sil_esp_adapter_1130
+"gateway_registration_approval_tests" start time: Nov 30 18:52 대한민국 표준시
+Output:
+----------------------------------------------------------
+PASS: 45 gateway adapter tests
+<end of output>
+Test time =   0.62 sec
+----------------------------------------------------------
+Test Passed.
+"gateway_registration_approval_tests" end time: Nov 30 18:52 대한민국 표준시
+"gateway_registration_approval_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/6 Testing: gateway_context_queue_tests
+3/6 Test: gateway_context_queue_tests
+Command: "${SIL_BUILD_ROOT}/final_sil_esp_adapter_1130/gateway_adapter_tests.exe" "--context-queue"
+Directory: ${SIL_BUILD_ROOT}/final_sil_esp_adapter_1130
+"gateway_context_queue_tests" start time: Nov 30 18:52 대한민국 표준시
+Output:
+----------------------------------------------------------
+PASS: 13 gateway adapter tests
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"gateway_context_queue_tests" end time: Nov 30 18:52 대한민국 표준시
+"gateway_context_queue_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/6 Testing: gateway_context_queue_dev_tests
+4/6 Test: gateway_context_queue_dev_tests
+Command: "${SIL_BUILD_ROOT}/final_sil_esp_adapter_1130/gateway_registration_approval_tests.exe" "--context-queue"
+Directory: ${SIL_BUILD_ROOT}/final_sil_esp_adapter_1130
+"gateway_context_queue_dev_tests" start time: Nov 30 18:52 대한민국 표준시
+Output:
+----------------------------------------------------------
+PASS: 13 gateway adapter tests
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"gateway_context_queue_dev_tests" end time: Nov 30 18:52 대한민국 표준시
+"gateway_context_queue_dev_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/6 Testing: p6_registration_console_parser_tests
+5/6 Test: p6_registration_console_parser_tests
+Command: "${SIL_BUILD_ROOT}/final_sil_esp_adapter_1130/p6_registration_console_parser_tests.exe"
+Directory: ${SIL_BUILD_ROOT}/final_sil_esp_adapter_1130
+"p6_registration_console_parser_tests" start time: Nov 30 18:52 대한민국 표준시
+Output:
+----------------------------------------------------------
+PASS: 3/3 P6 console parser tests
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"p6_registration_console_parser_tests" end time: Nov 30 18:52 대한민국 표준시
+"p6_registration_console_parser_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/6 Testing: gateway_context_source_metadata_tests
+6/6 Test: gateway_context_source_metadata_tests
+Command: "${SIL_BUILD_ROOT}/final_sil_esp_adapter_1130/gateway_context_source_metadata_tests.exe"
+Directory: ${SIL_BUILD_ROOT}/final_sil_esp_adapter_1130
+"gateway_context_source_metadata_tests" start time: Nov 30 18:52 대한민국 표준시
+Output:
+----------------------------------------------------------
+PASS: 4 gateway context source metadata tests
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"gateway_context_source_metadata_tests" end time: Nov 30 18:52 대한민국 표준시
+"gateway_context_source_metadata_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 30 18:52 대한민국 표준시

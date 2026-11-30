@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.ui.screen.carview.CarPoseTextTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:42.144Z" hostname="redacted" time="0.01">
+  <properties/>
+  <testcase name="배지 - 상태가 다르면 묶지 않아 품질 구분이 남는다" classname="com.vdcs.mobile.ui.screen.carview.CarPoseTextTest" time="0.009"/>
+  <testcase name="켜진 실내등은 색을 이름으로 말한다" classname="com.vdcs.mobile.ui.screen.carview.CarPoseTextTest" time="0.001"/>
+  <testcase name="배지 - 그림이 다 보여 주면 말하지 않는다" classname="com.vdcs.mobile.ui.screen.carview.CarPoseTextTest" time="0.0"/>
+  <testcase name="실제 점등 확인이 없으면 지시 반영임을 덧붙인다" classname="com.vdcs.mobile.ui.screen.carview.CarPoseTextTest" time="0.0"/>
+  <testcase name="배지 - 같은 상태는 대상을 묶어 한 번만 말한다" classname="com.vdcs.mobile.ui.screen.carview.CarPoseTextTest" time="0.0"/>
+  <testcase name="꺼짐에는 점등 미확인을 붙이지 않는다" classname="com.vdcs.mobile.ui.screen.carview.CarPoseTextTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
