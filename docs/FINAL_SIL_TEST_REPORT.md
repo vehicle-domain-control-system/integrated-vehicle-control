@@ -638,6 +638,7 @@ Network snapshot의 내용 식별자는 `snapshot.json`에 기록한 **정렬된
 
 - 개인 Repository: `kyu-choi/S32K344-Domain-controller`, 보존 브랜치 `archive/final-sil-20261130`.
 - 팀 Repository: `vehicle-domain-control-system/integrated-vehicle-control`, 자료 브랜치 `docs/final-sil-archive-20261130`, 기준 develop `5359ed06a6ef5439b7f4110a3f28bd205a40e75d`.
+- 실제 자료 253개(약 3MB)를 개인/팀 전용 브랜치에 Commit·Push하고 원격 ref 일치를 확인했다. [개인 보존 브랜치](https://github.com/kyu-choi/S32K344-Domain-controller/tree/archive/final-sil-20261130), [팀 보존 PR #125](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/125), [자료 추적 Issue #124](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/issues/124). 팀 PR은 OPEN이며 리뷰 전 미병합이다.
 - 보존 PR 상태/원격 검증은 `docs/test-results/final-sil/REPOSITORY_STATE.json`에 기록한다. 커밋 자신의 SHA를 같은 파일에 순환 기록하지 않으며, 최종 실제 HEAD는 원격 branch ref/PR head를 기준으로 조회한다.
 - 제품 의존 PR #118/#119는 OPEN·미병합이다. #118→function-mobile과 #66→develop은 별도 단계이며, #118이 미병합이고 #66의 현재 전체 변경분 리뷰/담당자 승인도 확보되지 않아 #66도 변경하지 않았다.
 - 이번 Git 반영은 보고서·보존 목록·기존 시험/최소 Fixture·실제 근거 자료에 한정한다. 기존 사용자 index/브랜치/Dirty Worktree와 Production을 전환·덮어쓰기하지 않는다. develop 직접 Push, Force Push, 기존 PR Close 및 관리자 강제 병합은 하지 않는다.

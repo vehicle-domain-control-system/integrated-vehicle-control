@@ -4,7 +4,15 @@
   "personal_branch": "archive/final-sil-20261130",
   "team_archive_branch": "docs/final-sil-archive-20261130",
   "archive_issue": "https://github.com/vehicle-domain-control-system/integrated-vehicle-control/issues/124",
-  "publication_status": "PREPARED_NOT_YET_PUSHED",
+  "publication_status": "PUSH_VERIFIED; archive PR OPEN and not merged",
+  "archive_pr": "https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/125",
+  "archive_pr_base": "develop",
+  "published_archive_files": 253,
+  "initial_publication_verified_checkpoint": {
+    "personal": "021395a1271e51e3932587b463800f57a77665f6",
+    "team": "35b6254a758aec3bd0e4fd6573885978ad67a123",
+    "note": "These initial publication commits were verified with git ls-remote. Later publication metadata commits advance the same archive branches; resolve final heads from the refs."
+  },
   "product_pr_merges_this_task": 0,
   "product_prs": {
     "68": {"state": "MERGED", "merge_commit": "94cdc5ce98c75f9157623240081f8a9d4fd0315f"},

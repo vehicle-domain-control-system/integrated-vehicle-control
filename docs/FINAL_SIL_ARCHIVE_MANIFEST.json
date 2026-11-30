@@ -207,8 +207,8 @@
   "preserved_files": [
     {
       "file": "docs/FINAL_SIL_TEST_REPORT.md",
-      "bytes": 80319,
-      "sha256": "a25a3807ab7795530440c2926b832ad6a9e736d91939ae512159a52c181fce2e"
+      "bytes": 80827,
+      "sha256": "891464915a2d83cdf75d3f465bc74de573f196f09e4c4d3c09d3033a5b8c456e"
     },
     {
       "file": "docs/test-results/final-sil/.gitattributes",
@@ -217,8 +217,8 @@
     },
     {
       "file": "docs/test-results/final-sil/REPOSITORY_STATE.json",
-      "bytes": 2265,
-      "sha256": "69752604706f3dff0a63efbd4c2aef3dc4b4632fcc5e460548266a653e382ee7"
+      "bytes": 2812,
+      "sha256": "18f79d1fe38bc42ed0fad0794bc40ac1710b3a4326e6a00f2e18e1c7319d3809"
     },
     {
       "file": "docs/test-results/final-sil/android/additional/android_junit.xml",
