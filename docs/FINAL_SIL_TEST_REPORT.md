@@ -1,6 +1,7 @@
 # 전체 차량 관제 시스템 최종 SIL 통합 시험 보고서
 
 - 시험일: 2026-11-30 (KST)
+- 최종 원격 확정: 사용자 제품 PR 병합/Close 후 develop `0a9be66d02c3b05468a5df417c8b574e56b02ad6` 확인. 이번 갱신은 보고서·Manifest만 변경하며 신규 시험/빌드 0건이다.
 - 재검증: GPT-6.1-sol 환경에서 기존 실행 결과를 대조하고 아래 Host/Unit 시험을 실제 재실행했다. 최초 보고서의 PR 상태, 소스 기준 및 재현 명령을 정정했다.
 - 시험 성격: 프로젝트 종료 전 PC 기반 SIL/Host 통합 검증
 - 현재 결론: CIS→Domain→VSS는 `STAGED_E2E_PASS`, CIS→Domain→ESP32→Android는 초기 Context가 유효한 독립 case에 한해 `STAGED_E2E_PASS`다. 실제 BLE payload 72개를 Android 표시용 상태까지 검증했고 VSS Status/Fault CAN 50개는 Domain 저장까지 확인했다. VSS Status 모바일 전달·장시간 Monitoring·전체 ECU 단일 연속 E2E는 `BLOCKED`이며 실제 하드웨어는 `BOARD_NOT_TESTED`다.
@@ -40,7 +41,7 @@
 | ECU/영역 | 실제 소스 기준 | 확인 기준 | 상태 |
 |---|---|---|---|
 | Domain Git | 현재 저장소 `src/`, `tests/host/` | `feature/c2-rx-result-binding`, `fcef617360e13e12248ffee613c232550ad97bcc` | Dirty worktree 보존 |
-| Domain Production | `${env:DOMAIN_PROJECT_ROOT}` | 통합 `main.c`, Runtime, Application Entry, VSS Manager | `src/` C/H 67개가 최신 팀 develop과 일치 |
+| Domain Production | `${env:DOMAIN_PROJECT_ROOT}` | 통합 `main.c`, Runtime, Application Entry, VSS Manager | 팀 추적 `src/` C/H 67개 일치. 외부 Production `main.c`는 별도이며 10.7절에 한계 기록 |
 | Domain 보존본 | 로컬 Git object/branch | `d9c6704ce955da92ed8be39c5c0141de2f4c11d9`, `feature/domain-monitoring-integration` | 실제 최종 판정은 Production 및 원격 develop 파일 대조 기준 |
 | Network Production bundle | Domain Production의 `network/` | Manifest에는 과거 `336fd91cef0610ba291e948bebf332def388b613` 기록 | 실제 105개 파일은 최신 팀 develop의 `firmware/DOMAIN/network/`와 일치 |
 | Network 통합 시험본 | `${NETWORK_LEGACY_ROOT}` | `388269eee3683373701fec8578863ab1a8f3e8ff` 기반, 기존 Dirty 변경 포함 | Rear/Event 시험 및 실제 Production Domain을 연결 |
@@ -52,24 +53,26 @@
 
 ### PR 및 병합 상태
 
-최초 보고서의 원격 미확인 판정을 정정한다. 재검증에서 GitHub API를 읽기 전용으로 조회했으며, 최신 팀 develop은 `5359ed06a6ef5439b7f4110a3f28bd205a40e75d`(2026-11-26)이다.
+시험 당시 팀 기준 `5359ed06a6ef5439b7f4110a3f28bd205a40e75d`(2026-11-26)을 보존한다. 이후 사용자가 제품 PR을 직접 처리했으며, 최종 원격 develop은 `0a9be66d02c3b05468a5df417c8b574e56b02ad6`(2026-11-30)이다. 병합 상태와 파일/Git blob만 확인했으며 최종 develop 전체에서 시험을 다시 실행하지 않았다.
 
 | 항목 | 2026-11-30 확인 상태 | 근거 |
 |---|---|---|
 | [Domain PR #115](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/115) | develop 병합 완료, 2026-11-26 | merge `87be53c728ae7af216b4d966c37ccace2ce57a83` |
-| [Android PR #118](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/118) | OPEN, 미병합, base=`function-mobile` | head `8b75fcce9ee027b477a6da52e5c69d68fa295622` |
-| [ESP32 PR #119](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/119) | OPEN, develop 미병합 | head `4b59965f889fb0330e68c5edfcde14fcc18c2ee3` |
+| [Android PR #118](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/118) | 사용자 병합 완료 → function-mobile, 2026-11-30 | merge `bafe15826238caad0ce2a0a512443e22b4e35b94`; #66을 통해 develop 반영 |
+| [ESP32 PR #119](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/119) | 사용자 병합 완료 → develop, 2026-11-30 | merge `27aad582edf0159fced5981ec760cc009914f0bb` |
 | [Network PR #121](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/121) | develop 병합 완료, 2026-11-26 | merge `a246fc08697b163fa74171ed7d00dd120f1b4055` |
 | [Network 슬롯 시험 수정 PR #123](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/123) | develop 병합 완료, 2026-11-26 | merge `5359ed06a6ef5439b7f4110a3f28bd205a40e75d` |
 | [Network 설계 문서 PR #68](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/68) | develop 병합 완료, 2026-11-26 | merge `94cdc5ce98c75f9157623240081f8a9d4fd0315f`; 문서 병합은 실행 시험 PASS 근거가 아님 |
+| [Android 최종 PR #66](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/66) | 사용자 병합 완료 → develop, 2026-11-30 | merge `0a9be66d02c3b05468a5df417c8b574e56b02ad6` |
+| [ESP32 기존 PR #83](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/83) / [#89](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/89) | 사용자 Close 완료, 미병합 | #119 대체 처리; 고유 하드웨어 시험 15개씩 보존 |
 
 Network 슬롯 수정은 원격 `test_domain_pinned_owner.c`의 slot/storage 4→5, `vss` storage 및 map 5번째 필드 추가로 확인했다. PR #123에는 관련 CMake source 연결 수정도 포함된다. 로컬 보존 시험본의 `domain_c2_route_slots`도 1/1 통과했다. 구형 보존본의 initializer 오류를 최신 develop의 미수정 오류로 해석해서는 안 된다.
 
-원격 tree의 Git blob SHA를 실제 파일 바이트 및 CRLF→LF 정규화 바이트와 대조했다.
+아래는 최초 시험 정리 당시의 원격 tree 대조 기록이다. 최종 병합 후 재확인 및 남은 소스 차이는 10.7절에 구분한다. Git blob SHA를 실제 파일 바이트 및 CRLF→LF 정규화 바이트와 대조했다.
 
 - Production Domain `src/` C/H 67개, Production `network/` 105개가 최신 develop과 일치했다.
 - ESP32 PR #119의 C/H/TXT 104개는 로컬 `da982d6` checkout과 일치했다.
-- Android PR #118의 KT/KTS/XML 147개는 로컬 `5978ca7` checkout과 일치했다. 미병합 코드를 시험했다는 의미이며 develop 전체 통합 완료를 뜻하지 않는다.
+- Android PR #118의 KT/KTS/XML 147개는 로컬 `5978ca7` checkout과 일치했다. 시험 당시 미병합 코드의 결과다. 현재 해당 소스는 병합됐지만 최종 develop 전체의 신규 통합 시험 결과를 뜻하지 않는다.
 - 보존 Network 시험본은 최신 develop의 C/H 중 228개가 일치하고 5개가 달랐다. 4개는 시험 파일이며, 제품 파일 `net_domain_tx.c`의 차이는 주석/줄바꿈·함수 배치이고 `age16`의 포화 처리 로직은 동일했다. 이 보존본을 최신 develop 전체 checkout 시험으로 보고하지 않는다.
 - Production bundle manifest의 `source_state: clean`은 과거 생성 당시 기록이다. 기록된 101개 중 87개는 LF 정규화 후 일치하고 14개는 후속 통합으로 달랐다. 현재 bundle을 과거 commit의 무변경 101개로 취급하지 않는다. 대신 위의 최신 develop 105개 대조 결과를 기준으로 삼았다.
 
@@ -145,7 +148,7 @@ Network 슬롯 수정은 원격 `test_domain_pinned_owner.c`의 slot/storage 4�
 
 | 기능 | 오류 또는 미완료 원인 | 영향 | 수정 여부 | 최종 상태 |
 |---|---|---|---|---|
-| 팀 통합 상태 | #118은 function-mobile 대상 OPEN, #119는 develop 대상 OPEN | Android/ESP32 검증 코드가 팀 develop에 모두 들어간 상태는 아님 | PR 상태만 조회, merge하지 않음 | 미병합 확인; 시험은 해당 검증본 사용 |
+| 팀 통합 상태 | 시험 당시 #118/#119는 OPEN이었음 | 당시 Android/ESP32는 develop 미반영 | 이후 사용자 #118/#119/#66 병합 및 #83/#89 Close 확인 | 대상 PR 제품 코드 반영 완료. 기존 시험 근거/차이는 10.7절; 새 통합 시험 PASS로 승격하지 않음 |
 | 최초 CIS→Android 연계 공백 | 1~8절 당시 시작점이 logical CAN/fixture이고 실제 생성 bytes의 Android 소비가 없었음 | 최초 시험은 전체 연결 증거가 아님 | 이후 9절의 최소 adapter로 실제 CIS 로직/bytes 전달 실행 | 독립 case는 `STAGED_E2E_PASS`로 갱신; 단일 연속 경로는 `BLOCKED` |
 | BCM 자체 제품 실행 | 별도 확정 BCM 제품 소스/Host 환경 없음 | BCM 내부 판단과 실제 Result 생성 미검증 | 가짜 Result 생성 안 함 | `BLOCKED` |
 | 실제 제어 성공 | SessionReady 및 hardware/control gate가 의도적으로 false이고 인증/완료 evidence 없음 | 액추에이터 성공 경로 미실행 | 정책 완화 안 함 | `BLOCKED`(의도된 안전 상태) |
@@ -587,25 +590,27 @@ Android 운영값을 `VdcsConfig()` 직접 참조로 정리한 후, Kotlin 추�
 
 Network UART 설계의 M_CONTEXT 100ms/300ms와 실제 read-only profile 200ms/750ms는 차이가 있어 계약 정합성의 미결 항목으로 남긴다. M_DOMAIN_ALIVE 250ms/750ms 및 Status wire/display의 1000ms/3000ms도 **Domain Status SOURCE_AGE TTL 승인값으로 전용하지 않는다**. Domain mapping의 Permission 공동 source, CAN 200ms 대 SysRS 1초 deadline, Digital Key `far_run_ms` evidence 부재도 기존 계약 제한으로 남긴다. 임의 TTL·wire/API 변경이나 안전 완화는 수행하지 않았다.
 
-### 10.3 최종 PR 확인 및 실제 Merge 결과
+### 10.3 최종 PR 확인 및 실제 Merge/Close 결과
 
-사용자 인증 복구 후 GitHub 인증 API로 최신 상태를 재확인했다. develop HEAD는 `5359ed06a6ef5439b7f4110a3f28bd205a40e75d`다. **인증은 현재 차단 사유가 아니다.** #68/#115/#121/#123은 이미 병합되어 변경하지 않았고, 이번 작업의 기존 제품 PR Merge는 **0건**이다. 시험 자료 보존 브랜치/PR은 10.6절에 별도로 기록한다.
+사용자가 GitHub에서 직접 수행한 처리 결과를 원격 API와 Git 객체로 확인했다. 최종 develop은 `0a9be66d02c3b05468a5df417c8b574e56b02ad6`다. **Codex의 제품/자료 PR Merge·Close는 0건**이며, 자료 PR #125도 사용자가 직접 병합할 대상으로 OPEN을 유지한다.
 
-| PR | 최신 상태/병합 대상 | 확인 결과와 처리 |
+| PR | 최종 상태/대상 | 실제 Merge Commit 또는 Close 시각(KST) |
 |---|---|---|
-| #68 / #115 / #121 / #123 | 모두 MERGED → develop | 2의 merge SHA 유지. 기존 PR 변경 없음 |
-| [#119](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/119) | OPEN → develop; `mergeable=true`, `clean` | head `4b59965f889fb0330e68c5edfcde14fcc18c2ee3`. 120개 모두 `firmware/ESP32/` 신규 파일. 최신 develop과 텍스트 충돌은 없으나 리뷰/중복 결정 미충족으로 **미병합** |
-| [#118](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/118) | OPEN → function-mobile; `mergeable=true`, `clean` | head `8b75fcce9ee027b477a6da52e5c69d68fa295622`. 9개 수정(제품 6/시험 3), 삭제 없음. 기존 앱을 기반으로 한 범위이며 리뷰 미충족으로 **미병합** |
-| [#66](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/66) | OPEN; function-mobile → develop | 변경/병합/Close 안 함. #118이 향후 function-mobile에 들어가도 앱의 develop 최종 반영과는 별개 |
-| [#83](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/83) / [#89](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/89) | OPEN / OPEN(DRAFT) | 중복 처리 결정을 대신하지 않았고 Merge/Close 안 함 |
+| #68 / #115 / #121 / #123 | 기존 MERGED → develop 유지 | 2절의 실제 merge SHA 보존 |
+| [#118](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/118) | MERGED → function-mobile | `bafe15826238caad0ce2a0a512443e22b4e35b94`, 2026-11-30 20:59:37 |
+| [#119](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/119) | MERGED → develop | `27aad582edf0159fced5981ec760cc009914f0bb`, 2026-11-30 21:04:17 |
+| [#66](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/66) | MERGED → develop | `0a9be66d02c3b05468a5df417c8b574e56b02ad6`, 2026-11-30 21:05:44. #118 반영 후 function-mobile HEAD `bafe1582`의 앱 포함 |
+| [#83](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/83) | CLOSED, 미병합 | 2026-11-30 21:04:52; Merge Commit 없음 |
+| [#89](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/89) | CLOSED, 미병합 | 2026-11-30 21:05:08; Merge Commit 없음 |
+| [#125](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/125) | OPEN → develop | 기존 자료 보존 PR만 갱신. Codex가 병합하지 않음 |
 
-두 대상 PR은 formal review 0건, inline review comment 0건이며 등록된 check-run/commit status도 0건이다. aggregate status의 `pending`은 결과가 없는 상태이므로 실행 중인 필수 CI나 CI PASS로 기록하지 않는다. develop의 활성 ruleset `22523752 protect-develop`는 PR·삭제/강제 갱신 방지를 적용하지만 요구 승인 수 0, 필수 status-check 규칙 없음이다. function-mobile의 유효 보호 규칙은 없다. 그럼에도 [CONTRIBUTING.md](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/blob/5359ed06a6ef5439b7f4110a3f28bd205a40e75d/CONTRIBUTING.md)와 팀 workflow의 **“Pull Request는 최소 1명의 리뷰 후 Merge한다.”** 규칙이 적용된다. 최소 1명 리뷰가 확인되지 않아 보호 설정의 빈틈이나 관리자 권한으로 병합하지 않았다. 기본 병합 방식은 Squash다.
+#118→function-mobile과 #66→develop은 별도 단계이며 둘 다 완료됐다. #119도 최종 develop에 포함되어 **Domain·Network·ESP32·Android의 대상 PR 제품 코드 통합은 완료**다. 이는 외부 S32DS 프로젝트 전체나 CIS/VSS 제품 저장소 전체를 develop에 복제했다는 뜻이 아니며, 파일 수준의 정합성과 실제 실행 범위는 10.7절을 적용한다.
 
-#119는 #83과 **39개**, #89와 **61개** 파일이 겹친다. 두 과거 PR에만 있는 15개는 `hardware_tests/gpio26_27_input_test/`, `gpio27_output_test/`, `uart2_loopback_test/`의 독립 하드웨어 시험 프로젝트다. #119에 없는 기존 Runtime 제품 파일로 오인하지 않으며, 시험 자료 보존/대체 PR 처리에 대한 팀 결정은 미결이다. 중복 PR을 이후 병합하면 add/add 충돌 또는 이전 구현 재반영 위험이 있다. #119 본문도 #83/#89 병렬 병합 금지와 팀 전략 결정을 요구한다. Domain #115 및 최신 Network는 develop에 존재하고 Host 정합 근거는 1~8절에 있지만, 이것이 중복 처리·리뷰나 물리 검증을 대신하지 않는다.
+#119는 #83과 **39개**, #89와 **61개** 파일이 겹쳤다. Git blob 비교에서 #83의 25개는 동일/14개는 차이, #89의 35개는 동일/26개는 차이였다. #119에 없는 두 과거 PR의 고유 파일은 각각 15개이며 모두 `hardware_tests/gpio26_27_input_test/`, `gpio27_output_test/`, `uart2_loopback_test/`에 속한다. 기존 Runtime 제품 파일 경로 누락과는 구분한다. 실제 C/빌드/default-config 파일과 경로를 정리한 README는 `fixtures/esp32_hardware/pr83/`, `pr89/`에 각 버전으로 유지한다.
 
-Git blob 비교에서 #83 중복 39개 중 25개는 동일하고 14개는 달랐으며, #89 중복 61개 중 35개는 동일하고 26개는 달랐다. #119에는 기존 Runtime 파일 경로 누락 없이 P6 session/context metadata·read-only Monitoring·admission 및 관련 시험이 추가되어 최종 후보로 검토할 근거가 있다. `app_main.c`의 read-only 정책과 SessionReady/vehicle TX 차단 유지도 정적으로 확인했다. 그러나 경로 포함/차이 비교는 모든 함수의 의미 동등성이나 팀 승인을 대신하지 않는다. 고유 하드웨어 자료는 각 PR 버전으로 실제 보존했으며, #119 대체 전략 확정·유효 리뷰 전에는 어느 제품 PR도 병합/Close하지 않는다.
+사용자의 #119 Merge 및 #83/#89 Close로 **중복 PR의 대체 처리는 완료**됐다. P6 session/context metadata·read-only Monitoring·admission을 포함한 #119의 120개 파일은 최종 develop과 동일하다. 이전 단계의 병렬 병합/add-add/구형 구현 재반영 위험은 기록으로 남기되, 닫힌 #83/#89를 다시 병합하지 않았다. 파일 포함 관계나 PR 병합을 모든 함수의 의미 동등성·실제 차량 동작 검증으로 해석하지 않는다.
 
-#118은 현재 function-mobile(`8054b69d3ab2a91d80819a58e3443653781c8ed3`) 기반의 표시/상태/Session·제어 차단 관련 patch를 정적으로 확인했다. 파일 삭제나 앱 전체 덮어쓰기는 없지만 실제 UI 회귀를 새로 실행하지 않았으므로 모든 앱 기능 보존을 무조건 보증하지 않는다. 필수 리뷰 완료 전 병합하지 않고 대상 브랜치를 유지했다. develop 직접 Push, Force Push, 보호 우회 및 기존 제품 PR 본문/상태 변경은 모두 0건이다.
+최초 보존 시점에는 #118/#119 리뷰와 CI가 0건이라 Codex가 병합을 보류했다. 이 문장은 당시의 처리 기록이며 현재 제품 PR 미병합 사유가 아니다. 현재 자료 PR #125는 팀 최소 1명 리뷰 규칙을 적용하고, 등록된 check-run/commit status 0건을 CI PASS로 표시하지 않는다. develop ruleset의 승인 수 0/필수 status-check 없음이 문서상의 리뷰 규칙을 없애지 않는다. 기본 Squash 방식과 사용자 직접 병합 원칙을 유지한다.
 
 ### 10.4 실제 시험 자료 보존 및 재현 의존성
 
@@ -630,15 +635,35 @@ Network snapshot의 내용 식별자는 `snapshot.json`에 기록한 **정렬된
 
 ### 10.5 종료 판정
 
-**기존 소프트웨어 개발 및 실행 가능한 SIL/Host 시험의 결과 정리를 완료하고, 추가 소프트웨어 개발 없이 종료한다.** 최종 보고서 검토는 완료했으며, 기존 제품 PR 병합은 리뷰/중복 처리 조건 미충족으로 남긴다. 시험 자료는 별도 보존 브랜치/PR로 제출하며, 리뷰 전에는 develop에 병합하지 않는다. 프로젝트의 개발/시험 종료와 팀 Repository 정리 완료를 구분한다.
+**기존 소프트웨어 개발 및 실행 가능한 SIL/Host 시험의 결과 정리를 완료하고, 추가 소프트웨어 개발 없이 종료한다.** 최종 보고서 검토와 대상 제품 PR의 팀 Repository 통합은 완료했다. 기존 시험 결과와 미검증 판정은 그대로 유지한다. 실제 자료는 기존 보존 브랜치/PR #125에 있으며, #125 최종 병합은 사용자가 직접 수행한다. 자료 PR 제출/원격 보존 완료와 해당 PR의 develop 병합 완료를 구분한다.
 
 미완료 상태는 Alive Provider, Status SOURCE_AGE TTL, 장시간 Monitoring, VSS Status 모바일 전달, 전체 ECU 단일 연속 E2E, BCM/기존 보류 기능, 신규 ARM/ESP-IDF build 및 7절의 모든 실기로 명시한다. 모든 SR/SysRS 충족이나 차량/양산 통합 성공을 선언하지 않는다. **Hardware Gate=false, CAN0 STB HIGH의 안전 구성, SessionReady=false, 차량 제어/Auto Unlock 비활성**을 유지했고 Flash/Debug는 하지 않았다. CAN0 STB의 실제 핀 전압은 보드 미검증이다.
 
 ### 10.6 Git 보존 및 최종 원격 상태
 
-- 개인 Repository: `kyu-choi/S32K344-Domain-controller`, 보존 브랜치 `archive/final-sil-20261130`.
-- 팀 Repository: `vehicle-domain-control-system/integrated-vehicle-control`, 자료 브랜치 `docs/final-sil-archive-20261130`, 기준 develop `5359ed06a6ef5439b7f4110a3f28bd205a40e75d`.
-- 실제 자료 253개(약 3MB)를 개인/팀 전용 브랜치에 Commit·Push하고 원격 ref 일치를 확인했다. [개인 보존 브랜치](https://github.com/kyu-choi/S32K344-Domain-controller/tree/archive/final-sil-20261130), [팀 보존 PR #125](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/125), [자료 추적 Issue #124](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/issues/124). 팀 PR은 OPEN이며 리뷰 전 미병합이다.
-- 보존 PR 상태/원격 검증은 `docs/test-results/final-sil/REPOSITORY_STATE.json`에 기록한다. 커밋 자신의 SHA를 같은 파일에 순환 기록하지 않으며, 최종 실제 HEAD는 원격 branch ref/PR head를 기준으로 조회한다.
-- 제품 의존 PR #118/#119는 OPEN·미병합이다. #118→function-mobile과 #66→develop은 별도 단계이며, #118이 미병합이고 #66의 현재 전체 변경분 리뷰/담당자 승인도 확보되지 않아 #66도 변경하지 않았다.
-- 이번 Git 반영은 보고서·보존 목록·기존 시험/최소 Fixture·실제 근거 자료에 한정한다. 기존 사용자 index/브랜치/Dirty Worktree와 Production을 전환·덮어쓰기하지 않는다. develop 직접 Push, Force Push, 기존 PR Close 및 관리자 강제 병합은 하지 않는다.
+- 개인 Repository: `kyu-choi/S32K344-Domain-controller`, 기존 브랜치 `archive/final-sil-20261130` 유지.
+- 팀 Repository: `vehicle-domain-control-system/integrated-vehicle-control`, 기존 자료 브랜치 `docs/final-sil-archive-20261130` 및 [PR #125](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/125) 유지. 새 브랜치/PR 없음.
+- 자료 PR의 분기 기준은 `5359ed06a6ef5439b7f4110a3f28bd205a40e75d`, 현재 제품 develop은 `0a9be66d02c3b05468a5df417c8b574e56b02ad6`다. 제품 코드를 자료 브랜치로 다시 병합하거나 rebase하지 않았다. 최신 develop과의 PR 변경 범위는 merge-base 기준의 보고서/시험 자료 253개이며 제품 삭제/덮어쓰기 diff가 아니다.
+- 최종 갱신은 `docs/FINAL_SIL_TEST_REPORT.md`, `docs/FINAL_SIL_ARCHIVE_MANIFEST.json`, `docs/test-results/final-sil/REPOSITORY_STATE.json` 3개에 한정한다. 기존 250개 시험 코드·Fixture·Frame/Payload·로그·하드웨어 자료는 byte 그대로 유지한다.
+- 실제 자료 253개는 개인/팀 전용 브랜치에 보존되어 있다. [개인 보존 브랜치](https://github.com/kyu-choi/S32K344-Domain-controller/tree/archive/final-sil-20261130), [자료 추적 Issue #124](https://github.com/vehicle-domain-control-system/integrated-vehicle-control/issues/124). 각 최신 커밋은 원격 ref/PR head로 확인한다. 커밋 자신의 SHA를 같은 파일에 순환 기록하지 않는다.
+- #125는 최종 develop 기준 텍스트 충돌 없음으로 확인했으며 OPEN·리뷰 대기다. 등록된 CI 결과는 없고 팀 최소 1명 리뷰가 필요하다. Codex는 Merge하지 않는다.
+- 재현 README와 source baseline의 `5359ed06a6ef5439b7f4110a3f28bd205a40e75d`/당시 미병합 기술은 시험·보존 시점의 기록으로 유지한다. 현재 제품 병합 상태는 10.3절 및 원격 상태 Manifest를 적용하며, 시험 재현 경로나 Fixture를 최종 develop으로 임의 교체하지 않는다.
+- 사용자 기존 index·제품 브랜치·Dirty Worktree·외부 Production을 유지했다. develop 직접 Push, Force Push, 제품 코드 수정, 신규/반복 시험, ARM/ESP-IDF 빌드 및 Flash/Debug는 0건이다.
+
+### 10.7 기존 검증 소스와 최종 develop의 파일/Git blob 정합성
+
+비교 대상 최종 SHA는 `0a9be66d02c3b05468a5df417c8b574e56b02ad6`다. Git tree/blob의 동일성과 로컬 CRLF→LF 정규화 내용의 동일성을 구분했다. 실제 파일별 차이·당시 내용 해시·최종 Git blob은 `REPOSITORY_STATE.json`의 `final_product_source_comparison`에 기록했다. 이 작업은 읽기 전용 소스 대조이며 시험을 실행한 것이 아니다.
+
+| 범위 | 실제 대조 결과 | 적용 한계 |
+|---|---|---|
+| Domain `firmware/DOMAIN` | 기존 팀 기준 `5359ed06a6ef5439b7f4110a3f28bd205a40e75d`와 248/248 Git blob 및 전체 tree 동일 | 기존 팀 코드가 제품 병합 중 바뀌지 않았다는 근거 |
+| Portable Network `firmware/network` | 기존 팀 기준과 283/283 Git blob 및 전체 tree 동일 | Dirty 시험 snapshot과의 차이는 아래 별도 적용 |
+| ESP32 `firmware/ESP32` | #119 head `4b59965f...`와 120/120 Git blob 및 tree 동일. 보존한 시험 입력 106/106 LF 내용 일치 | 기존 로컬 `da982d6` 및 #119 정합 근거 유지. 신규 ESP-IDF/보드/통합 실행 없음 |
+| Android `mobile` | #118 head `8b75fcce...`와 159/159 Git blob 및 tree 동일. 실제 시험 checkout `5978ca7`의 KT/KTS/XML 147/147 LF Git blob 일치 | #66을 통한 실제 develop 반영 확인. 실제 UI·BLE 및 신규 전체 앱 시험 아님 |
+| Production Domain `src/` | 스캔 C/H 68개 중 팀 추적 67개 LF Git blob 일치 | **외부 Production `src/main.c`는 최종 develop 해당 경로에 없음**. 원본 byte SHA256 `0e3f03f6d44487ae394366077e3fb5e24b5154562a86120b960c31bb97f6e6e8`. Host SIL은 별도 stage entry를 사용하므로 Production bootstrap/Target 포함을 입증하지 않음 |
+| Production bundled Network | C/H 103개 + `README.md`/`NETWORK_BUNDLE.txt` 2개 = 기존 105/105 파일 LF Git blob 일치 | 과거 bundle manifest의 source-state/commit 한계와 신규 Target 미빌드 유지 |
+| 추가 E2E Network snapshot | 284개 중 254개 LF 내용 일치, 30개 차이 | 실제 보존한 SDK mock·진입/전송·owner·diagnostic·시험/CMake/문서 차이 포함. snapshot을 최종 develop 전체로 등치하지 않음 |
+| 기존 Network snapshot | 283개 중 271개 LF 내용 일치, 12개 차이 | 기존 `net_domain_tx.c`, rear/event/slot 시험 및 구성/문서 차이 유지. 앞의 C/H 228 일치/5 차이 기록과 집계 대상이 다름 |
+| Domain Git Host 입력 snapshot | 36개 중 21개 LF 내용 일치, 15개 차이 | result/state/coordinator/interface·board header·Host 구성/시험 차이. 해당 10/10을 최종 develop 전체 재실행 결과로 승격하지 않음 |
+
+따라서 **대상 제품 PR의 팀 통합 완료**와 **기존 SIL/Host 증거의 제한된 검증 범위**를 함께 확정한다. Dirty snapshot과 외부 Production entry의 차이는 신규 제품 실패로 판정하지 않으며 숨기지 않는다. CIS/VSS 제품은 기존 별도 저장소/commit 기준을 유지하고 이 develop에 전체 포함됐다고 선언하지 않는다. `STAGED_E2E_PASS`, `HOST_INTEGRATION_PASS`, `BLOCKED`, `DEFERRED`, `BOARD_NOT_TESTED`, `BUILD_NOT_RUN`, `REPRODUCTION_NOT_RUN` 및 기존 수치/실제 Frame/Payload/재현 명령은 모두 유지한다.

@@ -13,7 +13,14 @@
     "team_branch": "docs/final-sil-archive-20261130",
     "team_base": "5359ed06a6ef5439b7f4110a3f28bd205a40e75d",
     "state_file": "docs/test-results/final-sil/REPOSITORY_STATE.json",
-    "scope": "Only this inventory, report, tests/sil_e2e and docs/test-results/final-sil. Original product branch/index untouched."
+    "scope": "Only this inventory, report, tests/sil_e2e and docs/test-results/final-sil. Original product branch/index untouched.",
+    "final_product_develop": "0a9be66d02c3b05468a5df417c8b574e56b02ad6",
+    "latest_update_scope": [
+      "docs/FINAL_SIL_TEST_REPORT.md",
+      "docs/FINAL_SIL_ARCHIVE_MANIFEST.json",
+      "docs/test-results/final-sil/REPOSITORY_STATE.json"
+    ],
+    "product_integration": "Target Domain/Network/ESP32/Android PR content integrated; source exceptions and snapshots are documented in state manifest/report 10.7. No final develop test run."
   },
   "tested_adapter_source_count": 10,
   "adapters": [
@@ -207,8 +214,8 @@
   "preserved_files": [
     {
       "file": "docs/FINAL_SIL_TEST_REPORT.md",
-      "bytes": 80827,
-      "sha256": "891464915a2d83cdf75d3f465bc74de573f196f09e4c4d3c09d3033a5b8c456e"
+      "bytes": 84954,
+      "sha256": "a00662d1b546fbe9b0bb8516bc8054f7b705dca5aeb555215019fa34bf49cbf0"
     },
     {
       "file": "docs/test-results/final-sil/.gitattributes",
@@ -217,8 +224,8 @@
     },
     {
       "file": "docs/test-results/final-sil/REPOSITORY_STATE.json",
-      "bytes": 2812,
-      "sha256": "18f79d1fe38bc42ed0fad0794bc40ac1710b3a4326e6a00f2e18e1c7319d3809"
+      "bytes": 43455,
+      "sha256": "17c45fab87547e4eb20e33815be59bdfe9a8a2d7b561196b165be6fbad73bb09"
     },
     {
       "file": "docs/test-results/final-sil/android/additional/android_junit.xml",

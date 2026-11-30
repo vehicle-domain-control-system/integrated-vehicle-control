@@ -1,10 +1,10 @@
 {
   "record_date": "2026-11-30",
-  "team_develop": "5359ed06a6ef5439b7f4110a3f28bd205a40e75d",
+  "team_develop": "0a9be66d02c3b05468a5df417c8b574e56b02ad6",
   "personal_branch": "archive/final-sil-20261130",
   "team_archive_branch": "docs/final-sil-archive-20261130",
   "archive_issue": "https://github.com/vehicle-domain-control-system/integrated-vehicle-control/issues/124",
-  "publication_status": "PUSH_VERIFIED; archive PR OPEN and not merged",
+  "publication_status": "PUSH_VERIFIED; product PRs merged by user; existing archive PR OPEN for user merge",
   "archive_pr": "https://github.com/vehicle-domain-control-system/integrated-vehicle-control/pull/125",
   "archive_pr_base": "develop",
   "published_archive_files": 253,
@@ -15,18 +15,749 @@
   },
   "product_pr_merges_this_task": 0,
   "product_prs": {
-    "68": {"state": "MERGED", "merge_commit": "94cdc5ce98c75f9157623240081f8a9d4fd0315f"},
-    "115": {"state": "MERGED", "merge_commit": "87be53c728ae7af216b4d966c37ccace2ce57a83"},
-    "121": {"state": "MERGED", "merge_commit": "a246fc08697b163fa74171ed7d00dd120f1b4055"},
-    "123": {"state": "MERGED", "merge_commit": "5359ed06a6ef5439b7f4110a3f28bd205a40e75d"},
-    "118": {"state": "OPEN", "head": "8b75fcce9ee027b477a6da52e5c69d68fa295622", "base": "function-mobile", "mergeable": true, "reviews": 0, "check_runs": 0, "commit_statuses": 0, "blocked_by": "Team minimum one review not met"},
-    "119": {"state": "OPEN", "head": "4b59965f889fb0330e68c5edfcde14fcc18c2ee3", "base": "develop", "mergeable": true, "reviews": 0, "check_runs": 0, "commit_statuses": 0, "blocked_by": "Team minimum one review and replacement decision for PR83/PR89 not met"},
-    "66": {"state": "OPEN", "head": "8054b69d3ab2a91d80819a58e3443653781c8ed3", "base": "develop", "reviews": 0, "changed": false, "blocked_by": "PR118 not merged; current full-diff review and owner/team merge approval not established"},
-    "83": {"state": "OPEN", "draft": false, "head": "419b2f345b76254929ea1462c39e796d40c1aa0b", "older_only_files_preserved": 15, "changed": false},
-    "89": {"state": "OPEN", "draft": true, "head": "d8e7712f350fc5b8927778dedac44fd7cde2fcef", "older_only_files_preserved": 15, "changed": false}
+    "68": {
+      "state": "MERGED",
+      "merge_commit": "94cdc5ce98c75f9157623240081f8a9d4fd0315f"
+    },
+    "115": {
+      "state": "MERGED",
+      "merge_commit": "87be53c728ae7af216b4d966c37ccace2ce57a83"
+    },
+    "121": {
+      "state": "MERGED",
+      "merge_commit": "a246fc08697b163fa74171ed7d00dd120f1b4055"
+    },
+    "123": {
+      "state": "MERGED",
+      "merge_commit": "5359ed06a6ef5439b7f4110a3f28bd205a40e75d"
+    },
+    "118": {
+      "state": "MERGED",
+      "head": "8b75fcce9ee027b477a6da52e5c69d68fa295622",
+      "merge_commit": "bafe15826238caad0ce2a0a512443e22b4e35b94",
+      "merged_at": "2026-11-30T11:59:37Z",
+      "base": "function-mobile",
+      "actor": "user; remotely confirmed",
+      "codex_mutated_pr": false
+    },
+    "119": {
+      "state": "MERGED",
+      "head": "4b59965f889fb0330e68c5edfcde14fcc18c2ee3",
+      "merge_commit": "27aad582edf0159fced5981ec760cc009914f0bb",
+      "merged_at": "2026-11-30T12:04:17Z",
+      "base": "develop",
+      "actor": "user; remotely confirmed",
+      "codex_mutated_pr": false
+    },
+    "66": {
+      "state": "MERGED",
+      "head": "bafe15826238caad0ce2a0a512443e22b4e35b94",
+      "merge_commit": "0a9be66d02c3b05468a5df417c8b574e56b02ad6",
+      "merged_at": "2026-11-30T12:05:44Z",
+      "base": "develop",
+      "actor": "user; remotely confirmed",
+      "codex_mutated_pr": false
+    },
+    "83": {
+      "state": "CLOSED",
+      "draft": false,
+      "head": "419b2f345b76254929ea1462c39e796d40c1aa0b",
+      "older_only_files_preserved": 15,
+      "merged": false,
+      "closed_at": "2026-11-30T12:04:52Z",
+      "merge_commit": null,
+      "superseded_by": 119,
+      "codex_mutated_pr": false
+    },
+    "89": {
+      "state": "CLOSED",
+      "draft": true,
+      "head": "d8e7712f350fc5b8927778dedac44fd7cde2fcef",
+      "older_only_files_preserved": 15,
+      "merged": false,
+      "closed_at": "2026-11-30T12:05:08Z",
+      "merge_commit": null,
+      "superseded_by": 119,
+      "codex_mutated_pr": false
+    }
   },
-  "ci_note": "No registered check-runs or commit statuses for PR118/119; aggregate pending is not CI PASS.",
+  "ci_note": "Product PRs already merged by user. Archive PR125 has no registered checks/status results at review; not CI PASS.",
   "reproduction_status": "REPRODUCTION_NOT_RUN",
   "safety": "Hardware Gate=false; CAN0 STB HIGH safety configuration; SessionReady=false; vehicle control and Auto Unlock disabled; no Flash/Debug",
-  "head_convention": "This file cannot contain its own final commit SHA. Resolve actual final heads from remote branch refs and PR head."
+  "head_convention": "This file cannot contain its own final commit SHA. Resolve actual final heads from remote branch refs and PR head.",
+  "tested_team_baseline": "5359ed06a6ef5439b7f4110a3f28bd205a40e75d",
+  "latest_update_scope": [
+    "docs/FINAL_SIL_TEST_REPORT.md",
+    "docs/FINAL_SIL_ARCHIVE_MANIFEST.json",
+    "docs/test-results/final-sil/REPOSITORY_STATE.json"
+  ],
+  "confirmed_user_product_merges": [
+    118,
+    119,
+    66
+  ],
+  "esp32_replacement_status": "PR119 merged; PR83/89 closed unmerged by user; unique hardware files retained in existing archive",
+  "archive_pr_assessment": {
+    "number": 125,
+    "state": "OPEN",
+    "base": "develop",
+    "assessed_product_develop": "0a9be66d02c3b05468a5df417c8b574e56b02ad6",
+    "mergeable": true,
+    "mergeable_state": "clean",
+    "reviews": 0,
+    "check_runs": 0,
+    "commit_statuses": 0,
+    "required_team_reviews": 1,
+    "merge_actor": "user only",
+    "note": "GitHub technical mergeability does not replace team review. No CI results is not CI PASS."
+  },
+  "final_product_source_comparison": {
+    "final_develop": "0a9be66d02c3b05468a5df417c8b574e56b02ad6",
+    "tested_team_baseline": "5359ed06a6ef5439b7f4110a3f28bd205a40e75d",
+    "scope": "Read-only file/Git-blob comparison; no builds/tests. Source identity does not prove final develop integration behavior.",
+    "commit_tree_comparisons": [
+      {
+        "label": "Domain unchanged since tested team baseline",
+        "source_commit": "5359ed06a6ef5439b7f4110a3f28bd205a40e75d",
+        "final_commit": "0a9be66d02c3b05468a5df417c8b574e56b02ad6",
+        "path": "firmware/DOMAIN",
+        "source_files": 248,
+        "final_files": 248,
+        "identical_git_blobs": 248,
+        "source_tree": "a9381211188730eb44517a20bd7b78e241f14093",
+        "final_tree": "a9381211188730eb44517a20bd7b78e241f14093",
+        "differences": []
+      },
+      {
+        "label": "Portable Network unchanged since tested team baseline",
+        "source_commit": "5359ed06a6ef5439b7f4110a3f28bd205a40e75d",
+        "final_commit": "0a9be66d02c3b05468a5df417c8b574e56b02ad6",
+        "path": "firmware/network",
+        "source_files": 283,
+        "final_files": 283,
+        "identical_git_blobs": 283,
+        "source_tree": "0e48078de6071cc6fa4c71be55110433ddaaa14d",
+        "final_tree": "0e48078de6071cc6fa4c71be55110433ddaaa14d",
+        "differences": []
+      },
+      {
+        "label": "ESP32 PR119 payload present",
+        "source_commit": "4b59965f889fb0330e68c5edfcde14fcc18c2ee3",
+        "final_commit": "0a9be66d02c3b05468a5df417c8b574e56b02ad6",
+        "path": "firmware/ESP32",
+        "source_files": 120,
+        "final_files": 120,
+        "identical_git_blobs": 120,
+        "source_tree": "2e3be7f7de7792bf785628555a0f110ba98c927a",
+        "final_tree": "2e3be7f7de7792bf785628555a0f110ba98c927a",
+        "differences": []
+      },
+      {
+        "label": "Android PR118 payload present",
+        "source_commit": "8b75fcce9ee027b477a6da52e5c69d68fa295622",
+        "final_commit": "0a9be66d02c3b05468a5df417c8b574e56b02ad6",
+        "path": "mobile",
+        "source_files": 159,
+        "final_files": 159,
+        "identical_git_blobs": 159,
+        "source_tree": "d4b2728cd97f81e37b08ee668cfb071b39d3b8a8",
+        "final_tree": "d4b2728cd97f81e37b08ee668cfb071b39d3b8a8",
+        "differences": []
+      }
+    ],
+    "tested_local_source_comparisons": [
+      {
+        "label": "Domain Production C/H",
+        "final_path": "firmware/DOMAIN/src",
+        "compared_files": 68,
+        "lf_git_blob_matches": 67,
+        "raw_git_blob_matches": 17,
+        "selected_lf_content_digest": "62f55dea9641ac371dc3b6b9e8717abbf5d2b4d91f09f79c39f758c2f3204f2f",
+        "differences": [
+          {
+            "file": "main.c",
+            "tested_byte_sha256": "0e3f03f6d44487ae394366077e3fb5e24b5154562a86120b960c31bb97f6e6e8",
+            "tested_lf_git_blob": "62d0eec01cbbe7971bb0beea8de78e6d599cfc0c",
+            "final_develop_blob": null
+          }
+        ]
+      },
+      {
+        "label": "Domain bundled Network C/H and bundle metadata",
+        "final_path": "firmware/DOMAIN/network",
+        "compared_files": 105,
+        "lf_git_blob_matches": 105,
+        "raw_git_blob_matches": 4,
+        "selected_lf_content_digest": "22360ca76106bb838bd2a3f1a842b263857d6007bfd1f1ca8274f1b7863f453d",
+        "differences": []
+      },
+      {
+        "label": "Android tested KT/KTS/XML",
+        "final_path": "mobile",
+        "compared_files": 147,
+        "lf_git_blob_matches": 147,
+        "raw_git_blob_matches": 0,
+        "differences": []
+      }
+    ],
+    "archived_snapshot_comparisons": [
+      {
+        "label": "network_e2e",
+        "baseline_commit": "5359ed06a6ef5439b7f4110a3f28bd205a40e75d",
+        "baseline_path": "firmware/network",
+        "final_path": "firmware/network",
+        "compared_files": 284,
+        "lf_content_matches": 254,
+        "snapshot_digest": "ee9f74df4f30c941d73d8c15a89000139f1158062e724b189bdd06acbe2a6654",
+        "differences": [
+          {
+            "file": "CMakeLists.txt",
+            "tested_lf_sha256": "d8095583cdee039bd663062dc6fce4ed5eca3154a18e9d0aae53ac8206505e4f",
+            "tested_lf_git_blob": "1e55bd0920d0acc026f4f57e90debfda29f09617",
+            "final_develop_blob": "980377b64c60845cba658c5138af7e52463b3046",
+            "final_lf_sha256": "822230bd42c6a5b99f4a21d86b9d974475e2de4fc1b6d2fff3dcfbc4ec76fd1f",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/CMakeLists.txt"
+          },
+          {
+            "file": "include/network/app/net_if_entry.h",
+            "tested_lf_sha256": "d3ecb6010fff9208a0d04d8980da17c5112e0f99e90186be23c9c65c13e9fc85",
+            "tested_lf_git_blob": "f99d691ae36cfb8c1f54f6c921e8bb84a038cd30",
+            "final_develop_blob": "82ed7dadac6c4fc9b9e06d4b9d8b504d4987e645",
+            "final_lf_sha256": "bf8fce1084e594d7010f1affca8c79b48b6326733ea9671493b894c8398f23a4",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/include/network/app/net_if_entry.h"
+          },
+          {
+            "file": "include/network/app/net_uart_alive_diagnostic.h",
+            "tested_lf_sha256": "b097c740ab7b4e8abadd0d249264c77b52f68905b3627d2c54343a6689ddf2c7",
+            "tested_lf_git_blob": "a2016b80ebff7a0bfc7c65747a0a59e874b261dd",
+            "final_develop_blob": null,
+            "final_lf_sha256": null,
+            "kind": "missing_from_develop",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/include/network/app/net_uart_alive_diagnostic.h"
+          },
+          {
+            "file": "include/network/net_upper.h",
+            "tested_lf_sha256": "e8e5f84dd5ff212d9b6db1a3fa286431386f166f3739c3674716fc11d51ec386",
+            "tested_lf_git_blob": "c07ea78ba903d9731c12014bf452239b3a1a07a3",
+            "final_develop_blob": "011aee6d1842cf3415e44f3fd673113fe7ae995a",
+            "final_lf_sha256": "be089a149b61a0adc2fa80aa96f6e2c1b97eff8c1fb67f39963b0144b0ef0fc1",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/include/network/net_upper.h"
+          },
+          {
+            "file": "nodes/domain/DOMAIN_NODE_INTEGRATION.md",
+            "tested_lf_sha256": "59b2a59d336a103a0b989f5b3b9c0218e7c1f3e3e614d155d98d0dbf36371808",
+            "tested_lf_git_blob": "0cdc688d17c2fa573be6760e05231b87e7488972",
+            "final_develop_blob": "8cc216259bdc1adafa360e7f5e4586f17ef175d3",
+            "final_lf_sha256": "d944968581d24e764bacf367967e1f3a1020d3a33ec65e84847781aedee438cc",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/domain/DOMAIN_NODE_INTEGRATION.md"
+          },
+          {
+            "file": "nodes/domain/board/s32k344_domain/net_domain_board.c",
+            "tested_lf_sha256": "1f0d54f3057c10e8eed55f584961bcecc9725ab187203c397045d3139039ea81",
+            "tested_lf_git_blob": "9455ac61eecd4178cb160636dcd7df4999a1a2ec",
+            "final_develop_blob": "fdb2a26ade5b6ea48820e24496f5c2cac6f22ec6",
+            "final_lf_sha256": "1e6a5838e43db3b308fdf5ce1c1b4ffd7d04c5f5f624e587294fe6c707014573",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/domain/board/s32k344_domain/net_domain_board.c"
+          },
+          {
+            "file": "nodes/domain/src/l02_typed_handoff/m03_typed_handoff/net_domain_owner_binding.c",
+            "tested_lf_sha256": "97fe3be72e5e0163d341af8445caacfdea8274ca692e403ef10f77171edb5b18",
+            "tested_lf_git_blob": "7a12bc744c724520113b6958ea1e30f28227de1c",
+            "final_develop_blob": "4a1798735ee33c591340acd4383ed091fe135951",
+            "final_lf_sha256": "da1d6a37d5cf25ec571fd443bf7b7435ecd74284427c0223d20dfebd553adf71",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/domain/src/l02_typed_handoff/m03_typed_handoff/net_domain_owner_binding.c"
+          },
+          {
+            "file": "nodes/domain/src/l02_typed_handoff/m03_typed_handoff/net_domain_tx.c",
+            "tested_lf_sha256": "197374f3f98238cb3c86e7df4fca1e0f225325ae0d92a5bc91331e3a025a8c1c",
+            "tested_lf_git_blob": "64fe2f4dedb3a49bb13086fb06a7663db4050297",
+            "final_develop_blob": "c372488767f5fe85e1436f80542dbe2fd3b982b2",
+            "final_lf_sha256": "1ce0f1d28473242819518d79f5b6e269270bddad3ea091f502ce724742a3b907",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/domain/src/l02_typed_handoff/m03_typed_handoff/net_domain_tx.c"
+          },
+          {
+            "file": "nodes/domain/tests/domain_node/test_domain_node.c",
+            "tested_lf_sha256": "aa0bd24774ad6f5e523020acabbbf97b7ff4aeb82d820d15d9d26963010c5d4a",
+            "tested_lf_git_blob": "e29ec66cb7dc7c271b0a3afd97324c66217b6fd1",
+            "final_develop_blob": "05732cfbf8c217fb482b5392e6973b04c08037c8",
+            "final_lf_sha256": "655d99db3802be524face075218ff001836eadd99dc4e95c11d9d8b8c8b86caf",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/domain/tests/domain_node/test_domain_node.c"
+          },
+          {
+            "file": "nodes/domain/tests/product/domain_pinned_owner.cmake",
+            "tested_lf_sha256": "d345708fed6e2573822f2ae136fcf0b645919626c8c3c6916761e8ca6b6456d1",
+            "tested_lf_git_blob": "8992ddec26e334c1f35e6f38b13f160a0f6737ab",
+            "final_develop_blob": "34fff4c58af9ae0d2b584365ee87ce6a86f44fc5",
+            "final_lf_sha256": "51729018f0f9152172ca1a9e3c561e712c5104633180491a355b29f683e641ee",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/domain/tests/product/domain_pinned_owner.cmake"
+          },
+          {
+            "file": "nodes/domain/tests/product/test_domain_pinned_owner.c",
+            "tested_lf_sha256": "9e93adae22da124270ad80b02c9efe512663e8a1ea4a4701e714ef2f7c1183e8",
+            "tested_lf_git_blob": "073b201b37b9013933c894094309eab3004418bc",
+            "final_develop_blob": "866c041190c8a988c1c834dfa7ec22e7bfc02f2f",
+            "final_lf_sha256": "925d63d6fa0508be2fc45cd376e877a8f3ebf686be5a76a00d34102cc24db852",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/domain/tests/product/test_domain_pinned_owner.c"
+          },
+          {
+            "file": "nodes/domain/tests/product/test_domain_routes.c",
+            "tested_lf_sha256": "07cf1f070af873222ab26deb5d99cdcbcb33331ccc960afa25ba30abfd80f213",
+            "tested_lf_git_blob": "05c4279b77fdba9061e15a392ca02530f7312c80",
+            "final_develop_blob": "62b0bbf832fd16168ecb0413db91983aaf9eb5ff",
+            "final_lf_sha256": "2896d4a5eb99952e7e717fd89c753798b731cf2dd7429d6a26d024e8adaee244",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/domain/tests/product/test_domain_routes.c"
+          },
+          {
+            "file": "nodes/vss/VSS_NODE_INTEGRATION.md",
+            "tested_lf_sha256": "a93a2f08e2f7548fbad53c4aae0324c42b5de67e3de3111e95e57463de57924b",
+            "tested_lf_git_blob": "1588d30f36b56b1319416dc7a56a644af23b0522",
+            "final_develop_blob": "0be53df670169545cfd1ca69d4be49be5d140ef7",
+            "final_lf_sha256": "692707f88dadf74f6aa3c97616995a7040022a7996a9ac00c08d35118677d8ba",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/vss/VSS_NODE_INTEGRATION.md"
+          },
+          {
+            "file": "nodes/vss/tests/vss_integ/CMakeLists.txt",
+            "tested_lf_sha256": "0bf49159e94faa665f4181b3e2d0d10729d29989c39f8f37f442137dfe0326a3",
+            "tested_lf_git_blob": "7552a0b0154415c8351478e86ef87ee33521e1a1",
+            "final_develop_blob": "955cbf767de5d18488415d023fd42195bc735374",
+            "final_lf_sha256": "56895f155545ee8ef58a4f6bf6abae0196a9cf0bbfee795cac98661fd3561d8e",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/vss/tests/vss_integ/CMakeLists.txt"
+          },
+          {
+            "file": "nodes/vss/tests/vss_integ/test_vss_integ.c",
+            "tested_lf_sha256": "fd6f553e2c3e924ab12063fd17237dc648e9cd230b4110aadb454f47efdf3d84",
+            "tested_lf_git_blob": "06964013d80aa508b5cc280c9082b92ea06a764b",
+            "final_develop_blob": "4b3be67bff7196d03ab7672c58941a950ce11cde",
+            "final_lf_sha256": "3eb1e08e29bfcd048316e5591a329bd7bd7f49bb4b6e3bd455ef0f380aa84148",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/vss/tests/vss_integ/test_vss_integ.c"
+          },
+          {
+            "file": "nodes/vss/tests/vss_node/test_vss_node_e2e.c",
+            "tested_lf_sha256": "56f259fc438f5b6ec0114305fb57044c629fb79bed7b99e1f681cd8d81163b42",
+            "tested_lf_git_blob": "976c2837be953bdd2ccfe6c733b1a1bf5cdbb13a",
+            "final_develop_blob": "2cff3382e5cc68ba20c9b3413b2c48081abe00ce",
+            "final_lf_sha256": "8e1ce49bcc2f82cff8898c10c9aa99ef65c0617388f20ec02ff76693a7943763",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/nodes/vss/tests/vss_node/test_vss_node_e2e.c"
+          },
+          {
+            "file": "sdk_mock/rtd/include/FlexCAN_Ip.h",
+            "tested_lf_sha256": "efb80dc4e87b1cdc2afa1b9374cec5b6f011fb0c365b44ae23277b50f5b7edb8",
+            "tested_lf_git_blob": "a511013097399070710b1805258595a31ccafb40",
+            "final_develop_blob": "e351f6f85e29ec7c4168b5ce0d8f2e1e7f27d9e8",
+            "final_lf_sha256": "6477114f5fb28125b043543784e8e1e1eba5ad3e67ff7a54e747a682bf3db290",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/sdk_mock/rtd/include/FlexCAN_Ip.h"
+          },
+          {
+            "file": "sdk_mock/rtd/include/mock_rtd.h",
+            "tested_lf_sha256": "e2aa67fd7fc7b2593f683cad5e2c9229c0cd933f705a0173091f4cac3b4cd869",
+            "tested_lf_git_blob": "3c5385dab68aa34f401b0ca417bd9fbc4b6bad1f",
+            "final_develop_blob": "0652ad3e0fa3f33c626de74adc6c524857012be1",
+            "final_lf_sha256": "7964717c1bdb8d51e0250f994cf2935930aef59c52cf6e1d9225514eb8636dec",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/sdk_mock/rtd/include/mock_rtd.h"
+          },
+          {
+            "file": "sdk_mock/rtd/src/mock_rtd.c",
+            "tested_lf_sha256": "819b002c0f58109b6b35d05cd8f31abe45d8a7401384096155366b4e340fa2f8",
+            "tested_lf_git_blob": "a8d62e00e9e050d6700ebab7819142d90f69fb41",
+            "final_develop_blob": "8b47062ddaff3f9c0e941cb11b2c03698a348006",
+            "final_lf_sha256": "a4168615c92bf7f85cb2a8fb5baf2201b1e96d32fcae9226c266f8eebe14bfec",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/sdk_mock/rtd/src/mock_rtd.c"
+          },
+          {
+            "file": "src/l01_node_context/m01_source_context/net_upper_source.c",
+            "tested_lf_sha256": "133a61217d2bacf1c00301617b6fc8b4c650fb727599ca54c6d5d6335d21d599",
+            "tested_lf_git_blob": "2a3b02c171c668001734c7bf79465d16b68e842c",
+            "final_develop_blob": "936e80d105b6a4e1afe2edcc081b13d635b988a4",
+            "final_lf_sha256": "8c0089c97a7dec1c9e707d94b6f497d480d57a0a1152eba6262f947966a47d00",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/src/l01_node_context/m01_source_context/net_upper_source.c"
+          },
+          {
+            "file": "src/l03_message_service/m04_message_service/net_upper_service.c",
+            "tested_lf_sha256": "9e9c606abe4a9822bd7894457dc0a1c46d2e0118bd43318c673458296921ed07",
+            "tested_lf_git_blob": "5f2841fd7809a01b8fffdc0f89b66844155e407a",
+            "final_develop_blob": "44b0e9625d6a5cb9e62e4d79cd59f183b464a1a7",
+            "final_lf_sha256": "c7b959f5e857f4f2bd56eb6f71c4aa47a03b4f33093b3ae60f40c77b5674db64",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/src/l03_message_service/m04_message_service/net_upper_service.c"
+          },
+          {
+            "file": "src/node/net_entry.c",
+            "tested_lf_sha256": "29faf0075e36d3b5945e55214cce12e8a4bde7920ba590a05f45aa6a8bb02d19",
+            "tested_lf_git_blob": "248545cdcc6e918c7f6a13b4bd7310534e14d226",
+            "final_develop_blob": "a1c0ea0fa1c39936c239cdc1116880cf60fc95a2",
+            "final_lf_sha256": "2eec05b736a154619529fc638a06253e8c290c76bece34110eceb649418d49a4",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/src/node/net_entry.c"
+          },
+          {
+            "file": "src/platform/rtd/net_hal_rtd.c",
+            "tested_lf_sha256": "8927cd35186456ed6eec761f544a088cc9326747531fe8ed5a57532d25dd1142",
+            "tested_lf_git_blob": "ba37839efbcc218abdab835350d0f588d58a0cd6",
+            "final_develop_blob": "790f866feb5a7dfdedd5e970263adef608501681",
+            "final_lf_sha256": "21f5cc15350b3ac0a1802009b7d2d768899813196e905398fc26d42d6bf6dfb4",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/src/platform/rtd/net_hal_rtd.c"
+          },
+          {
+            "file": "src/platform/rtd/net_hal_rtd_can.c",
+            "tested_lf_sha256": "bbfce5f532ac5e96e7fa05bca72953f298e4e06a9c89de901aa31ce19ffb84cf",
+            "tested_lf_git_blob": "e1e14bda38f32c24b0c1873c1ae6f45ae4776be2",
+            "final_develop_blob": "6c91bba880533c0d6e3a36bb304bec14c1043cd7",
+            "final_lf_sha256": "994237ec038705116c4f3b9796fcc3b5ac061894949454944a0b0505fcc86c1f",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/src/platform/rtd/net_hal_rtd_can.c"
+          },
+          {
+            "file": "src/platform/rtd/net_hal_rtd_internal.h",
+            "tested_lf_sha256": "c54ddf6b480bcc769d7b3baf2a5c7e1745ad6c11b1d8dabad0291957b122922e",
+            "tested_lf_git_blob": "00ea5f841242856ca3c4275cd1e5acd051243694",
+            "final_develop_blob": "47436204db71216cb9b61a20f18a3e74b81d9560",
+            "final_lf_sha256": "9a37c110b5d27e35ee9b39ea7cc05a2ffa15df3c17b901868b3b381be408186d",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/src/platform/rtd/net_hal_rtd_internal.h"
+          },
+          {
+            "file": "src/platform/rtd/net_hal_rtd_uart.c",
+            "tested_lf_sha256": "8838e95464e9aa2eedc0fb00676c976729a366e54921b2a7ba1daa557c070086",
+            "tested_lf_git_blob": "4ecea59d418b29d5366351ed8e73084d30626a48",
+            "final_develop_blob": "c429e58e11de124e125d3f967d74fab9313bb72a",
+            "final_lf_sha256": "ca2cbd161a56d665d08c44b93380238f0876e28632e30b56b6513c4d1afa462f",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/src/platform/rtd/net_hal_rtd_uart.c"
+          },
+          {
+            "file": "src/platform/rtd/net_uart_alive_diagnostic.c",
+            "tested_lf_sha256": "d9dad1955ded6123d62a2752f53ba2694f129de45d874b502ebc9e655b320bcb",
+            "tested_lf_git_blob": "20f1ed8730bdce687a6e4f8fd13810ba804ca2c5",
+            "final_develop_blob": null,
+            "final_lf_sha256": null,
+            "kind": "missing_from_develop",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/src/platform/rtd/net_uart_alive_diagnostic.c"
+          },
+          {
+            "file": "tests/product/test_semantic_identity.c",
+            "tested_lf_sha256": "8e00848a986da2977d3be220f5671659a9b0498cb424ce4d2c3bc7196aaad0e5",
+            "tested_lf_git_blob": "7916c6dc174cdd4806a978da92ddcd7460070320",
+            "final_develop_blob": "e71c401429f6462d9306463c48e7dce41d366de8",
+            "final_lf_sha256": "2b011aed6c0ca75de64f41c704911c07b9b477d094661f37ffe1023ac6ab84a6",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/tests/product/test_semantic_identity.c"
+          },
+          {
+            "file": "tests/uart_hal/test_uart_alive_diagnostic.c",
+            "tested_lf_sha256": "a27eb2c670dc2cc3102cad9df0c9e59f93cd83db79c9a5ad54916cf6c7ff74aa",
+            "tested_lf_git_blob": "b12b7464890ec71d86d33af0f8ab045731d9a7e4",
+            "final_develop_blob": null,
+            "final_lf_sha256": null,
+            "kind": "missing_from_develop",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/tests/uart_hal/test_uart_alive_diagnostic.c"
+          },
+          {
+            "file": "tools/s32ds_sources.txt",
+            "tested_lf_sha256": "ffb0e45ee494d16cdc93cc696a916bbc5b4ab8b924a41c8a663e6d3f31fed554",
+            "tested_lf_git_blob": "f989cdcc9229970bbfc348dee99eab5f950faa11",
+            "final_develop_blob": "2dd0aa7ca199a5d6e03b8514b3c6d1d6be5a84fe",
+            "final_lf_sha256": "a19febb83a1beb4e8fafa84892bb05be415332de8644a4419c84c37a46d86da4",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_e2e/tools/s32ds_sources.txt"
+          }
+        ]
+      },
+      {
+        "label": "network_legacy",
+        "baseline_commit": "5359ed06a6ef5439b7f4110a3f28bd205a40e75d",
+        "baseline_path": "firmware/network",
+        "final_path": "firmware/network",
+        "compared_files": 283,
+        "lf_content_matches": 271,
+        "snapshot_digest": "c5ed23b755ac43e0e06c1775f7f115db4c265ecb2ee4d1546134d440519c846f",
+        "differences": [
+          {
+            "file": "CMakeLists.txt",
+            "tested_lf_sha256": "8f510cddca2e551b1dae0b5e238b591a00ff67bb532efd946bb2702c5e9e2492",
+            "tested_lf_git_blob": "1cf493d7ae9919db07dd3388a06d4baa53cf8463",
+            "final_develop_blob": "980377b64c60845cba658c5138af7e52463b3046",
+            "final_lf_sha256": "822230bd42c6a5b99f4a21d86b9d974475e2de4fc1b6d2fff3dcfbc4ec76fd1f",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_legacy/CMakeLists.txt"
+          },
+          {
+            "file": "nodes/domain/DOMAIN_NODE_INTEGRATION.md",
+            "tested_lf_sha256": "dbe449c0564c7d28b62d3f75a63ac586b581d3b873b41a2ba05fce3914d7432c",
+            "tested_lf_git_blob": "50dd2fd82da691d7ac230371c08f4789364fe3df",
+            "final_develop_blob": "8cc216259bdc1adafa360e7f5e4586f17ef175d3",
+            "final_lf_sha256": "d944968581d24e764bacf367967e1f3a1020d3a33ec65e84847781aedee438cc",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/domain/DOMAIN_NODE_INTEGRATION.md"
+          },
+          {
+            "file": "nodes/domain/src/l02_typed_handoff/m03_typed_handoff/net_domain_tx.c",
+            "tested_lf_sha256": "b7d288639e2c4957c8f7757b69d2a346fe268f50061e053b6ed0c96c53122cbf",
+            "tested_lf_git_blob": "8570d785cd45cae386aeebb6a57d766ffa6ecb32",
+            "final_develop_blob": "c372488767f5fe85e1436f80542dbe2fd3b982b2",
+            "final_lf_sha256": "1ce0f1d28473242819518d79f5b6e269270bddad3ea091f502ce724742a3b907",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/domain/src/l02_typed_handoff/m03_typed_handoff/net_domain_tx.c"
+          },
+          {
+            "file": "nodes/domain/tests/domain_node/test_domain_node.c",
+            "tested_lf_sha256": "f8d5d66620edc9e82117e64014f010793db53a75510573e77999ac17dc548280",
+            "tested_lf_git_blob": "48e2299f3f5df0d37899e37c9981936b671917ab",
+            "final_develop_blob": "05732cfbf8c217fb482b5392e6973b04c08037c8",
+            "final_lf_sha256": "655d99db3802be524face075218ff001836eadd99dc4e95c11d9d8b8c8b86caf",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/domain/tests/domain_node/test_domain_node.c"
+          },
+          {
+            "file": "nodes/domain/tests/product/domain_pinned_owner.cmake",
+            "tested_lf_sha256": "e2343144527d4a856e92262439bb3a8869b7aed760ee679e01423fc9818a161c",
+            "tested_lf_git_blob": "26a47505c01d6bc4a1a4fae026bd7bba95f6de03",
+            "final_develop_blob": "34fff4c58af9ae0d2b584365ee87ce6a86f44fc5",
+            "final_lf_sha256": "51729018f0f9152172ca1a9e3c561e712c5104633180491a355b29f683e641ee",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/domain/tests/product/domain_pinned_owner.cmake"
+          },
+          {
+            "file": "nodes/domain/tests/product/test_domain_pinned_owner.c",
+            "tested_lf_sha256": "9e93adae22da124270ad80b02c9efe512663e8a1ea4a4701e714ef2f7c1183e8",
+            "tested_lf_git_blob": "073b201b37b9013933c894094309eab3004418bc",
+            "final_develop_blob": "866c041190c8a988c1c834dfa7ec22e7bfc02f2f",
+            "final_lf_sha256": "925d63d6fa0508be2fc45cd376e877a8f3ebf686be5a76a00d34102cc24db852",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/domain/tests/product/test_domain_pinned_owner.c"
+          },
+          {
+            "file": "nodes/domain/tests/product/test_domain_rear_warning_e2e.c",
+            "tested_lf_sha256": "966421728f5437f730455fb4dc9738ea16290be5014721fb2966caaf2a7ecfc6",
+            "tested_lf_git_blob": "972902c92ff4a7a4f83f199b88b7fd746e2b3c4b",
+            "final_develop_blob": null,
+            "final_lf_sha256": null,
+            "kind": "missing_from_develop",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/domain/tests/product/test_domain_rear_warning_e2e.c"
+          },
+          {
+            "file": "nodes/domain/tests/product/test_domain_routes.c",
+            "tested_lf_sha256": "07cf1f070af873222ab26deb5d99cdcbcb33331ccc960afa25ba30abfd80f213",
+            "tested_lf_git_blob": "05c4279b77fdba9061e15a392ca02530f7312c80",
+            "final_develop_blob": "62b0bbf832fd16168ecb0413db91983aaf9eb5ff",
+            "final_lf_sha256": "2896d4a5eb99952e7e717fd89c753798b731cf2dd7429d6a26d024e8adaee244",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/domain/tests/product/test_domain_routes.c"
+          },
+          {
+            "file": "nodes/domain/tests/product/test_domain_vss_event_e2e.c",
+            "tested_lf_sha256": "600a4b2d998b8651d3abdfbf2b70f3d76fe21626b9a37049885d7f8f8e34c91f",
+            "tested_lf_git_blob": "317d5656f021d5f92fe50f71371ae8c91c85f94f",
+            "final_develop_blob": null,
+            "final_lf_sha256": null,
+            "kind": "missing_from_develop",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/domain/tests/product/test_domain_vss_event_e2e.c"
+          },
+          {
+            "file": "nodes/vss/VSS_NODE_INTEGRATION.md",
+            "tested_lf_sha256": "671b514ca5631f8e3ca57e411b7c66373f154bff5c35dac499b90d65b5f204dc",
+            "tested_lf_git_blob": "bb811d8520273673d9983b3f661244fd54893709",
+            "final_develop_blob": "0be53df670169545cfd1ca69d4be49be5d140ef7",
+            "final_lf_sha256": "692707f88dadf74f6aa3c97616995a7040022a7996a9ac00c08d35118677d8ba",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/vss/VSS_NODE_INTEGRATION.md"
+          },
+          {
+            "file": "nodes/vss/tests/vss_integ/CMakeLists.txt",
+            "tested_lf_sha256": "bc53ad6638952111bf25d12502a00130143c69776d491ce1ca2060d1dddc5e5a",
+            "tested_lf_git_blob": "b9c73464b7f021776a4d89bf90bfa6d16d1bf7c9",
+            "final_develop_blob": "955cbf767de5d18488415d023fd42195bc735374",
+            "final_lf_sha256": "56895f155545ee8ef58a4f6bf6abae0196a9cf0bbfee795cac98661fd3561d8e",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/vss/tests/vss_integ/CMakeLists.txt"
+          },
+          {
+            "file": "nodes/vss/tests/vss_integ/test_vss_integ.c",
+            "tested_lf_sha256": "3455d386a88ec25ce8593a067b1cd3e3791ea1580fae90c9c5762b6ad7046afe",
+            "tested_lf_git_blob": "930b14e2f9b371615a541da2243760c06f3a035e",
+            "final_develop_blob": "4b3be67bff7196d03ab7672c58941a950ce11cde",
+            "final_lf_sha256": "3eb1e08e29bfcd048316e5591a329bd7bd7f49bb4b6e3bd455ef0f380aa84148",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/network_legacy/nodes/vss/tests/vss_integ/test_vss_integ.c"
+          }
+        ]
+      },
+      {
+        "label": "esp32",
+        "baseline_commit": "4b59965f889fb0330e68c5edfcde14fcc18c2ee3",
+        "baseline_path": "firmware/ESP32",
+        "final_path": "firmware/ESP32",
+        "compared_files": 106,
+        "lf_content_matches": 106,
+        "snapshot_digest": "e5d4f58727d93cd41eee56ffb865c41858bf7f7c9c92a0a60041206be67808e4",
+        "differences": []
+      },
+      {
+        "label": "domain_git",
+        "baseline_commit": "fcef617360e13e12248ffee613c232550ad97bcc",
+        "baseline_path": "",
+        "final_path": "firmware/DOMAIN",
+        "compared_files": 36,
+        "lf_content_matches": 21,
+        "snapshot_digest": "20fe617d423c371dc80b41968dd47019ef70cf66d56f89343387fff3ae9354b1",
+        "differences": [
+          {
+            "file": "src/application/domain_interface_result_binding.c",
+            "tested_lf_sha256": "9a5881bce3f11e9893862b2669782403086efbab06a4b1eb1787d6a2240f2598",
+            "tested_lf_git_blob": "c73cdb2bb36078d0030a758ee899145b0602b7e5",
+            "final_develop_blob": "3c77479fcfd827bd4fa463f9d4d846e6274479ca",
+            "final_lf_sha256": "eb227a6b9f4744b5aeb312a4c680ecf8e78fd0e1f5352f988876afd3371e4d0e",
+            "kind": "content_differs",
+            "recovery": "git_blob"
+          },
+          {
+            "file": "src/application/domain_interface_result_binding.h",
+            "tested_lf_sha256": "98d00b16cee6033eaca18e509ff59f6e0c8a5efac8e5332b037d260afb0e4a93",
+            "tested_lf_git_blob": "467c6b36071b2e13daa93634edb3b6a46ade2261",
+            "final_develop_blob": "98a4c2e29c4ffb2cafe50066729a885a00de3409",
+            "final_lf_sha256": "94ac072ceaabbe63ec7eef2e2aa6d1bc2fbdac3fa1d33e9d9c815420aa94416a",
+            "kind": "content_differs",
+            "recovery": "git_blob"
+          },
+          {
+            "file": "src/application/domain_request_coordinator.c",
+            "tested_lf_sha256": "f9fc87ae16b4b311f367f4660f20fabda4589a69f5427adca771a388a56148ee",
+            "tested_lf_git_blob": "02f78d50a1e01a629fc39797059c6eed40e0dd19",
+            "final_develop_blob": "3981f92fbb6a510d1beb2248e5bfacbec6a9c3de",
+            "final_lf_sha256": "a814b916b590ecf58c22f5e2e60be7de08d649ddf21976f30298afefaf598b73",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/src/application/domain_request_coordinator.c"
+          },
+          {
+            "file": "src/application/domain_request_coordinator.h",
+            "tested_lf_sha256": "95dfa8803fcc4f6ff1b3da5a5737d57224dcfc772ed67e2030e5682c31122124",
+            "tested_lf_git_blob": "b77d80c0b7f2f721b4270caabba561410931fc2e",
+            "final_develop_blob": "9534dbcd70d51af5eca885275c9fa469c65ee638",
+            "final_lf_sha256": "4de76e6d761b165264403960cee062224639079f165d8e0c576cb308809e473a",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/src/application/domain_request_coordinator.h"
+          },
+          {
+            "file": "src/application/result_manager.c",
+            "tested_lf_sha256": "4a05b5856f1fb30d17aff301c0f33f23157b90ef8fb6964f29f331db1c427226",
+            "tested_lf_git_blob": "f5af11e89c8111cbc856b1293d0e24dea18e4581",
+            "final_develop_blob": "2c79fb323fa4a8353d71450cf3084d83ca45b821",
+            "final_lf_sha256": "fd602bcddfa37ec16967edcec6247b19ce943dde3a9b5316f7d49c207b1ffb3b",
+            "kind": "content_differs",
+            "recovery": "git_blob"
+          },
+          {
+            "file": "src/application/result_manager.h",
+            "tested_lf_sha256": "6ee4073a4eee0e3f5af1633f850b73a3a0c1c0b1d848fc54d8300a87ad5ef54c",
+            "tested_lf_git_blob": "dfa3e86376dc699f03baa87a35d7b57077b55cf4",
+            "final_develop_blob": "10ef84f2f3096cb18e023bd59833f2b772cc057a",
+            "final_lf_sha256": "14d282a0aa0bc76230b6121b9914b8d0ddf550696f20a27695067e6eb8965b19",
+            "kind": "content_differs",
+            "recovery": "git_blob"
+          },
+          {
+            "file": "src/application/vehicle_state_manager.c",
+            "tested_lf_sha256": "508dc63aeb9e67c1ebefdeb8f71d258b0101bff8d032804a065d24a8d268f3f6",
+            "tested_lf_git_blob": "5a7e8d0854b2d83164f172d6792676f43b193707",
+            "final_develop_blob": "7a92845b6716c32b1106273e8a01e5971eb78558",
+            "final_lf_sha256": "03954e25be709f336707da81657457c059ec9c85e1afbdb4d0a7bd3e6fe82c90",
+            "kind": "content_differs",
+            "recovery": "git_blob"
+          },
+          {
+            "file": "src/application/vehicle_state_manager.h",
+            "tested_lf_sha256": "f1b8867a9263eeccacca4debd26540009c5ec8d2d020458f508e9e46bcf03762",
+            "tested_lf_git_blob": "6e25229b823c1607d295941560a682d23c682ab0",
+            "final_develop_blob": "eceaf311bc23800c87db1485c8972791fdc929b4",
+            "final_lf_sha256": "b078d3c53bc44ac66a5efc85ee23839457242432d0abf2ee30e41d4e30adc54c",
+            "kind": "content_differs",
+            "recovery": "git_blob"
+          },
+          {
+            "file": "src/board/domain_can0_transceiver.h",
+            "tested_lf_sha256": "64f5dc39f858b31f08e19e4fa6bb27aea8f4efa597439f55f38f4b537bc74902",
+            "tested_lf_git_blob": "4b0d631a0ce545653241c5dd848a7e60e5a564be",
+            "final_develop_blob": "78be89fe0f806ea8b2fb80eebb1ec7c8ad08fd22",
+            "final_lf_sha256": "014ff33f342c3292eaf3fb895baf81ffa87584e71226b0a9ef6b2e95b879933f",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/src/board/domain_can0_transceiver.h"
+          },
+          {
+            "file": "src/interface/domain_interface_core.c",
+            "tested_lf_sha256": "7cccb5a74b6e9c6ae546864646791d2781d47f40d536783da83328e3661e5705",
+            "tested_lf_git_blob": "a62995732f21649c80a13288169da945241597ff",
+            "final_develop_blob": "bdf460f027561dbc45632b6e869c82f4675d49e5",
+            "final_lf_sha256": "824f76be64047705f4d1b45c6a3edd7083fce33b4041c23ef76327c9263fb23e",
+            "kind": "content_differs",
+            "recovery": "git_blob"
+          },
+          {
+            "file": "src/interface/domain_interface_core_internal.h",
+            "tested_lf_sha256": "09751d10ee3da6e32937d37a43db516d72a383adcaa224780b8fa789d6bf67be",
+            "tested_lf_git_blob": "db0523ece9dab401b7c48834db3b9a5fb9e7c700",
+            "final_develop_blob": "d3967e002f66abfef5b985dc6f3a031fd3138bfb",
+            "final_lf_sha256": "c489b2136d1a470cda5dfc72489d9ba4906cef798d4d7aa13e9eb33990d60934",
+            "kind": "content_differs",
+            "recovery": "git_blob"
+          },
+          {
+            "file": "tests/host/CMakeLists.txt",
+            "tested_lf_sha256": "4d129f277249895e3e2b8f246661ea217fab6cdab2a050f3ede148dd8af12b3d",
+            "tested_lf_git_blob": "2688dd2faba5e3c11d22dea2cccc4a977c3bc8e7",
+            "final_develop_blob": "bd90d7186f928d5cc05c3e2d39166bfc39c472de",
+            "final_lf_sha256": "95217aef7f1c814007c1d546c2f0af2c16497e36842207995d2dbe0677c6dd7a",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/tests/host/CMakeLists.txt"
+          },
+          {
+            "file": "tests/host/test_domain_request_coordinator.c",
+            "tested_lf_sha256": "fd6bb785e7ee675ace8ffb2e9f8e7bf6892a26356785da7bbec89dc5979da970",
+            "tested_lf_git_blob": "ce6fdd00407cf976b436faa547826d1d70599861",
+            "final_develop_blob": "e8dc808f4d7dc536f5ea41abac699072cd7f82cf",
+            "final_lf_sha256": "091d9f443873d457c1673eb01bf46776362e97ad539a517414b2379609694ee5",
+            "kind": "content_differs",
+            "recovery": "tests/sil_e2e/fixtures/snapshots/domain_git/tests/host/test_domain_request_coordinator.c"
+          },
+          {
+            "file": "tests/host/test_result_manager.c",
+            "tested_lf_sha256": "772d640d3e917bf9570107cb0dd0c131d994f90053eb110a0414f0548acda323",
+            "tested_lf_git_blob": "d81f96e1a18dd891ed588cb3e372420bf079c3c0",
+            "final_develop_blob": "bda6f3828f1724858a8c5a5051bdd7f074225729",
+            "final_lf_sha256": "38d4f29fd2ddbd73d6e5dabb83f5da0a23e1d71aadfba1cf902ee145dfae9b88",
+            "kind": "content_differs",
+            "recovery": "git_blob"
+          },
+          {
+            "file": "tests/host/test_vehicle_state_manager.c",
+            "tested_lf_sha256": "430f8cf66a3e6b412e1a9708a1cc1daa67abfb60d8bc66a326bdcc4acf65fd1e",
+            "tested_lf_git_blob": "4c4eb5f22771421b932c0568f2d0cfb0de4a834e",
+            "final_develop_blob": "52142de2524ae63c333621107008ad727672206c",
+            "final_lf_sha256": "2e8b6ae4971cbeed040fc67560604c66be363e85684168c1e6a966d8e3c45837",
+            "kind": "content_differs",
+            "recovery": "git_blob"
+          }
+        ]
+      }
+    ],
+    "vss_and_cis_scope": "CIS/VSS product repositories are separately pinned; firmware/CIS and firmware/vss are not in this develop tree. No all-ECU source integration or new test claim."
+  }
 }
