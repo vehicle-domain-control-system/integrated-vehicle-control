@@ -1,0 +1,19 @@
+Start testing: Nov 30 18:52 대한민국 표준시
+----------------------------------------------------------
+1/7 Testing: monitoring_runtime_interop
+1/7 Test: monitoring_runtime_interop
+Command: "${SIL_BUILD_ROOT}/final_sil_esp_monitor_1130/monitoring_runtime_interop.exe"
+Directory: ${SIL_BUILD_ROOT}/final_sil_esp_monitor_1130
+"monitoring_runtime_interop" start time: Nov 30 18:52 대한민국 표준시
+Output:
+----------------------------------------------------------
+PASS: single-process P6 fixture -> real UART Queue/AGE/Codec -> Domain Provider/CIS Environment+Rear Publisher -> Network -> ESP32 Parser/Gateway -> BLE Notify mock; no vehicle TX
+<end of output>
+Test time =   0.61 sec
+----------------------------------------------------------
+Test Passed.
+"monitoring_runtime_interop" end time: Nov 30 18:52 대한민국 표준시
+"monitoring_runtime_interop" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 30 18:52 대한민국 표준시

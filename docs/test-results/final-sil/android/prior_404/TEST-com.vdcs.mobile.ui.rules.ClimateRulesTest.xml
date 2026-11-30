@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.ui.rules.ClimateRulesTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:41.966Z" hostname="redacted" time="0.006">
+  <properties/>
+  <testcase name="끝값에서 같은 방향 스텝은 막힌다" classname="com.vdcs.mobile.ui.rules.ClimateRulesTest" time="0.005"/>
+  <testcase name="스텝은 0_5 격자이고 범위 밖에서는 범위 안으로 들어온다" classname="com.vdcs.mobile.ui.rules.ClimateRulesTest" time="0.0"/>
+  <testcase name="이름 붙은 값은 모를 때도 이름이 남는다" classname="com.vdcs.mobile.ui.rules.ClimateRulesTest" time="0.001"/>
+  <testcase name="링은 범위 안 위치 - 범위 밖이면 끝에 멈춘다" classname="com.vdcs.mobile.ui.rules.ClimateRulesTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

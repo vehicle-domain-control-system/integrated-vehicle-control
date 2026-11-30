@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.data.protocol.ByteIoTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:41.686Z" hostname="redacted" time="0.003">
+  <properties/>
+  <testcase name="u16 u32 u64 는 Little Endian 으로 왕복한다" classname="com.vdcs.mobile.data.protocol.ByteIoTest" time="0.001"/>
+  <testcase name="u32 최댓값은 음수가 되지 않는다" classname="com.vdcs.mobile.data.protocol.ByteIoTest" time="0.0"/>
+  <testcase name="i16 는 2의 보수 - 무효값 -32768 을 그대로 읽는다" classname="com.vdcs.mobile.data.protocol.ByteIoTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

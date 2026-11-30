@@ -1,0 +1,2 @@
+Domain initial_no_data: CAN input=6, actual warning/event CAN=0, UART=0, VSS input=0, status Query blocked=0 (Production TTL unchanged)
+ESP actual parser/Gateway: BLE payloads=0, M_CONTEXT UART driver submissions=3; SessionReady=0

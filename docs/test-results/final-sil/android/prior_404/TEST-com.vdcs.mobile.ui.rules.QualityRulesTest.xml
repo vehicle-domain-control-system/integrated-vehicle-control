@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.ui.rules.QualityRulesTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:42.063Z" hostname="redacted" time="0.003">
+  <properties/>
+  <testcase name="믿을 수 있으면 반드시 보여 줄 수 있다" classname="com.vdcs.mobile.ui.rules.QualityRulesTest" time="0.001"/>
+  <testcase name="믿을 수 있는 품질은 OK 뿐" classname="com.vdcs.mobile.ui.rules.QualityRulesTest" time="0.0"/>
+  <testcase name="worst 는 덜 믿을 쪽 - 순서 OK STALE INVALID NO_DATA, 교환 법칙" classname="com.vdcs.mobile.ui.rules.QualityRulesTest" time="0.001"/>
+  <testcase name="값 칸의 shown 은 displayableValue 와 같은 기준" classname="com.vdcs.mobile.ui.rules.QualityRulesTest" time="0.0"/>
+  <testcase name="보여 줄 수 있는 품질은 OK·STALE 뿐" classname="com.vdcs.mobile.ui.rules.QualityRulesTest" time="0.0"/>
+  <testcase name="displayableValue - 미수신·INVALID·NO_DATA 는 null" classname="com.vdcs.mobile.ui.rules.QualityRulesTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

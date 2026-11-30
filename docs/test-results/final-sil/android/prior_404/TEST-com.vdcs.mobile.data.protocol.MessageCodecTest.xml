@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.data.protocol.MessageCodecTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:41.711Z" hostname="redacted" time="0.033">
+  <properties/>
+  <testcase name="REQUEST_ID 0 은 예약" classname="com.vdcs.mobile.data.protocol.MessageCodecTest" time="0.0"/>
+  <testcase name="조명·팬·디지털키 OP 매핑" classname="com.vdcs.mobile.data.protocol.MessageCodecTest" time="0.006"/>
+  <testcase name="목표 온도는 0_01도 단위 i16" classname="com.vdcs.mobile.data.protocol.MessageCodecTest" time="0.001"/>
+  <testcase name="M_CIS_ENVIRONMENT - 무효 온도 -32768 보존" classname="com.vdcs.mobile.data.protocol.MessageCodecTest" time="0.003"/>
+  <testcase name="M_WARNING_ACK 9 B - TYPE OCCURRENCE BOOT 순" classname="com.vdcs.mobile.data.protocol.MessageCodecTest" time="0.001"/>
+  <testcase name="M_WARNING 디코딩 - Type 8 도 버리지 않는다" classname="com.vdcs.mobile.data.protocol.MessageCodecTest" time="0.002"/>
+  <testcase name="M_QUERY 20 B - 요청 결과 조회" classname="com.vdcs.mobile.data.protocol.MessageCodecTest" time="0.002"/>
+  <testcase name="M_AVAILABILITY 9개 기능을 FUNCTION_ID 로 묶는다" classname="com.vdcs.mobile.data.protocol.MessageCodecTest" time="0.002"/>
+  <testcase name="M_QUERY_END 디코딩" classname="com.vdcs.mobile.data.protocol.MessageCodecTest" time="0.001"/>
+  <testcase name="모르는 Type 은 Raw 로 보존 - WINDOW 는 이제 디코딩한다 (D15)" classname="com.vdcs.mobile.data.protocol.MessageCodecTest" time="0.001"/>
+  <testcase name="M_DIGITAL_STATUS 디코딩 - SETTING_STATE 는 원시값 그대로(0·1 밖도 보존)" classname="com.vdcs.mobile.data.protocol.MessageCodecTest" time="0.003"/>
+  <testcase name="목표 온도가 i16 범위를 넘으면 거부 - -32768 은 무효값" classname="com.vdcs.mobile.data.protocol.MessageCodecTest" time="0.001"/>
+  <testcase name="팬 UNKNOWN 은 요청에 쓰지 않는다" classname="com.vdcs.mobile.data.protocol.MessageCodecTest" time="0.001"/>
+  <testcase name="#56 §50 Door Unlock REQUEST_ID 52 바이트와 일치" classname="com.vdcs.mobile.data.protocol.MessageCodecTest" time="0.001"/>
+  <testcase name="M_RESULT 디코딩 - REQUEST_SESSION·ID·결과·사유" classname="com.vdcs.mobile.data.protocol.MessageCodecTest" time="0.001"/>
+  <testcase name="길이가 다르면 폐기" classname="com.vdcs.mobile.data.protocol.MessageCodecTest" time="0.0"/>
+  <testcase name="M_BCM_DOOR_STATE 디코딩" classname="com.vdcs.mobile.data.protocol.MessageCodecTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

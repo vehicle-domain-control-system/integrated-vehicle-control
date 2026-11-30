@@ -1,0 +1,68 @@
+Start testing: Nov 30 18:58 대한민국 표준시
+----------------------------------------------------------
+14/25 Testing: cis_environment_manager
+14/25 Test: cis_environment_manager
+Command: "${SIL_ARCHIVE_ROOT}/_build/final_sil_domain29a/test_cis_environment_manager.exe"
+Directory: ${SIL_ARCHIVE_ROOT}/_build/final_sil_domain29a
+"cis_environment_manager" start time: Nov 30 18:58 대한민국 표준시
+Output:
+----------------------------------------------------------
+Test_InitialNoData: PASS
+Test_AggregateStoreAndIndependentValues: PASS
+Test_ValueQualityAndSequencePreserved: PASS
+Test_AggregateFailureIsAtomic: PASS
+Test_MixedExplicitQualityIsIndependent: PASS
+Test_SourceAgeAndElapsed: PASS
+Test_TemperatureTtlBoundary: PASS
+Test_HumidityTtlBoundary: PASS
+Test_IlluminanceHasNoInventedTtl: PASS
+Test_NetworkAdmittedReverseSequenceIsPreserved: PASS
+Test_NoDataDoesNotCreateBootState: PASS
+Test_SequenceRolloverIsPreserved: PASS
+Test_TimeRolloverAndAgeSaturation: PASS
+Test_InvalidEnumsAndHumidityRange: PASS
+Test_NullAndNotInitializedLeaveOutputUnchanged: PASS
+Test_GetterIsReadOnly: PASS
+Test_ReinitializationInvalidatesOldOk: PASS
+Test_InvalidatePreservesOriginalAndBlocksEffective: PASS
+Test_InvalidateFailureAndRejectedStoreAreAtomic: PASS
+Test_SuccessfulAdmittedStoreClearsInvalidation: PASS
+Test_InvalidatedGetterIsReadOnly: PASS
+cis_environment_manager: 21 tests, 0 failed checks
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"cis_environment_manager" end time: Nov 30 18:58 대한민국 표준시
+"cis_environment_manager" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/25 Testing: cis_occupant_manager
+15/25 Test: cis_occupant_manager
+Command: "${SIL_ARCHIVE_ROOT}/_build/final_sil_domain29a/test_cis_occupant_manager.exe"
+Directory: ${SIL_ARCHIVE_ROOT}/_build/final_sil_domain29a
+"cis_occupant_manager" start time: Nov 30 18:58 대한민국 표준시
+Output:
+----------------------------------------------------------
+Test_InitialNoDataAdmissionAndReinit: PASS
+Test_ZeroTtlIsRejectedWithoutChangingManager: PASS
+Test_StorePreservesIndependentQuality: PASS
+Test_DuplicateConflictAndOutOfOrderAreAtomic: PASS
+Test_SameSequenceIndependentQualityWithdrawal: PASS
+Test_SameSequenceRecoveryAndAgeRejuvenationAreRejected: PASS
+Test_GenerationAdmissionBlocksDelayedOldCallback: PASS
+Test_InvalidateIsAtomicAndPreservesDiagnosticOriginal: PASS
+Test_SequenceRolloverAndTtlBoundaries: PASS
+Test_TimeRolloverAndAgeSaturation: PASS
+Test_InvalidInputAndGetterFailureAreAtomic: PASS
+Test_GetterIsReadOnly: PASS
+cis_occupant_manager: 12 tests, 0 failures
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"cis_occupant_manager" end time: Nov 30 18:58 대한민국 표준시
+"cis_occupant_manager" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 30 18:58 대한민국 표준시

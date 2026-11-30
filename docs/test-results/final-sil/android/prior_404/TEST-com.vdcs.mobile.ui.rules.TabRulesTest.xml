@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.ui.rules.TabRulesTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:42.076Z" hostname="redacted" time="0.009">
+  <properties/>
+  <testcase name="홈 - 히어로 3D, 상태 문장, (끊겨 있으면) 연결 버튼, 빠른 제어, 경고 줄, 연결 영역 순 (D21)" classname="com.vdcs.mobile.ui.rules.TabRulesTest" time="0.004"/>
+  <testcase name="탭 순서 - 차량 공조 조명·키 알림 진단, 시작은 홈 (D21)" classname="com.vdcs.mobile.ui.rules.TabRulesTest" time="0.002"/>
+  <testcase name="알림 탭 점 - 낭독은 미확인 문구 한 출처, 0 이면 점 없음" classname="com.vdcs.mobile.ui.rules.TabRulesTest" time="0.001"/>
+  <testcase name="차량 상태 탭 - 시연 조작은 맨 아래, 데모 조작 창구가 없으면 빠진다" classname="com.vdcs.mobile.ui.rules.TabRulesTest" time="0.001"/>
+  <testcase name="홈 경고 줄 - 짧은 미확인 표기, 0 이면 없음 (D21)" classname="com.vdcs.mobile.ui.rules.TabRulesTest" time="0.001"/>
+  <testcase name="머리 제목 - 홈은 내 차, 나머지는 탭 이름 (D21)" classname="com.vdcs.mobile.ui.rules.TabRulesTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

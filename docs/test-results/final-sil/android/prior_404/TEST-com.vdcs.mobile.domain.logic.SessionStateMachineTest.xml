@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.domain.logic.SessionStateMachineTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:41.809Z" hostname="redacted" time="0.025">
+  <properties/>
+  <testcase name="링크가 끊기면 같은 SESSION_ID 로 다시 이어져도 초기 Query 부터" classname="com.vdcs.mobile.domain.logic.SessionStateMachineTest" time="0.0"/>
+  <testcase name="조회 가능 단계 - QUERY_SYNC 이후만" classname="com.vdcs.mobile.domain.logic.SessionStateMachineTest" time="0.018"/>
+  <testcase name="overlay 아래 단계는 그대로 진행한다 - 동기화는 막고, 해제하면 그 단계가 드러난다" classname="com.vdcs.mobile.domain.logic.SessionStateMachineTest" time="0.0"/>
+  <testcase name="D13 - Gateway NOT_REGISTERED·ATT 0x86 은 overlay, REGISTERED 알림이 풀지 않는다" classname="com.vdcs.mobile.domain.logic.SessionStateMachineTest" time="0.0"/>
+  <testcase name="AUTH_FAILED 는 끊겼다 다시 이어져도 남고 사용자 connect 만 푼다" classname="com.vdcs.mobile.domain.logic.SessionStateMachineTest" time="0.0"/>
+  <testcase name="CON-002 - 재연결 한도·비활성 문구가 링크 사유에 덮이지 않는다" classname="com.vdcs.mobile.domain.logic.SessionStateMachineTest" time="0.002"/>
+  <testcase name="App State 가 받아들여지기 전에는 Gateway 문맥이 와도 진행하지 않고 조회도 못 한다" classname="com.vdcs.mobile.domain.logic.SessionStateMachineTest" time="0.001"/>
+  <testcase name="링크가 없을 때의 App State·Gateway·동기화 사건은 단계를 바꾸지 않는다" classname="com.vdcs.mobile.domain.logic.SessionStateMachineTest" time="0.0"/>
+  <testcase name="새 APP_INSTANCE_ID - 새 문맥이 올 때까지 막고, 오면 초기 Query 부터" classname="com.vdcs.mobile.domain.logic.SessionStateMachineTest" time="0.0"/>
+  <testcase name="App State 실패는 어느 링크 단계에서든 Subscribed(실패) - 성공하면 사실대로 복귀" classname="com.vdcs.mobile.domain.logic.SessionStateMachineTest" time="0.001"/>
+  <testcase name="overlay 중 App State 실패는 기억된다 - connect 로 풀어도 App State 확인 없이 READY 가 되지 않는다" classname="com.vdcs.mobile.domain.logic.SessionStateMachineTest" time="0.0"/>
+  <testcase name="READY 는 등록·링크·SESSION_READY·초기 Query 완결이 모두 필요" classname="com.vdcs.mobile.domain.logic.SessionStateMachineTest" time="0.0"/>
+  <testcase name="동기화 실패 - 시도 수·재시도 시각·사유를 남기고, 같은 문맥 Gateway 는 이어 간다" classname="com.vdcs.mobile.domain.logic.SessionStateMachineTest" time="0.0"/>
+  <testcase name="끊김 사유 한 줄 - 원인별" classname="com.vdcs.mobile.domain.logic.SessionStateMachineTest" time="0.001"/>
+  <testcase name="CONTEXT_WAIT 사유 순서 - 문맥, 등록, 도메인 링크" classname="com.vdcs.mobile.domain.logic.SessionStateMachineTest" time="0.0"/>
+  <testcase name="§46 순서 - Linking, Subscribed, ContextWait, QuerySync, SessionReadyWait, Ready" classname="com.vdcs.mobile.domain.logic.SessionStateMachineTest" time="0.0"/>
+  <testcase name="문맥(SESSION_ID·DOMAIN_BOOT_ID·DEVICE_CONTEXT_ID)이 바뀌면 다시 초기 Query" classname="com.vdcs.mobile.domain.logic.SessionStateMachineTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

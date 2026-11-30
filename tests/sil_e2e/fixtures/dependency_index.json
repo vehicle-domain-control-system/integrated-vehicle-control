@@ -1,0 +1,247 @@
+{
+  "snapshots": [
+    {
+      "label": "network_e2e",
+      "manifest": "tests/sil_e2e/fixtures/snapshots/network_e2e/snapshot.json",
+      "baseline_commit": "5359ed06a6ef5439b7f4110a3f28bd205a40e75d",
+      "baseline_path": "firmware/network",
+      "source_count": 284,
+      "preserved_delta_count": 30,
+      "content_digest": "ee9f74df4f30c941d73d8c15a89000139f1158062e724b189bdd06acbe2a6654"
+    },
+    {
+      "label": "network_legacy",
+      "manifest": "tests/sil_e2e/fixtures/snapshots/network_legacy/snapshot.json",
+      "baseline_commit": "5359ed06a6ef5439b7f4110a3f28bd205a40e75d",
+      "baseline_path": "firmware/network",
+      "source_count": 283,
+      "preserved_delta_count": 12,
+      "content_digest": "c5ed23b755ac43e0e06c1775f7f115db4c265ecb2ee4d1546134d440519c846f"
+    },
+    {
+      "label": "esp32",
+      "manifest": "tests/sil_e2e/fixtures/snapshots/esp32/snapshot.json",
+      "baseline_commit": "4b59965f889fb0330e68c5edfcde14fcc18c2ee3",
+      "baseline_path": "firmware/ESP32",
+      "source_count": 106,
+      "preserved_delta_count": 0,
+      "content_digest": "e5d4f58727d93cd41eee56ffb865c41858bf7f7c9c92a0a60041206be67808e4"
+    },
+    {
+      "label": "vss_host",
+      "manifest": "tests/sil_e2e/fixtures/snapshots/vss_host/snapshot.json",
+      "baseline_commit": "8fcf25cc6d1ac62020a316fbb84bba61e9ca52ad",
+      "baseline_path": "firmware/vss",
+      "source_count": 79,
+      "preserved_delta_count": 0,
+      "content_digest": "d0ce9e45db1b03c0e64ea04815e3aa435b12f72a536a25ba612aab51cd0d4211"
+    },
+    {
+      "label": "domain_git",
+      "manifest": "tests/sil_e2e/fixtures/snapshots/domain_git/snapshot.json",
+      "baseline_commit": "fcef617360e13e12248ffee613c232550ad97bcc",
+      "baseline_path": "",
+      "source_count": 36,
+      "preserved_delta_count": 16,
+      "content_digest": "20fe617d423c371dc80b41968dd47019ef70cf66d56f89343387fff3ae9354b1"
+    }
+  ],
+  "older_esp32_prs": [
+    {
+      "pr": 83,
+      "head": "419b2f345b76254929ea1462c39e796d40c1aa0b",
+      "overlap": 39,
+      "overlap_identical_blobs": 25,
+      "older_only": [
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio26_27_input_test/CMakeLists.txt",
+          "source_path": "firmware/ESP32/hardware_tests/gpio26_27_input_test/CMakeLists.txt",
+          "git_blob": "5be66f899629b42d81ab02cc39995c4ad2a212fe",
+          "sha256": "e9db3c345d5db90dfc574fa610a570025c183a0a0a7a6d106d167ad9ac464c2a"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio26_27_input_test/README.md",
+          "source_path": "firmware/ESP32/hardware_tests/gpio26_27_input_test/README.md",
+          "git_blob": "d0de67546a36502486ce3e7bc92a6b1116b1826d",
+          "sha256": "2131848740f592219d413d7a69022cfd1111f01efc4fe7b90ca4cb4b34591a5e"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio26_27_input_test/main/CMakeLists.txt",
+          "source_path": "firmware/ESP32/hardware_tests/gpio26_27_input_test/main/CMakeLists.txt",
+          "git_blob": "7f50c444a4badb570b5be8a93ee01072eea0d771",
+          "sha256": "905e5d15e0149b5bfea0b284dcc8d87a293e2544a91830cea4f7201da62b69c3"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio26_27_input_test/main/gpio26_27_input_test.c",
+          "source_path": "firmware/ESP32/hardware_tests/gpio26_27_input_test/main/gpio26_27_input_test.c",
+          "git_blob": "ef6719876f3237eb23cc8b6a0eeec21b2890dcd9",
+          "sha256": "6069bc5ca47ebd4f31752473bd8d034c9774d08d22e97a09137b865f1ff5ffb5"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio26_27_input_test/sdkconfig.defaults",
+          "source_path": "firmware/ESP32/hardware_tests/gpio26_27_input_test/sdkconfig.defaults",
+          "git_blob": "909f666e8a09adb97a8434bcebc6d4db9137eb73",
+          "sha256": "7e6321268e0b33332e48b7947df0f8682852e94e38e947b70d400bd3323ab48c"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio27_output_test/CMakeLists.txt",
+          "source_path": "firmware/ESP32/hardware_tests/gpio27_output_test/CMakeLists.txt",
+          "git_blob": "b3f7153c22ef009e41b2fdb42ffa5fdbcdfee32b",
+          "sha256": "651c9ca182a3d8f4942d6d31e6a8b834003c78d6954e256d5fa034e3700c354b"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio27_output_test/README.md",
+          "source_path": "firmware/ESP32/hardware_tests/gpio27_output_test/README.md",
+          "git_blob": "3a7c648c4f2f9bb3224300fdecbc13904731418b",
+          "sha256": "34e06102307af5b267f93edabb76705fc9bcfb5003b9362c2407c121aba1a5c0"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio27_output_test/main/CMakeLists.txt",
+          "source_path": "firmware/ESP32/hardware_tests/gpio27_output_test/main/CMakeLists.txt",
+          "git_blob": "260f60c5674df21ec785132410a1fc1750dd1301",
+          "sha256": "d7f28a2400b3409135602d2985bf392415cc9ae9151f25fae43a74c68fcdddb8"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio27_output_test/main/gpio27_output_test.c",
+          "source_path": "firmware/ESP32/hardware_tests/gpio27_output_test/main/gpio27_output_test.c",
+          "git_blob": "b463e24340811e44e46411796c882b9c322ae400",
+          "sha256": "d6c17f1ac55d5dd8a5c488385908225feae652de3ddc2bd933853c27372e7f58"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/gpio27_output_test/sdkconfig.defaults",
+          "source_path": "firmware/ESP32/hardware_tests/gpio27_output_test/sdkconfig.defaults",
+          "git_blob": "909f666e8a09adb97a8434bcebc6d4db9137eb73",
+          "sha256": "7e6321268e0b33332e48b7947df0f8682852e94e38e947b70d400bd3323ab48c"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/uart2_loopback_test/CMakeLists.txt",
+          "source_path": "firmware/ESP32/hardware_tests/uart2_loopback_test/CMakeLists.txt",
+          "git_blob": "c3b7992f38e8991ac30fb464ad90eeec45222a82",
+          "sha256": "0c455e963bc9052b31089c947c410eacac796e1d5ad499cded8b1ab4126ff22a"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/uart2_loopback_test/README.md",
+          "source_path": "firmware/ESP32/hardware_tests/uart2_loopback_test/README.md",
+          "git_blob": "1405a0ccccd8610552cacb38cb7d68fccd235082",
+          "sha256": "ac8189ffe0986bda63612425bd57825a96bcd09d7e2b7d5c22cbac2ee88b766b"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/uart2_loopback_test/main/CMakeLists.txt",
+          "source_path": "firmware/ESP32/hardware_tests/uart2_loopback_test/main/CMakeLists.txt",
+          "git_blob": "993fb06e4845ce649c5f12671952b4fff65f0aa6",
+          "sha256": "d8c381184c3e45f43e45ba5f29e877d0d16aa74472c2aa01037bafcead6d0fa7"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/uart2_loopback_test/main/uart2_loopback_test.c",
+          "source_path": "firmware/ESP32/hardware_tests/uart2_loopback_test/main/uart2_loopback_test.c",
+          "git_blob": "2c57328e7e34a07f60696b137fa760a330e29b2e",
+          "sha256": "56837e495dbcf4a19087e08d7d366b8759d4931a92cefaedd702e268e2e0190b"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr83/hardware_tests/uart2_loopback_test/sdkconfig.defaults",
+          "source_path": "firmware/ESP32/hardware_tests/uart2_loopback_test/sdkconfig.defaults",
+          "git_blob": "909f666e8a09adb97a8434bcebc6d4db9137eb73",
+          "sha256": "7e6321268e0b33332e48b7947df0f8682852e94e38e947b70d400bd3323ab48c"
+        }
+      ]
+    },
+    {
+      "pr": 89,
+      "head": "d8e7712f350fc5b8927778dedac44fd7cde2fcef",
+      "overlap": 61,
+      "overlap_identical_blobs": 35,
+      "older_only": [
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio26_27_input_test/CMakeLists.txt",
+          "source_path": "firmware/ESP32/hardware_tests/gpio26_27_input_test/CMakeLists.txt",
+          "git_blob": "5be66f899629b42d81ab02cc39995c4ad2a212fe",
+          "sha256": "e9db3c345d5db90dfc574fa610a570025c183a0a0a7a6d106d167ad9ac464c2a"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio26_27_input_test/README.md",
+          "source_path": "firmware/ESP32/hardware_tests/gpio26_27_input_test/README.md",
+          "git_blob": "d0de67546a36502486ce3e7bc92a6b1116b1826d",
+          "sha256": "2131848740f592219d413d7a69022cfd1111f01efc4fe7b90ca4cb4b34591a5e"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio26_27_input_test/main/CMakeLists.txt",
+          "source_path": "firmware/ESP32/hardware_tests/gpio26_27_input_test/main/CMakeLists.txt",
+          "git_blob": "7f50c444a4badb570b5be8a93ee01072eea0d771",
+          "sha256": "905e5d15e0149b5bfea0b284dcc8d87a293e2544a91830cea4f7201da62b69c3"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio26_27_input_test/main/gpio26_27_input_test.c",
+          "source_path": "firmware/ESP32/hardware_tests/gpio26_27_input_test/main/gpio26_27_input_test.c",
+          "git_blob": "ef6719876f3237eb23cc8b6a0eeec21b2890dcd9",
+          "sha256": "6069bc5ca47ebd4f31752473bd8d034c9774d08d22e97a09137b865f1ff5ffb5"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio26_27_input_test/sdkconfig.defaults",
+          "source_path": "firmware/ESP32/hardware_tests/gpio26_27_input_test/sdkconfig.defaults",
+          "git_blob": "909f666e8a09adb97a8434bcebc6d4db9137eb73",
+          "sha256": "7e6321268e0b33332e48b7947df0f8682852e94e38e947b70d400bd3323ab48c"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio27_output_test/CMakeLists.txt",
+          "source_path": "firmware/ESP32/hardware_tests/gpio27_output_test/CMakeLists.txt",
+          "git_blob": "b3f7153c22ef009e41b2fdb42ffa5fdbcdfee32b",
+          "sha256": "651c9ca182a3d8f4942d6d31e6a8b834003c78d6954e256d5fa034e3700c354b"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio27_output_test/README.md",
+          "source_path": "firmware/ESP32/hardware_tests/gpio27_output_test/README.md",
+          "git_blob": "3a7c648c4f2f9bb3224300fdecbc13904731418b",
+          "sha256": "34e06102307af5b267f93edabb76705fc9bcfb5003b9362c2407c121aba1a5c0"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio27_output_test/main/CMakeLists.txt",
+          "source_path": "firmware/ESP32/hardware_tests/gpio27_output_test/main/CMakeLists.txt",
+          "git_blob": "260f60c5674df21ec785132410a1fc1750dd1301",
+          "sha256": "d7f28a2400b3409135602d2985bf392415cc9ae9151f25fae43a74c68fcdddb8"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio27_output_test/main/gpio27_output_test.c",
+          "source_path": "firmware/ESP32/hardware_tests/gpio27_output_test/main/gpio27_output_test.c",
+          "git_blob": "b463e24340811e44e46411796c882b9c322ae400",
+          "sha256": "d6c17f1ac55d5dd8a5c488385908225feae652de3ddc2bd933853c27372e7f58"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/gpio27_output_test/sdkconfig.defaults",
+          "source_path": "firmware/ESP32/hardware_tests/gpio27_output_test/sdkconfig.defaults",
+          "git_blob": "909f666e8a09adb97a8434bcebc6d4db9137eb73",
+          "sha256": "7e6321268e0b33332e48b7947df0f8682852e94e38e947b70d400bd3323ab48c"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/uart2_loopback_test/CMakeLists.txt",
+          "source_path": "firmware/ESP32/hardware_tests/uart2_loopback_test/CMakeLists.txt",
+          "git_blob": "c3b7992f38e8991ac30fb464ad90eeec45222a82",
+          "sha256": "0c455e963bc9052b31089c947c410eacac796e1d5ad499cded8b1ab4126ff22a"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/uart2_loopback_test/README.md",
+          "source_path": "firmware/ESP32/hardware_tests/uart2_loopback_test/README.md",
+          "git_blob": "1405a0ccccd8610552cacb38cb7d68fccd235082",
+          "sha256": "ac8189ffe0986bda63612425bd57825a96bcd09d7e2b7d5c22cbac2ee88b766b"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/uart2_loopback_test/main/CMakeLists.txt",
+          "source_path": "firmware/ESP32/hardware_tests/uart2_loopback_test/main/CMakeLists.txt",
+          "git_blob": "993fb06e4845ce649c5f12671952b4fff65f0aa6",
+          "sha256": "d8c381184c3e45f43e45ba5f29e877d0d16aa74472c2aa01037bafcead6d0fa7"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/uart2_loopback_test/main/uart2_loopback_test.c",
+          "source_path": "firmware/ESP32/hardware_tests/uart2_loopback_test/main/uart2_loopback_test.c",
+          "git_blob": "2c57328e7e34a07f60696b137fa760a330e29b2e",
+          "sha256": "56837e495dbcf4a19087e08d7d366b8759d4931a92cefaedd702e268e2e0190b"
+        },
+        {
+          "file": "tests/sil_e2e/fixtures/esp32_hardware/pr89/hardware_tests/uart2_loopback_test/sdkconfig.defaults",
+          "source_path": "firmware/ESP32/hardware_tests/uart2_loopback_test/sdkconfig.defaults",
+          "git_blob": "909f666e8a09adb97a8434bcebc6d4db9137eb73",
+          "sha256": "7e6321268e0b33332e48b7947df0f8682852e94e38e947b70d400bd3323ab48c"
+        }
+      ]
+    }
+  ]
+}

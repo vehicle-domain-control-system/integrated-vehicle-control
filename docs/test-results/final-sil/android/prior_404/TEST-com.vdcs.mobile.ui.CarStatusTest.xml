@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.ui.CarStatusTest" tests="26" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:41.884Z" hostname="redacted" time="0.077">
+  <properties/>
+  <testcase name="빈 스냅샷은 아무것도 그리지 않는다" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.02"/>
+  <testcase name="없음이 아닌 후방 상태는 핀으로 남는다 — 최신 아님·측정 불가·고장·거리" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.039"/>
+  <testcase name="핀 이름은 경고 종류만, 낭독 문구는 배너와 같은 글 - 최신 아님도 배너처럼 상태 확인 불가" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.007"/>
+  <testcase name="유효 거리 - 값만 짧게, 품질(거리·상태 중 나쁜 쪽)은 핀 색" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.001"/>
+  <testcase name="닫힘·모름·불일치는 강조 없음" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.0"/>
+  <testcase name="방향·출력 중 하나라도 확인 불가면 빛 없음" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.0"/>
+  <testcase name="후방 미수신이면 표시 없음" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.0"/>
+  <testcase name="STALE 이면 흐리게 표시할 빛" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.002"/>
+  <testcase name="후방 핀은 차량 값 화면 후방 거리 한 칸과 같은 글자" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.002"/>
+  <testcase name="믿을 수 있는 감지 물체 없음이면 후방 핀을 띄우지 않는다" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.0"/>
+  <testcase name="핀 색은 경고 카드 상태 문구와 같은 판정 - 확인 불가 문구면 확인 불가 색" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.0"/>
+  <testcase name="실차는 모의 표기 없음" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.001"/>
+  <testcase name="핀은 배너와 같은 경고만 - 위치 없는 것만 빠진다" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.0"/>
+  <testcase name="출력이 100 을 넘으면 1 로 묶는다" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.0"/>
+  <testcase name="해제·확인 불가 CLEAR 경고는 마커를 만들지 않는다" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.002"/>
+  <testcase name="위치가 있는 경고는 정해진 앵커로" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.0"/>
+  <testcase name="열림이면 운전석 앞문만 강조 - 어느 도어인지 미보고" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.0"/>
+  <testcase name="거리·상태를 보여 줄 수 없으면 수치 없이 값 화면과 같은 문구 - 무효는 확인 불가, 없음은 —" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.0"/>
+  <testcase name="대기·출력 0·미수신이면 빛 없음" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.001"/>
+  <testcase name="앵커 좌표는 glb 규약 - 후면은 뒤, 운전석 쪽은 +X" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.0"/>
+  <testcase name="위치 없는 ECU 고장은 마커 없음" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.0"/>
+  <testcase name="냉방·난방은 보고 출력에 비례한 세기" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.0"/>
+  <testcase name="후방 감지 꺼짐(전원 꺼짐)이면 3D 핀을 띄우지 않는다" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.0"/>
+  <testcase name="같은 위치 경고는 긴급 우선, 후방 거리는 경고 뒤" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.001"/>
+  <testcase name="핀 색 - 믿을 수 있으면 등급 색, STALE·INVALID·NO_DATA 는 확인 불가" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.0"/>
+  <testcase name="물체 없음은 상태 품질, 고장·사용 불가는 값이 아니라 확인 불가 색" classname="com.vdcs.mobile.ui.CarStatusTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

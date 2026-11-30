@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.data.protocol.BleFrameCodecTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:41.622Z" hostname="redacted" time="0.059">
+  <properties/>
+  <testcase name="TRANSFER_ID 가 바뀌면 이전 미완성은 버리고 새 메시지를 받는다" classname="com.vdcs.mobile.data.protocol.BleFrameCodecTest" time="0.001"/>
+  <testcase name="분할한 것을 조립하면 원래 payload" classname="com.vdcs.mobile.data.protocol.BleFrameCodecTest" time="0.004"/>
+  <testcase name="#56 §5_2 단일 조각 예시 헤더를 파싱한다" classname="com.vdcs.mobile.data.protocol.BleFrameCodecTest" time="0.007"/>
+  <testcase name="첫 조각 기준 1000 ms 넘으면 미완성 조립 폐기" classname="com.vdcs.mobile.data.protocol.BleFrameCodecTest" time="0.0"/>
+  <testcase name="버전 불일치·TRANSFER_ID 0·INDEX 범위 초과는 폐기" classname="com.vdcs.mobile.data.protocol.BleFrameCodecTest" time="0.0"/>
+  <testcase name="MTU 23 에서 조각 데이터는 12 B - 20 B M_QUERY 는 2조각" classname="com.vdcs.mobile.data.protocol.BleFrameCodecTest" time="0.0"/>
+  <testcase name="TRANSFER_ID 는 메시지마다 증가하고 65535 다음은 1" classname="com.vdcs.mobile.data.protocol.BleFrameCodecTest" time="0.042"/>
+  <testcase name="Type 고정 길이와 다르면 조립 후 폐기" classname="com.vdcs.mobile.data.protocol.BleFrameCodecTest" time="0.0"/>
+  <testcase name="TOTAL_PAYLOAD_LENGTH 와 실제 조립 길이가 다르면 폐기" classname="com.vdcs.mobile.data.protocol.BleFrameCodecTest" time="0.0"/>
+  <testcase name="MTU 185 에서 12 B 요청은 조각 1개 - 헤더 8 B" classname="com.vdcs.mobile.data.protocol.BleFrameCodecTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

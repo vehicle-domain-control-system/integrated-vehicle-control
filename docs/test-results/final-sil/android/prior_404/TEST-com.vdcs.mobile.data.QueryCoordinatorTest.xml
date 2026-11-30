@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.data.QueryCoordinatorTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:39.847Z" hostname="redacted" time="0.082">
+  <properties/>
+  <testcase name="현재 상태 - 개수는 맞아도 한 종류가 중복되고 하나가 빠지면 미완결" classname="com.vdcs.mobile.data.QueryCoordinatorTest" time="0.066"/>
+  <testcase name="한 번에 하나 - 진행 중이면 다음을 시작하지 않는다" classname="com.vdcs.mobile.data.QueryCoordinatorTest" time="0.002"/>
+  <testcase name="대기 한도를 넘기면 미완결로 끝나고 늦은 끝은 무시" classname="com.vdcs.mobile.data.QueryCoordinatorTest" time="0.0"/>
+  <testcase name="현재 상태 - STATUS 2(일부 확인 불가)도 목록이 다 오면 완결" classname="com.vdcs.mobile.data.QueryCoordinatorTest" time="0.001"/>
+  <testcase name="완결 - 문맥·QUERY_ID·수신 수·STATUS 0·1·2, 3 은 미완결" classname="com.vdcs.mobile.data.QueryCoordinatorTest" time="0.003"/>
+  <testcase name="경고 - 8개가 와도 같은 Type 중복으로 Type 8 이 빠지면 미완결" classname="com.vdcs.mobile.data.QueryCoordinatorTest" time="0.0"/>
+  <testcase name="그 밖의 쓰기 거절은 그 Query 를 버린다" classname="com.vdcs.mobile.data.QueryCoordinatorTest" time="0.0"/>
+  <testcase name="현재 상태 - 필수 12종이 다 오면 완결" classname="com.vdcs.mobile.data.QueryCoordinatorTest" time="0.001"/>
+  <testcase name="진행 중이 아닌 QUERY_END 는 무시" classname="com.vdcs.mobile.data.QueryCoordinatorTest" time="0.0"/>
+  <testcase name="끊김·문맥 변경 - 진행·대기·재시도 대기 모두 폐기" classname="com.vdcs.mobile.data.QueryCoordinatorTest" time="0.0"/>
+  <testcase name="초기 동기화는 맨 앞에 하나만" classname="com.vdcs.mobile.data.QueryCoordinatorTest" time="0.001"/>
+  <testcase name="파워 윈도우 미적용 - WINDOW 2종 없이도 완결, 오면 개수에만 든다 (D24)" classname="com.vdcs.mobile.data.QueryCoordinatorTest" time="0.001"/>
+  <testcase name="문맥이 다르면 개수가 맞아도 미완결" classname="com.vdcs.mobile.data.QueryCoordinatorTest" time="0.001"/>
+  <testcase name="다른 QUERY_ID·unsolicited(0) 응답은 세지 않는다" classname="com.vdcs.mobile.data.QueryCoordinatorTest" time="0.001"/>
+  <testcase name="전체 - 상태 12 + 경고 8 + 결과 몇 건이면 완결" classname="com.vdcs.mobile.data.QueryCoordinatorTest" time="0.001"/>
+  <testcase name="FOLLOW_UP 은 REQUEST_SESSION·REQUEST_ID 를 싣는다" classname="com.vdcs.mobile.data.QueryCoordinatorTest" time="0.001"/>
+  <testcase name="ATT 0x87 QUERY_BUSY - 같은 Query 를 맨 앞에 되돌리고 잠시 뒤 다시" classname="com.vdcs.mobile.data.QueryCoordinatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

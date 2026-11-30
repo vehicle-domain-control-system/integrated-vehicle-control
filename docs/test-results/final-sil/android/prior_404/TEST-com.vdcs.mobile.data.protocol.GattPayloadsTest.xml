@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.data.protocol.GattPayloadsTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:41.695Z" hostname="redacted" time="0.009">
+  <properties/>
+  <testcase name="APP_INSTANCE_ID 0 금지" classname="com.vdcs.mobile.data.protocol.GattPayloadsTest" time="0.003"/>
+  <testcase name="App State 5 B - 헤더 없음" classname="com.vdcs.mobile.data.protocol.GattPayloadsTest" time="0.002"/>
+  <testcase name="최소 지원 MTU 에서 Gateway Status 21 B 가 Notify 한 번에 실린다 (D23)" classname="com.vdcs.mobile.data.protocol.GattPayloadsTest" time="0.001"/>
+  <testcase name="Gateway Status 21 B - 헤더 없이 바로 필드" classname="com.vdcs.mobile.data.protocol.GattPayloadsTest" time="0.001"/>
+  <testcase name="Gateway Status 길이·버전이 다르면 폐기" classname="com.vdcs.mobile.data.protocol.GattPayloadsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

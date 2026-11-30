@@ -1,0 +1,276 @@
+﻿{
+    "scenario":  "additional ECU E2E",
+    "clock":  "producer clock retained; Domain=producer+210ms; isolated mobile case subtracts its first producer timestamp",
+    "artifacts":  [
+                      {
+                          "sha256":  "639872803562D701C75EB7FA06D1C329D6A217E4A5E87DC99462658DEFA1621B",
+                          "file":  "caution_ble.txt",
+                          "bytes":  761
+                      },
+                      {
+                          "sha256":  "DC2CB64019F9963012113C5DCCFCBB22EBD07C21736F49BBE0CBB9B732AF058E",
+                          "file":  "caution_context.txt",
+                          "bytes":  378
+                      },
+                      {
+                          "sha256":  "5E7C1395F8D30858EF0D37095CECF7B3F4964F229D41A4D5E7A8BD23DD80AF9E",
+                          "file":  "caution_uart.txt",
+                          "bytes":  901
+                      },
+                      {
+                          "sha256":  "D124AA931D4F8A0D744C809C80B0CF4240ED028B1D68E57F875CD83535F5F070",
+                          "file":  "caution_warning.txt",
+                          "bytes":  5736
+                      },
+                      {
+                          "sha256":  "7E4E03610B81B2C705A199F6FB49436E0CD310DF6DC4D8333399D6E875C29706",
+                          "file":  "cis_ble.txt",
+                          "bytes":  796
+                      },
+                      {
+                          "sha256":  "0DD9F360919056BDB4A77C70A995A7FCCD11DAEA6A24F03AB419753DC1CA97C5",
+                          "file":  "cis_can.txt",
+                          "bytes":  13343
+                      },
+                      {
+                          "sha256":  "65C906018D44A2497177C2F263AC065ECBCD0FC6631A6D375463C034365CD34C",
+                          "file":  "cis_uart.txt",
+                          "bytes":  2259
+                      },
+                      {
+                          "sha256":  "87B43EE2B61A25C7C1731E0342A72511DD3DA7AC4E95030D57E6CBC484BEB5C6",
+                          "file":  "clear_ble.txt",
+                          "bytes":  747
+                      },
+                      {
+                          "sha256":  "DC2CB64019F9963012113C5DCCFCBB22EBD07C21736F49BBE0CBB9B732AF058E",
+                          "file":  "clear_context.txt",
+                          "bytes":  378
+                      },
+                      {
+                          "sha256":  "F630731D293DEB80CFE4A1B0F0AFF462645BE0E4F849F4F82F7D7EF3950B7879",
+                          "file":  "clear_uart.txt",
+                          "bytes":  887
+                      },
+                      {
+                          "sha256":  "C94B5E46A2956F9E5724CA59A9813EF4041F0A521F988A6E5D39555A494C8D5D",
+                          "file":  "clear_warning.txt",
+                          "bytes":  5710
+                      },
+                      {
+                          "sha256":  "D091F68F574DA4BC54FE53833FFB51D99943C5D455275DF5DF2724A828BC503A",
+                          "file":  "context_cis.txt",
+                          "bytes":  378
+                      },
+                      {
+                          "sha256":  "5313BF812A54C0E4A7DE2E87D384F12B4E8B842F3C40E6136CE49B5DE04D1D5E",
+                          "file":  "context_vss.txt",
+                          "bytes":  378
+                      },
+                      {
+                          "sha256":  "1311F47A6560C2AA7390BDFBA845858A99FBEF4470A25608594A8A5706310391",
+                          "file":  "domain_warning_can.txt",
+                          "bytes":  27393
+                      },
+                      {
+                          "sha256":  "9B98D6812663CB25D89444378498A38E4886A5B2E8EFDE9B999726835CA9B0B8",
+                          "file":  "downgrade_ble.txt",
+                          "bytes":  775
+                      },
+                      {
+                          "sha256":  "DC2CB64019F9963012113C5DCCFCBB22EBD07C21736F49BBE0CBB9B732AF058E",
+                          "file":  "downgrade_context.txt",
+                          "bytes":  378
+                      },
+                      {
+                          "sha256":  "3428ACC86829334062B5CD392928D9C10094461B4B50F96E842F566A1B5F1A61",
+                          "file":  "downgrade_uart.txt",
+                          "bytes":  915
+                      },
+                      {
+                          "sha256":  "AC0077046312C4BE644836B7F6C92825E05527F99936FD431C46584A259C554A",
+                          "file":  "downgrade_warning.txt",
+                          "bytes":  5762
+                      },
+                      {
+                          "sha256":  "8A0F5156FD74A9DAE0FFDEEA0CD3D40283B2A5EAE7A3E513872B0FB81B7B3435",
+                          "file":  "emergency_ble.txt",
+                          "bytes":  775
+                      },
+                      {
+                          "sha256":  "DC2CB64019F9963012113C5DCCFCBB22EBD07C21736F49BBE0CBB9B732AF058E",
+                          "file":  "emergency_context.txt",
+                          "bytes":  378
+                      },
+                      {
+                          "sha256":  "A8B12E5BF4BC3ED5556CD3BC00F213B850A257C86C7DD71F38CB9A89E0C219B5",
+                          "file":  "emergency_uart.txt",
+                          "bytes":  915
+                      },
+                      {
+                          "sha256":  "EB0BE6D5AF959F3E8FF636582A28D3679048E7C84B32A3E8AD6ED4B7B6A967DE",
+                          "file":  "emergency_warning.txt",
+                          "bytes":  5605
+                      },
+                      {
+                          "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+                          "file":  "initial_no_data_ble.txt",
+                          "bytes":  0
+                      },
+                      {
+                          "sha256":  "882BBC65EF62213326E06C90BD70B873DEED9854E04F57478A4B48D7673040B7",
+                          "file":  "initial_no_data_context.txt",
+                          "bytes":  378
+                      },
+                      {
+                          "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+                          "file":  "initial_no_data_uart.txt",
+                          "bytes":  0
+                      },
+                      {
+                          "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+                          "file":  "initial_no_data_warning.txt",
+                          "bytes":  0
+                      },
+                      {
+                          "sha256":  "CAE850E4CDC8FF46C46C35E5C46E88F74ACA5397438A8F6E1596712410606748",
+                          "file":  "invalid_ble.txt",
+                          "bytes":  761
+                      },
+                      {
+                          "sha256":  "BE0B6557BC1D3A240839AA40C352E54AF1DB45E013BF048AA5D23CD3F05E7706",
+                          "file":  "invalid_context.txt",
+                          "bytes":  378
+                      },
+                      {
+                          "sha256":  "077C8DB4AEECFB06EBD5335BAB24D64E8A228008905026C20D658DAA887760CA",
+                          "file":  "invalid_uart.txt",
+                          "bytes":  901
+                      },
+                      {
+                          "sha256":  "3F05BB500F73A0468AC79F2CD1EE407A6F64A350C0773ACC9D7A354DE9E65173",
+                          "file":  "invalid_warning.txt",
+                          "bytes":  5736
+                      },
+                      {
+                          "sha256":  "9BCD6489778BDE99AE4E5DE112BCBC493D9A2036C4335A5935BCF2120FF60270",
+                          "file":  "normal_ble.txt",
+                          "bytes":  654
+                      },
+                      {
+                          "sha256":  "DC2CB64019F9963012113C5DCCFCBB22EBD07C21736F49BBE0CBB9B732AF058E",
+                          "file":  "normal_context.txt",
+                          "bytes":  378
+                      },
+                      {
+                          "sha256":  "FC6D3E0E1B8D86B7E3C646568B7F95E834ED13F1A829A51D58F9C3F498C028EB",
+                          "file":  "normal_uart.txt",
+                          "bytes":  774
+                      },
+                      {
+                          "sha256":  "F5E91722E739BBCC7C8C2B08E11E3008694B284AC88D9FB9B472E0DB0D541C37",
+                          "file":  "normal_warning.txt",
+                          "bytes":  5270
+                      },
+                      {
+                          "sha256":  "21E4733923411C5044F21773D230FE91BB67741A1A0441517B007F12BDD97076",
+                          "file":  "no_echo_ble.txt",
+                          "bytes":  357
+                      },
+                      {
+                          "sha256":  "DC2CB64019F9963012113C5DCCFCBB22EBD07C21736F49BBE0CBB9B732AF058E",
+                          "file":  "no_echo_context.txt",
+                          "bytes":  378
+                      },
+                      {
+                          "sha256":  "86F1533780C847C61A55934E4D520A592750A1FB54511562870D52023B8A9E4C",
+                          "file":  "no_echo_uart.txt",
+                          "bytes":  417
+                      },
+                      {
+                          "sha256":  "77DF21C3688B852E5FBCCF8C3CE7FFBD4E475A7A3B46F05BCA126F030DA48E22",
+                          "file":  "no_echo_warning.txt",
+                          "bytes":  5128
+                      },
+                      {
+                          "sha256":  "076AF204F8399144147E9949F35B79F37E4A8325DFAFF5893F7E49B257F0EEFC",
+                          "file":  "no_object_ble.txt",
+                          "bytes":  775
+                      },
+                      {
+                          "sha256":  "DC2CB64019F9963012113C5DCCFCBB22EBD07C21736F49BBE0CBB9B732AF058E",
+                          "file":  "no_object_context.txt",
+                          "bytes":  378
+                      },
+                      {
+                          "sha256":  "07E3A16AD475A5299C59D1EB85F52ABC77F9377F780A85064A30FB246261ABCC",
+                          "file":  "no_object_uart.txt",
+                          "bytes":  915
+                      },
+                      {
+                          "sha256":  "09C81C338E474A4C3CEB974A2B92EDDBE2C79FCDDA577530D63DE42EB4034609",
+                          "file":  "no_object_warning.txt",
+                          "bytes":  5762
+                      },
+                      {
+                          "sha256":  "F87D60A430696B88137866C85BA50086E300641ED1D8AC9FB8BED5F0FC92527A",
+                          "file":  "recover_ble.txt",
+                          "bytes":  1118
+                      },
+                      {
+                          "sha256":  "55D297F380899F8A2D517529CD8C52D81D51855023CC41F621409B2138B21D27",
+                          "file":  "recover_context.txt",
+                          "bytes":  378
+                      },
+                      {
+                          "sha256":  "46DB8738312819C8FA69E8485A742CC1095B0EAAF86AD883675AD4C120A65BA1",
+                          "file":  "recover_uart.txt",
+                          "bytes":  1318
+                      },
+                      {
+                          "sha256":  "4D73A95DDF85FA65615B4E5C5AEFD914564C08184DCBB2024E60A0590834EBD2",
+                          "file":  "recover_warning.txt",
+                          "bytes":  6500
+                      },
+                      {
+                          "sha256":  "C46EFC40A5D5B4A2E0D2CE0840F475A9DEDAC1E0442FAED2D9A4023ABF30E404",
+                          "file":  "restored_ble.txt",
+                          "bytes":  1230
+                      },
+                      {
+                          "sha256":  "55D297F380899F8A2D517529CD8C52D81D51855023CC41F621409B2138B21D27",
+                          "file":  "restored_context.txt",
+                          "bytes":  378
+                      },
+                      {
+                          "sha256":  "3B3B2E6135D52AAF223183A1263BE6295FA42B5D0871B0DBC89A1633BCD4800D",
+                          "file":  "restored_uart.txt",
+                          "bytes":  1736
+                      },
+                      {
+                          "sha256":  "833B9D5F7579DC4FE228F20AA66B430CD991C89FA1AC9533D71AA9363895C8E2",
+                          "file":  "restored_warning.txt",
+                          "bytes":  6978
+                      },
+                      {
+                          "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+                          "file":  "vss_ble.txt",
+                          "bytes":  0
+                      },
+                      {
+                          "sha256":  "FFC9A1C7970A2666DCDE70B8A0E9334467B510DF4C8ADED254F03A7C6B7A6DD5",
+                          "file":  "vss_status_can.txt",
+                          "bytes":  4708
+                      },
+                      {
+                          "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+                          "file":  "vss_uart.txt",
+                          "bytes":  0
+                      },
+                      {
+                          "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+                          "file":  "vss_warning.txt",
+                          "bytes":  0
+                      }
+                  ]
+}

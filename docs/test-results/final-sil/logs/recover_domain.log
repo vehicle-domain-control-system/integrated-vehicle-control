@@ -1,0 +1,2 @@
+Domain recover: CAN input=21, actual warning/event CAN=42, UART=10, VSS input=0, status Query blocked=0 (Production TTL unchanged)
+ESP actual parser/Gateway: BLE payloads=10, M_CONTEXT UART driver submissions=3; SessionReady=0

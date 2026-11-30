@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.ui.CarPoseTest" tests="34" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:41.856Z" hostname="redacted" time="0.02">
+  <properties/>
+  <testcase name="from 은 도어와 실내등을 함께 낸다" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.008"/>
+  <testcase name="GOODBYE 출력도 보고된 대로 켜짐" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="LightState 미수신과 스냅샷 없음은 모름 - 설정이 있어도" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.001"/>
+  <testcase name="CLOSED 면 모두 0도" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="노드 이름은 glb 계약 그대로" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="UNTRUSTED 면 CLOSED 여도 모름" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="OPEN 이어도 4짝을 다 열지 않는다" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="NO_DATA 는 0도 + 모름" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="LightState 의 STALE 은 값을 쓰고 stale 표시" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="실내등 값이 null 이면 모름" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.001"/>
+  <testcase name="꺼짐도 STALE 이면 stale" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="실제 점등 확인은 차량이 지원한다고 보고한 경우만" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="밝기 NO_DATA 는 모름" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="도어 미수신과 스냅샷 없음은 모름" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="사용자 설정의 품질은 판정과 stale 에 영향이 없다" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="WARNING 은 차량이 보고한 rgb 그대로 + alert 표시" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="INVALID 는 OPEN 값이어도 열지 않고 모름" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="OK 면 차량이 보고한 rgb 와 밝기를 그대로 쓴다" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="좌측 도어는 음수, 우측 도어는 양수가 열림" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.001"/>
+  <testcase name="범위 밖 밝기는 자른다 — 색 채널 자르기는 렌더러 몫" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="사용자 설정이 true 여도 보고된 밝기 0 이면 꺼짐" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="integrityQuality STALE 은 값을 쓰고 stale 에 합친다" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="OPEN OK 면 운전석 앞문만 음수 60도로 열린다" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.001"/>
+  <testcase name="CLOSED STALE 은 0도 + stale" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="INCONSISTENT 면 OPEN 이어도 열지 않고 모름" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="OPEN STALE 은 값을 쓰고 stale 표시" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.001"/>
+  <testcase name="사용자 설정이 false 여도 보고된 밝기가 0 보다 크면 켜짐" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="integrityQuality INVALID 나 NO_DATA 면 모름" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="값이 null 이면 모름" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="FAULT 는 보고된 출력대로 + alert" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="UNKNOWN 값은 0도 + 모름" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="WARNING 이라도 rgb 를 모르면 색을 지어내지 않는다" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="activeType INVALID 는 모름" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <testcase name="rgb INVALID 는 모름 - 색을 내지 않는다" classname="com.vdcs.mobile.ui.CarPoseTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vdcs.mobile.ui.rules.DisplayRulesTest" tests="28" skipped="0" failures="0" errors="0" timestamp="2026-11-30T09:53:41.994Z" hostname="redacted" time="0.028">
+  <properties/>
+  <testcase name="ECU 상태 - STALE 은 최신 아님, NO_DATA 는 고장 없음으로 단정 안 함" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.002"/>
+  <testcase name="UNKNOWN 은 미확인 - 성공 실패로 단정하지 않는다" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.003"/>
+  <testcase name="NO_DATA 와 미수신은 대시" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.005"/>
+  <testcase name="편집 값 동기화는 shown 값만" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.0"/>
+  <testcase name="DONE + ALREADY_AT_TARGET 은 오류가 아니라 완료 - 구동 없이" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.0"/>
+  <testcase name="목표 온도 스테퍼는 0_5 격자" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.0"/>
+  <testcase name="읽음은 해제가 아니다" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.0"/>
+  <testcase name="CLEAR 여도 품질이 OK 가 아니면 확인 불가" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.0"/>
+  <testcase name="사유 코드는 전부 한국어 문구" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.0"/>
+  <testcase name="STALE 은 값과 마지막 수신 시각을 함께" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.003"/>
+  <testcase name="REJECTED·FAILED 는 사유가 ALREADY_AT_TARGET 이어도 보고 그대로 - 자체 보정 금지" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.0"/>
+  <testcase name="INVALID 는 수치 대신 확인 불가" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.003"/>
+  <testcase name="경과 시간 표기" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.001"/>
+  <testcase name="경고 정렬 - 활성 우선, 그 안에서 EMERGENCY 우선" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.0"/>
+  <testcase name="거부·실패는 사유 문구를 붙인다" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.0"/>
+  <testcase name="활성 경고는 품질이 낮아도 감추지 않는다" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.0"/>
+  <testcase name="미확정 결과는 실패가 아니다" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.0"/>
+  <testcase name="후방 상태 품질 - 낮으면 물체 없음·수치 단정 안 함" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.0"/>
+  <testcase name="OK 는 값만" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.002"/>
+  <testcase name="송신 실패 메시지" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.002"/>
+  <testcase name="UNAVAILABLE 기능은 버튼을 막고 사유 표시" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.001"/>
+  <testcase name="AUTHENTICATED 가 아니면 제어 막고 사유" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.0"/>
+  <testcase name="availability UNKNOWN 도 막힘" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.0"/>
+  <testcase name="도어 무결성 - 품질이 낮으면 정상으로 단정 안 함" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.001"/>
+  <testcase name="경고 8종 모두 한국어 이름 - Type 8 은 하차 후 도어 열림" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.0"/>
+  <testcase name="AVAILABLE 이지만 품질이 OK 가 아니면 막힘 - 가용성 미확인" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.001"/>
+  <testcase name="조명 색상은 프리셋 이름으로, 프리셋 밖 값은 코드와 함께" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.001"/>
+  <testcase name="근접 자동 해제는 사용자 요청 해제와 구분" classname="com.vdcs.mobile.ui.rules.DisplayRulesTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

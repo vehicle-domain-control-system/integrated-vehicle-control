@@ -1,0 +1,42 @@
+{
+  "original_tests": {
+    "domain": "10/10",
+    "state_delivery": "16/16",
+    "production_context": "8/8",
+    "rear_event_slot": "11/11",
+    "cis_rtd_mock": "36/36",
+    "esp32_gateway": "2/2",
+    "esp32_adapter": "6/6",
+    "esp32_state_interop": "1/1",
+    "monitoring_core_interop": "1/1",
+    "vss_groups": 45,
+    "vss_checks": 132998,
+    "android": "404/404",
+    "android_additional": "1/1"
+  },
+  "staged_e2e": {
+    "cis_domain_vss": "STAGED_E2E_PASS",
+    "warning_frames": 178,
+    "observation_mask": "1023/1023",
+    "cis_domain_esp_android": "STAGED_E2E_PASS for isolated cases with initially valid Context only",
+    "ble_payloads": {
+      "total": 72,
+      "environment": 12,
+      "occupant": 12,
+      "rear": 48
+    },
+    "vss_domain_stored": 50,
+    "vss_android": "BLOCKED"
+  },
+  "new_test_runs": 0,
+  "new_arm_idf_builds": 0,
+  "product_source_changes": 0,
+  "reproduction_status": "REPRODUCTION_NOT_RUN",
+  "tools_from_existing_build_cache": {
+    "cmake": "3.31.6-msvc6",
+    "compiler": "GNU 14.2.0",
+    "generator": "MinGW Makefiles",
+    "portable_flags": "-Wall -Wextra -Wpedantic -Werror; C99 except existing GNU/C11 fixture boundaries"
+  },
+  "caveat": "These are preserved prior results, not results of executing the parameterized archive scripts. Checks are runner assertions/build/config/tool checks, not independent scenarios."
+}
